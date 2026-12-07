@@ -1,0 +1,37 @@
+{
+  "status": "frozen_before_existing_test_reevaluation",
+  "frozen_at_utc": "2026-12-07T15:05:32.861791+00:00",
+  "selection_protocol_sha256": "24fe2b894de701790ad50586e1efbfee9aac914528b2ebaa9e0eaa94a1a45c27",
+  "selected_variant": "R3",
+  "representative_seed": 2026,
+  "checkpoint_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+  "checkpoint_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_2026/best.pt",
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "variant_scores": {
+    "R1": {
+      "validation_time_macro_f1_mean": 0.5700990952707096,
+      "validation_time_macro_f1_std": 0.01775141164661606,
+      "kick_time_f1_mean": 0.6681208378432114,
+      "kick_search_f1_mean": 0.73950204384987
+    },
+    "R2": {
+      "validation_time_macro_f1_mean": 0.5662813450420058,
+      "validation_time_macro_f1_std": 0.01845196544032874,
+      "kick_time_f1_mean": 0.63119798031728,
+      "kick_search_f1_mean": 0.6561264822134386
+    },
+    "R3": {
+      "validation_time_macro_f1_mean": 0.6156333818269631,
+      "validation_time_macro_f1_std": 0.014718795693529121,
+      "kick_time_f1_mean": 0.6774289628684826,
+      "kick_search_f1_mean": 0.7931488801054019
+    }
+  },
+  "old_test_role": "already used for failure diagnosis; existing test re-evaluation after model selection, not new untouched final holdout",
+  "test_based_selection": false,
+  "new_untouched_test_available": false
+}

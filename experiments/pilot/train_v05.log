@@ -1,0 +1,57 @@
+seed=42 epoch=001 train_loss=1.0336 val_loss=1.4393 val_acc=0.1000 val_macro_f1=0.0455
+seed=42 epoch=002 train_loss=0.6145 val_loss=0.9939 val_acc=0.6800 val_macro_f1=0.3339
+seed=42 epoch=003 train_loss=0.3793 val_loss=0.6357 val_acc=0.7400 val_macro_f1=0.4273
+seed=42 epoch=004 train_loss=0.3874 val_loss=1.4020 val_acc=0.3400 val_macro_f1=0.2325
+seed=42 epoch=005 train_loss=0.2894 val_loss=1.6360 val_acc=0.6200 val_macro_f1=0.3103
+seed=42 epoch=006 train_loss=0.2270 val_loss=1.1837 val_acc=0.7200 val_macro_f1=0.4175
+seed=42 epoch=007 train_loss=0.2003 val_loss=1.2109 val_acc=0.7400 val_macro_f1=0.4262
+seed=42 epoch=008 train_loss=0.1713 val_loss=1.1585 val_acc=0.7400 val_macro_f1=0.4262
+seed=42 epoch=009 train_loss=0.1350 val_loss=1.0866 val_acc=0.7600 val_macro_f1=0.4847
+seed=42 epoch=010 train_loss=0.1546 val_loss=1.3910 val_acc=0.7200 val_macro_f1=0.3502
+seed=42 epoch=011 train_loss=0.1400 val_loss=0.8343 val_acc=0.8200 val_macro_f1=0.6049
+seed=42 epoch=012 train_loss=0.1303 val_loss=1.4805 val_acc=0.7400 val_macro_f1=0.4756
+seed=42 epoch=013 train_loss=0.1035 val_loss=2.0332 val_acc=0.3400 val_macro_f1=0.2290
+seed=42 epoch=014 train_loss=0.2455 val_loss=1.5964 val_acc=0.5200 val_macro_f1=0.4249
+seed=42 epoch=015 train_loss=0.1333 val_loss=1.5237 val_acc=0.7200 val_macro_f1=0.4175
+seed=42 epoch=016 train_loss=0.0940 val_loss=1.3979 val_acc=0.8000 val_macro_f1=0.5710
+seed=42 epoch=017 train_loss=0.0815 val_loss=1.4486 val_acc=0.7800 val_macro_f1=0.5317
+seed=42 epoch=018 train_loss=0.0828 val_loss=1.2579 val_acc=0.8200 val_macro_f1=0.6049
+seed=42 epoch=019 train_loss=0.0950 val_loss=1.8012 val_acc=0.7600 val_macro_f1=0.4847
+seed=42 epoch=020 train_loss=0.0748 val_loss=2.2231 val_acc=0.7200 val_macro_f1=0.4175
+seed=42 epoch=021 train_loss=0.0989 val_loss=1.6255 val_acc=0.8000 val_macro_f1=0.5710
+seed=42 epoch=022 train_loss=0.1142 val_loss=1.6041 val_acc=0.7600 val_macro_f1=0.4847
+seed=42 epoch=023 train_loss=0.0954 val_loss=2.1415 val_acc=0.7400 val_macro_f1=0.5131
+seed=42 epoch=024 train_loss=0.0603 val_loss=1.8098 val_acc=0.7400 val_macro_f1=0.4756
+seed=42 epoch=025 train_loss=0.0344 val_loss=1.8660 val_acc=0.7600 val_macro_f1=0.5222
+seed=42 epoch=026 train_loss=0.0387 val_loss=1.6155 val_acc=0.7800 val_macro_f1=0.5317
+seed=42 epoch=027 train_loss=0.0380 val_loss=2.0425 val_acc=0.7600 val_macro_f1=0.5222
+seed=42 epoch=028 train_loss=0.0673 val_loss=1.9092 val_acc=0.7600 val_macro_f1=0.5222
+seed=42 epoch=029 train_loss=0.0696 val_loss=1.7276 val_acc=0.7800 val_macro_f1=0.5317
+seed=42 epoch=030 train_loss=0.0354 val_loss=2.2933 val_acc=0.7200 val_macro_f1=0.4669
+{
+  "output": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v05",
+  "validation_summary": {
+    "loss": {
+      "mean": 0.8343046021461487,
+      "std": 0.0,
+      "values": [
+        0.8343046021461487
+      ]
+    },
+    "accuracy": {
+      "mean": 0.82,
+      "std": 0.0,
+      "values": [
+        0.82
+      ]
+    },
+    "macro_f1": {
+      "mean": 0.6048834206728944,
+      "std": 0.0,
+      "values": [
+        0.6048834206728944
+      ]
+    }
+  },
+  "test_evaluated": false
+}

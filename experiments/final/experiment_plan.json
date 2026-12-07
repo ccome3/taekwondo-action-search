@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "status": "predeclared_before_training",
+  "input_freeze_sha256": "c2fbbfe640096e7b54aed1e4170288a8479d5160e78960be2727bbb0494e5133",
+  "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "experiments": [
+    {
+      "name": "F0",
+      "preprocessing": {
+        "target_fps": 30.0,
+        "window_frames": 30,
+        "stride_frames": 15,
+        "feature_mode": "xyz",
+        "min_visibility": 0.5,
+        "min_valid_ratio": 0.9,
+        "max_gap_sec": 0.15,
+        "smoothing": "none",
+        "smoothing_window_sec": 0.17,
+        "smoothing_polyorder": 2,
+        "label_purity": 0.8,
+        "required_joints": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "min_core_joint_fraction": 1.0,
+        "anchor_joints": [
+          11,
+          12,
+          23,
+          24
+        ]
+      },
+      "training": {
+        "architecture": "mlp",
+        "epochs": 30,
+        "batch_size": 16,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "class_weight": "none",
+        "selection_metric": "val_macro_f1",
+        "patience": 0,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "device": "cpu",
+        "num_threads": 2
+      },
+      "comparison_parent": null,
+      "change": "provided baseline"
+    },
+    {
+      "name": "F1",
+      "preprocessing": {
+        "target_fps": 30.0,
+        "window_frames": 30,
+        "stride_frames": 15,
+        "feature_mode": "normalized",
+        "min_visibility": 0.3,
+        "min_valid_ratio": 0.9,
+        "max_gap_sec": 0.15,
+        "smoothing": "none",
+        "smoothing_window_sec": 0.17,
+        "smoothing_polyorder": 2,
+        "label_purity": 0.8,
+        "required_joints": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "min_core_joint_fraction": 0.8333333333333334,
+        "anchor_joints": [
+          11,
+          12,
+          23,
+          24
+        ]
+      },
+      "training": {
+        "architecture": "mlp",
+        "epochs": 30,
+        "batch_size": 16,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "class_weight": "balanced",
+        "selection_metric": "val_macro_f1",
+        "patience": 0,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "device": "cpu",
+        "num_threads": 2
+      },
+      "comparison_parent": "F0",
+      "change": "pilot-selected normalization, balanced loss and pose-quality policy"
+    },
+    {
+      "name": "F2",
+      "preprocessing": {
+        "target_fps": 30.0,
+        "window_frames": 15,
+        "stride_frames": 15,
+        "feature_mode": "normalized",
+        "min_visibility": 0.3,
+        "min_valid_ratio": 0.9,
+        "max_gap_sec": 0.15,
+        "smoothing": "none",
+        "smoothing_window_sec": 0.17,
+        "smoothing_polyorder": 2,
+        "label_purity": 0.8,
+        "required_joints": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "min_core_joint_fraction": 0.8333333333333334,
+        "anchor_joints": [
+          11,
+          12,
+          23,
+          24
+        ]
+      },
+      "training": {
+        "architecture": "mlp",
+        "epochs": 30,
+        "batch_size": 16,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0,
+        "class_weight": "balanced",
+        "selection_metric": "val_macro_f1",
+        "patience": 0,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "device": "cpu",
+        "num_threads": 2
+      },
+      "comparison_parent": "F1",
+      "change": "window_frames 30→15 only; stride_frames=15 unchanged"
+    }
+  ],
+  "selection": {
+    "primary": "highest mean validation duration-weighted operating Macro-F1 across three seeds",
+    "tie_tolerance": 1e-09,
+    "secondary": "mean event F1 at min_duration_sec=.2, numerical ties only",
+    "final_tie": "predeclared F0,F1,F2 order",
+    "search_durations": [
+      0.2,
+      0.75
+    ],
+    "search_selection": "highest mean validation event F1 on selected variant; ties prefer .2",
+    "representative_seed": "highest validation duration Macro-F1; event F1 at selected duration breaks numerical ties; final ties prefer seed order",
+    "test_evaluated": false
+  },
+  "search": {
+    "confidence": 0.5,
+    "merge_gap_sec": 0.0,
+    "initial_min_duration_sec": 0.2,
+    "iou_threshold": 0.5
+  },
+  "annotation_sources_per_class": {
+    "block": [
+      "4blW8fL7LQ0",
+      "AkXVGkfzoWg",
+      "FggbmUaZlkA",
+      "MKWo4UBD02A",
+      "MUuaQQlZ6CE",
+      "WvnQmtjBmo8",
+      "u_-gfpYK5NQ"
+    ],
+    "kick": [
+      "AL09XBAL4i8",
+      "BSUPraGS_vo",
+      "D01r29wCzwI",
+      "FggbmUaZlkA",
+      "Ga4lPtUsjx4",
+      "SScEiYDPZPQ",
+      "WvnQmtjBmo8",
+      "u_-gfpYK5NQ"
+    ],
+    "punch": [
+      "DvumeUtIyUA",
+      "FSQrJ5iRZX8",
+      "FggbmUaZlkA",
+      "MUuaQQlZ6CE",
+      "OF-J9fF6Acs",
+      "WvnQmtjBmo8",
+      "a3DOb25cQRA",
+      "u_-gfpYK5NQ",
+      "xsvcW0qtTto"
+    ],
+    "background": [
+      "AL09XBAL4i8",
+      "AkXVGkfzoWg",
+      "BSUPraGS_vo",
+      "D01r29wCzwI",
+      "FSQrJ5iRZX8",
+      "FggbmUaZlkA",
+      "Ga4lPtUsjx4",
+      "MKWo4UBD02A",
+      "MUuaQQlZ6CE",
+      "SScEiYDPZPQ",
+      "WvnQmtjBmo8",
+      "u_-gfpYK5NQ",
+      "xsvcW0qtTto"
+    ]
+  }
+}

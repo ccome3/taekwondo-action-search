@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-07T13:21:46.059634+00:00",
+  "dataset": "/workspace/scratch/ea196d57e186/analysis/final/experiments/datasets/F1/dataset.npz",
+  "dataset_sha256": "5a159932e7ec93a1f910d4f947539d7e4181a329ff5686f4a6367301d5887024",
+  "test_arrays_read": false,
+  "completed_seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "finished_at": "2026-12-07T13:22:02.853975+00:00"
+}

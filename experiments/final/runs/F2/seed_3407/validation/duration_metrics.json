@@ -1,0 +1,1064 @@
+{
+  "scored_duration_sec": 132.6666666666667,
+  "accepted_duration_sec": 114.98346700000003,
+  "accuracy": 0.5449841608040203,
+  "macro_f1": 0.5891812942039979,
+  "coverage": 0.8667095502512562,
+  "covered_accuracy": 0.6287967643209091,
+  "confusion_matrix_seconds": [
+    [
+      13.501965999999953,
+      4.0,
+      3.0,
+      15.663901000000038,
+      9.534132999999997
+    ],
+    [
+      2.2087999999999397,
+      12.193400000000068,
+      0.8934000000000424,
+      0.702199999999948,
+      1.5021999999999878
+    ],
+    [
+      5.519800000000004,
+      1.5,
+      19.68386600000005,
+      4.896333999999996,
+      3.9000000000000057
+    ],
+    [
+      1.0978000000000065,
+      2.700000000000003,
+      0.5,
+      26.921999999999983,
+      2.7468666666666977
+    ]
+  ],
+  "confusion_rows": [
+    "block",
+    "kick",
+    "punch",
+    "background"
+  ],
+  "confusion_columns": [
+    "block",
+    "kick",
+    "punch",
+    "background",
+    "unknown"
+  ],
+  "per_class": {
+    "block": {
+      "precision": 0.6047001379321717,
+      "recall": 0.2954478336980297,
+      "f1": 0.39695106009160863,
+      "support_sec": 45.69999999999999,
+      "predicted_sec": 22.328365999999903
+    },
+    "kick": {
+      "precision": 0.5979091274628079,
+      "recall": 0.6967657142857188,
+      "f1": 0.6435632590371965,
+      "support_sec": 17.499999999999986,
+      "predicted_sec": 20.39340000000007
+    },
+    "punch": {
+      "precision": 0.8175291164702826,
+      "recall": 0.5544750985915499,
+      "f1": 0.6607844676860466,
+      "support_sec": 35.50000000000006,
+      "predicted_sec": 24.077266000000094
+    },
+    "background": {
+      "precision": 0.5587281453025236,
+      "recall": 0.7926005888125602,
+      "f1": 0.65542639000114,
+      "support_sec": 33.96666666666669,
+      "predicted_sec": 48.184434999999965
+    }
+  },
+  "n_original_videos": 7,
+  "video_ids": [
+    "SXJOaEgkvlQ",
+    "oYFTJE9q79U",
+    "l8m06qzbQPo",
+    "pur4QMR9xmg",
+    "uaEgPwE10pM",
+    "hB5GQRfAvPQ",
+    "Xu94CP3hqOg"
+  ],
+  "per_video": [
+    {
+      "video_id": "SXJOaEgkvlQ",
+      "scored_duration_sec": 23.600000000000023,
+      "accepted_duration_sec": 18.282866000000013,
+      "accuracy": 0.19806351694915195,
+      "macro_f1": 0.08265985657151019,
+      "coverage": 0.7746977118644066,
+      "covered_accuracy": 0.25566555046675876,
+      "confusion_matrix_seconds": [
+        [
+          4.674298999999991,
+          1.0,
+          1.5,
+          11.108567000000022,
+          5.31713400000001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 1.0,
+          "recall": 0.19806351694915195,
+          "f1": 0.33063942628604076,
+          "support_sec": 23.600000000000023,
+          "predicted_sec": 4.674298999999991
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 1.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 1.5
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 11.108567000000022
+        }
+      },
+      "annotation_time_sha256": "0432c7bddae33027a8470dfef0a0dd39747893cdcd1d7dd952a2c59cf084190c",
+      "confirmed_intervals": 10,
+      "zero_duration_cells_ignored": 1,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "SXJOaEgkvlQ",
+          227.0,
+          229.3,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          229.8,
+          232.3,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          232.7,
+          235.1,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          235.7,
+          238.2,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          238.7,
+          240.8,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          241.2,
+          243.6,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          244.0,
+          246.6,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          247.1,
+          249.4,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          249.8,
+          252.2,
+          "block"
+        ],
+        [
+          "SXJOaEgkvlQ",
+          252.9,
+          255.0,
+          "block"
+        ]
+      ]
+    },
+    {
+      "video_id": "oYFTJE9q79U",
+      "scored_duration_sec": 22.099999999999966,
+      "accepted_duration_sec": 17.88300099999998,
+      "accuracy": 0.3994419457013564,
+      "macro_f1": 0.14271472529757875,
+      "coverage": 0.80918556561086,
+      "covered_accuracy": 0.4936345415403138,
+      "confusion_matrix_seconds": [
+        [
+          8.827666999999963,
+          3.0,
+          1.5,
+          4.555334000000016,
+          4.216998999999987
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 1.0,
+          "recall": 0.3994419457013564,
+          "f1": 0.570858901190315,
+          "support_sec": 22.099999999999966,
+          "predicted_sec": 8.827666999999963
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 3.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 1.5
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 4.555334000000016
+        }
+      },
+      "annotation_time_sha256": "da02c71fbf213fd4e0a5b6504455b4fb190d84bbc4ab34e2969e8df9a3d8caed",
+      "confirmed_intervals": 10,
+      "zero_duration_cells_ignored": 1,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "oYFTJE9q79U",
+          306.8,
+          309.0,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          309.8,
+          312.0,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          312.8,
+          315.0,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          315.8,
+          318.3,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          319.4,
+          321.5,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          322.5,
+          324.5,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          325.6,
+          327.5,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          328.4,
+          330.8,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          331.8,
+          334.0,
+          "block"
+        ],
+        [
+          "oYFTJE9q79U",
+          334.8,
+          337.2,
+          "block"
+        ]
+      ]
+    },
+    {
+      "video_id": "l8m06qzbQPo",
+      "scored_duration_sec": 15.799999999999983,
+      "accepted_duration_sec": 13.797799999999995,
+      "accuracy": 0.6263037974683588,
+      "macro_f1": 0.3613080407198097,
+      "coverage": 0.8732784810126588,
+      "covered_accuracy": 0.7171867978953211,
+      "confusion_matrix_seconds": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.2087999999999397,
+          8.493400000000065,
+          0.8934000000000424,
+          0.702199999999948,
+          1.5021999999999878
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.09780000000000655,
+          0.0,
+          0.0,
+          1.4021999999999935,
+          0.5
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 2.3065999999999462
+        },
+        "kick": {
+          "precision": 1.0,
+          "recall": 0.6154637681159475,
+          "f1": 0.7619654247445474,
+          "support_sec": 13.799999999999983,
+          "predicted_sec": 8.493400000000065
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 0.8934000000000424
+        },
+        "background": {
+          "precision": 0.6663181904581033,
+          "recall": 0.7010999999999967,
+          "f1": 0.6832667381346913,
+          "support_sec": 2.0,
+          "predicted_sec": 2.1043999999999414
+        }
+      },
+      "annotation_time_sha256": "d8e1321bdb47fee72928a75f5065f7c45985d9cb93b31678eb08539f9b486360",
+      "confirmed_intervals": 11,
+      "zero_duration_cells_ignored": 0,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "l8m06qzbQPo",
+          199.4,
+          201.4,
+          "background"
+        ],
+        [
+          "l8m06qzbQPo",
+          201.6,
+          203.1,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          203.8,
+          205.2,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          205.9,
+          207.3,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          208.1,
+          209.4,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          210.1,
+          211.5,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          212.2,
+          213.6,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          214.3,
+          215.7,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          216.5,
+          217.9,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          218.7,
+          220.1,
+          "kick"
+        ],
+        [
+          "l8m06qzbQPo",
+          220.8,
+          222.0,
+          "kick"
+        ]
+      ]
+    },
+    {
+      "video_id": "pur4QMR9xmg",
+      "scored_duration_sec": 20.200000000000045,
+      "accepted_duration_sec": 19.569800000000015,
+      "accuracy": 0.9059405940594044,
+      "macro_f1": 0.4539111383020935,
+      "coverage": 0.9688019801980183,
+      "covered_accuracy": 0.9351143087818985,
+      "confusion_matrix_seconds": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7698000000000036,
+          0.0,
+          15.33020000000002,
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.0,
+          2.9697999999999922,
+          0.6302000000000305
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 1.2698000000000036
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.9521863354037265,
+          "f1": 0.975507632786301,
+          "support_sec": 16.100000000000023,
+          "predicted_sec": 15.33020000000002
+        },
+        "background": {
+          "precision": 1.0,
+          "recall": 0.7243414634146282,
+          "f1": 0.840136920422073,
+          "support_sec": 4.100000000000023,
+          "predicted_sec": 2.9697999999999922
+        }
+      },
+      "annotation_time_sha256": "4e8e7e0c0120e1fad27c401278d92c692758a5dc788e15ea7ae40c73c55a813b",
+      "confirmed_intervals": 3,
+      "zero_duration_cells_ignored": 0,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "pur4QMR9xmg",
+          172.7,
+          175.8,
+          "background"
+        ],
+        [
+          "pur4QMR9xmg",
+          179.2,
+          195.3,
+          "punch"
+        ],
+        [
+          "pur4QMR9xmg",
+          195.5,
+          196.5,
+          "background"
+        ]
+      ]
+    },
+    {
+      "video_id": "uaEgPwE10pM",
+      "scored_duration_sec": 22.50000000000003,
+      "accepted_duration_sec": 19.100000000000023,
+      "accuracy": 0.6201629333333337,
+      "macro_f1": 0.3523071896494895,
+      "coverage": 0.8488888888888888,
+      "covered_accuracy": 0.7305584293193722,
+      "confusion_matrix_seconds": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.5,
+          0.5,
+          3.8536660000000325,
+          0.646333999999996,
+          3.4000000000000057
+        ],
+        [
+          0.0,
+          1.0,
+          0.5,
+          10.099999999999994,
+          0.0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 2.5
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 1.5
+        },
+        "punch": {
+          "precision": 0.8851542585030647,
+          "recall": 0.35354733944954314,
+          "f1": 0.5052773543094513,
+          "support_sec": 10.900000000000034,
+          "predicted_sec": 4.3536660000000325
+        },
+        "background": {
+          "precision": 0.9398553962681603,
+          "recall": 0.8706896551724137,
+          "f1": 0.9039514042885067,
+          "support_sec": 11.599999999999994,
+          "predicted_sec": 10.74633399999999
+        }
+      },
+      "annotation_time_sha256": "f175d85002775979f1bc1eee8d2eae0bd80b2c0a738b45fb85dc8bbb593ef6db",
+      "confirmed_intervals": 6,
+      "zero_duration_cells_ignored": 1,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "uaEgPwE10pM",
+          140.0,
+          144.5,
+          "background"
+        ],
+        [
+          "uaEgPwE10pM",
+          144.6,
+          147.5,
+          "punch"
+        ],
+        [
+          "uaEgPwE10pM",
+          149.1,
+          150.7,
+          "punch"
+        ],
+        [
+          "uaEgPwE10pM",
+          155.0,
+          162.1,
+          "background"
+        ],
+        [
+          "uaEgPwE10pM",
+          162.2,
+          165.5,
+          "punch"
+        ],
+        [
+          "uaEgPwE10pM",
+          171.2,
+          174.3,
+          "punch"
+        ]
+      ]
+    },
+    {
+      "video_id": "hB5GQRfAvPQ",
+      "scored_duration_sec": 21.266666666666666,
+      "accepted_duration_sec": 19.5,
+      "accuracy": 0.5407523510971787,
+      "macro_f1": 0.2240894969925309,
+      "coverage": 0.9169278996865204,
+      "covered_accuracy": 0.5897435897435898,
+      "confusion_matrix_seconds": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.25,
+          1.0,
+          0.5,
+          4.25,
+          0.5
+        ],
+        [
+          0.5,
+          0.0,
+          0.0,
+          11.0,
+          1.2666666666666657
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 2.75
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 1.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.058823529411764705,
+          "f1": 0.1111111111111111,
+          "support_sec": 8.5,
+          "predicted_sec": 0.5
+        },
+        "background": {
+          "precision": 0.7213114754098361,
+          "recall": 0.8616187989556137,
+          "f1": 0.7852468768590125,
+          "support_sec": 12.766666666666666,
+          "predicted_sec": 15.25
+        }
+      },
+      "annotation_time_sha256": "5fc5dd2b7b397407beaf99ba4cfe42b297292d546292f936306e800f4e577f19",
+      "confirmed_intervals": 9,
+      "zero_duration_cells_ignored": 0,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "hB5GQRfAvPQ",
+          0.0,
+          1.5,
+          "background"
+        ],
+        [
+          "hB5GQRfAvPQ",
+          1.5,
+          4.0,
+          "punch"
+        ],
+        [
+          "hB5GQRfAvPQ",
+          4.0,
+          6.5,
+          "background"
+        ],
+        [
+          "hB5GQRfAvPQ",
+          6.5,
+          9.0,
+          "punch"
+        ],
+        [
+          "hB5GQRfAvPQ",
+          9.0,
+          11.5,
+          "background"
+        ],
+        [
+          "hB5GQRfAvPQ",
+          11.5,
+          13.25,
+          "punch"
+        ],
+        [
+          "hB5GQRfAvPQ",
+          14.0,
+          15.75,
+          "punch"
+        ],
+        [
+          "hB5GQRfAvPQ",
+          15.75,
+          16.25,
+          "background"
+        ],
+        [
+          "hB5GQRfAvPQ",
+          21.0,
+          26.766666666666666,
+          "background"
+        ]
+      ]
+    },
+    {
+      "video_id": "Xu94CP3hqOg",
+      "scored_duration_sec": 7.20000000000001,
+      "accepted_duration_sec": 6.8500000000000085,
+      "accuracy": 0.7152777777777776,
+      "macro_f1": 0.3497613497613497,
+      "coverage": 0.9513888888888887,
+      "covered_accuracy": 0.751824817518248,
+      "confusion_matrix_seconds": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.700000000000003,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.7000000000000028,
+          0.0,
+          1.4500000000000028,
+          0.3500000000000014
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 0.0
+        },
+        "kick": {
+          "precision": 0.685185185185185,
+          "recall": 1.0,
+          "f1": 0.813186813186813,
+          "support_sec": 3.700000000000003,
+          "predicted_sec": 5.400000000000006
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support_sec": 0.0,
+          "predicted_sec": 0.0
+        },
+        "background": {
+          "precision": 1.0,
+          "recall": 0.41428571428571426,
+          "f1": 0.5858585858585859,
+          "support_sec": 3.500000000000007,
+          "predicted_sec": 1.4500000000000028
+        }
+      },
+      "annotation_time_sha256": "dcbd009ba0bd3455b13896d60332b04fb3b2c9e40739f261cd4b8c25d8842f30",
+      "confirmed_intervals": 9,
+      "zero_duration_cells_ignored": 0,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "Xu94CP3hqOg",
+          39.35,
+          39.6,
+          "background"
+        ],
+        [
+          "Xu94CP3hqOg",
+          39.6,
+          40.8,
+          "kick"
+        ],
+        [
+          "Xu94CP3hqOg",
+          40.8,
+          40.95,
+          "background"
+        ],
+        [
+          "Xu94CP3hqOg",
+          41.05,
+          41.8,
+          "background"
+        ],
+        [
+          "Xu94CP3hqOg",
+          41.8,
+          43.0,
+          "kick"
+        ],
+        [
+          "Xu94CP3hqOg",
+          43.0,
+          43.1,
+          "background"
+        ],
+        [
+          "Xu94CP3hqOg",
+          43.3,
+          43.9,
+          "background"
+        ],
+        [
+          "Xu94CP3hqOg",
+          43.9,
+          45.2,
+          "kick"
+        ],
+        [
+          "Xu94CP3hqOg",
+          45.2,
+          46.85,
+          "background"
+        ]
+      ]
+    }
+  ],
+  "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+  "aggregation": "Pooled confirmed seconds; per-video metrics also retained. This is not independent-frame sample accuracy.",
+  "mean_video_accuracy": 0.5722775594837944,
+  "split": "val",
+  "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
+  "test_evaluated": false,
+  "selection_metric": "duration-weighted operating Macro-F1 on fixed confirmed time"
+}

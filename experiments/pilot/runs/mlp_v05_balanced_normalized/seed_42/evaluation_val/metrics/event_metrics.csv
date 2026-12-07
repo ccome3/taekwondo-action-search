@@ -1,0 +1,4 @@
+﻿label,true_positives,false_positives,false_negatives,support,precision,recall,f1,false_positives_per_minute,mean_matched_iou,start_mae_sec,end_mae_sec
+block,0,8,20,20,0.0,0.0,0.0,4.6065259117082515,,,
+kick,2,2,8,10,0.5,0.2,0.28571428571428575,1.1516314779270629,0.6659505494505584,0.0,0.4521999999999906
+punch,1,0,4,5,1.0,0.2,0.33333333333333337,0.0,0.9832422360248445,0.2698000000000036,0.0

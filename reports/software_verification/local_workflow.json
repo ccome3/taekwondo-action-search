@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "environment": "Linux CPU / Python 3.12",
+  "command": "python -m unittest discover -s tests -v",
+  "tests_run": 58,
+  "seconds": 30.232,
+  "result": "OK",
+  "new_workflow_tests": 5,
+  "help_exit_code": 0,
+  "pending_model_exit_code": 1,
+  "windows_cmd_executed": false,
+  "real_test_video_inference_performed": false,
+  "note": "Temporary synthetic inputs check software contracts only. No task performance is measured."
+}

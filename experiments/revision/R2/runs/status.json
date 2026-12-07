@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-07T15:01:15.813614+00:00",
+  "dataset": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R2/dataset/dataset.npz",
+  "dataset_sha256": "c8191cb10de07fb6c39c50b676e2d1ce1756b7b02d2923423bfb1d95c4de24ef",
+  "test_arrays_read": false,
+  "completed_seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "finished_at": "2026-12-07T15:01:31.676109+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "display_only_update": true,
+  "checkpoint_sha256": "8b949137ca48c68378a169d4c9df12cad9cdf3ad69051a2f8502fcf9d09c5bab",
+  "inference_run": false,
+  "captures": [
+    {
+      "video_id": "tM6GrevREyg",
+      "title": "태극 2장 — 연속 시범",
+      "source_time_sec": 12.0,
+      "decoded_frame": {
+        "media_time": 11.978633,
+        "current_time": 12
+      },
+      "prediction": "punch",
+      "manual_label": "punch",
+      "screenshot": "search_real.png"
+    },
+    {
+      "video_id": "EFH6m9XeJeY",
+      "title": "태극 3장 — 정면·후면 시범",
+      "source_time_sec": 28.6,
+      "decoded_frame": {
+        "media_time": 28.595233,
+        "current_time": 28.6
+      },
+      "prediction": "kick",
+      "manual_label": "kick",
+      "screenshot": "search_real_EFH6m9XeJeY_kick.png"
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "title": "태극 2장 — 연속 시범",
+      "source_time_sec": 24.75,
+      "decoded_frame": {
+        "media_time": 24.7247,
+        "current_time": 24.75
+      },
+      "prediction": "kick",
+      "manual_label": "block",
+      "screenshot": "search_real_T2_failure_24_75.png"
+    },
+    {
+      "video_id": "vZH6vd6SBrQ",
+      "title": "태극 1장 — 정면·후면 시범",
+      "source_time_sec": 43.25,
+      "decoded_frame": {
+        "media_time": 43.2432,
+        "current_time": 43.25
+      },
+      "prediction": "kick",
+      "manual_label": "block",
+      "screenshot": "search_real_vZH6vd6SBrQ.png"
+    }
+  ],
+  "javascript_errors": []
+}

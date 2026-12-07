@@ -1,0 +1,2028 @@
+{
+  "schema_version": 1,
+  "video_id": "oYFTJE9q79U",
+  "video_path": "data/videos/oYFTJE9q79U.mp4",
+  "duration_sec": 366.833133,
+  "model_name": "seed_2026/best.pt",
+  "labels": [
+    "block",
+    "kick",
+    "punch",
+    "background"
+  ],
+  "windows": [
+    {
+      "start_sec": 305.972333,
+      "end_sec": 306.472333,
+      "label": "background",
+      "confidence": 0.947861,
+      "probabilities": [
+        0.0506570003926754,
+        0.0005559999844990671,
+        0.0009260000078938901,
+        0.9478610157966614
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 306.472333,
+      "end_sec": 306.972333,
+      "label": "block",
+      "confidence": 0.791277,
+      "probabilities": [
+        0.7912769913673401,
+        0.00570000009611249,
+        0.03015800006687641,
+        0.17286400496959686
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 306.972333,
+      "end_sec": 307.472333,
+      "label": "block",
+      "confidence": 0.830048,
+      "probabilities": [
+        0.8300480246543884,
+        0.0500670000910759,
+        0.11314500123262405,
+        0.00674099987372756
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 307.472333,
+      "end_sec": 307.972333,
+      "label": "block",
+      "confidence": 0.945066,
+      "probabilities": [
+        0.945065975189209,
+        0.0007609999738633633,
+        0.05356299877166748,
+        0.0006099999882280827
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 307.972333,
+      "end_sec": 308.472333,
+      "label": "block",
+      "confidence": 0.530685,
+      "probabilities": [
+        0.5306850075721741,
+        0.18069800734519958,
+        0.2667750120162964,
+        0.021841999143362045
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 308.472333,
+      "end_sec": 308.972333,
+      "label": "background",
+      "confidence": 0.655153,
+      "probabilities": [
+        0.3344089984893799,
+        0.003604999976232648,
+        0.006833000108599663,
+        0.6551529765129089
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 308.972333,
+      "end_sec": 309.472333,
+      "label": "background",
+      "confidence": 0.923778,
+      "probabilities": [
+        0.07516100257635117,
+        0.00045200000749900937,
+        0.0006089999806135893,
+        0.9237779974937439
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 309.472333,
+      "end_sec": 309.972333,
+      "label": "background",
+      "confidence": 0.837352,
+      "probabilities": [
+        0.15899300575256348,
+        0.0016870000399649143,
+        0.0019680000841617584,
+        0.8373519778251648
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 309.972333,
+      "end_sec": 310.472333,
+      "label": "block",
+      "confidence": 0.874975,
+      "probabilities": [
+        0.8749750256538391,
+        0.004894999787211418,
+        0.10184600204229355,
+        0.01828400045633316
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 310.472333,
+      "end_sec": 310.972333,
+      "label": "block",
+      "confidence": 0.936708,
+      "probabilities": [
+        0.9367079734802246,
+        0.001478999969549477,
+        0.06042800098657608,
+        0.0013849999522790313
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 310.972333,
+      "end_sec": 311.472333,
+      "label": "block",
+      "confidence": 0.75315,
+      "probabilities": [
+        0.7531499862670898,
+        0.002085000043734908,
+        0.03488200157880783,
+        0.2098820060491562
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 311.472333,
+      "end_sec": 311.972333,
+      "label": "background",
+      "confidence": 0.623335,
+      "probabilities": [
+        0.36957499384880066,
+        0.002457000082358718,
+        0.004633000120520592,
+        0.6233350038528442
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 311.972333,
+      "end_sec": 312.472333,
+      "label": "background",
+      "confidence": 0.913266,
+      "probabilities": [
+        0.08538399636745453,
+        0.0005179999861866236,
+        0.000830999983008951,
+        0.9132660031318665
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 312.472333,
+      "end_sec": 312.972333,
+      "label": "background",
+      "confidence": 0.542824,
+      "probabilities": [
+        0.45084598660469055,
+        0.001184999942779541,
+        0.0051449998281896114,
+        0.5428239703178406
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 312.972333,
+      "end_sec": 313.472333,
+      "label": "block",
+      "confidence": 0.520517,
+      "probabilities": [
+        0.5205169916152954,
+        0.32466500997543335,
+        0.07722300291061401,
+        0.07759500294923782
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 313.472333,
+      "end_sec": 313.972333,
+      "label": "block",
+      "confidence": 0.941618,
+      "probabilities": [
+        0.941618025302887,
+        0.002283999929204583,
+        0.05400500074028969,
+        0.002093000104650855
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 313.972333,
+      "end_sec": 314.472333,
+      "label": "unknown",
+      "confidence": 0.384682,
+      "probabilities": [
+        0.31964200735092163,
+        0.3846819996833801,
+        0.26733899116516113,
+        0.02833699993789196
+      ],
+      "valid": true,
+      "reason": "low_confidence",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 314.472333,
+      "end_sec": 314.972333,
+      "label": "background",
+      "confidence": 0.585075,
+      "probabilities": [
+        0.40531399846076965,
+        0.0018060000147670507,
+        0.0078039998188614845,
+        0.5850750207901001
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 314.972333,
+      "end_sec": 315.472333,
+      "label": "background",
+      "confidence": 0.896288,
+      "probabilities": [
+        0.10218600183725357,
+        0.0006009999779053032,
+        0.0009250000002793968,
+        0.8962879776954651
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 315.472333,
+      "end_sec": 315.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.6666666865348816
+    },
+    {
+      "start_sec": 315.972333,
+      "end_sec": 316.472333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.20000000298023224
+    },
+    {
+      "start_sec": 316.472333,
+      "end_sec": 316.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.4000000059604645
+    },
+    {
+      "start_sec": 316.972333,
+      "end_sec": 317.472333,
+      "label": "punch",
+      "confidence": 0.772459,
+      "probabilities": [
+        0.21378999948501587,
+        0.008876999840140343,
+        0.7724589705467224,
+        0.004873000085353851
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 317.472333,
+      "end_sec": 317.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.0
+    },
+    {
+      "start_sec": 317.972333,
+      "end_sec": 318.472333,
+      "label": "block",
+      "confidence": 0.608892,
+      "probabilities": [
+        0.608892023563385,
+        0.1201850026845932,
+        0.13441799581050873,
+        0.13650499284267426
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 0.9333333373069763
+    },
+    {
+      "start_sec": 318.472333,
+      "end_sec": 318.972333,
+      "label": "unknown",
+      "confidence": 0.482111,
+      "probabilities": [
+        0.48211100697517395,
+        0.06378500163555145,
+        0.08187299966812134,
+        0.37223100662231445
+      ],
+      "valid": true,
+      "reason": "low_confidence",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 318.972333,
+      "end_sec": 319.472333,
+      "label": "unknown",
+      "confidence": 0.460789,
+      "probabilities": [
+        0.30096301436424255,
+        0.4607889950275421,
+        0.10265400260686874,
+        0.13559399545192719
+      ],
+      "valid": true,
+      "reason": "low_confidence",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 319.472333,
+      "end_sec": 319.972333,
+      "label": "block",
+      "confidence": 0.679699,
+      "probabilities": [
+        0.6796990036964417,
+        0.04553699865937233,
+        0.17539800703525543,
+        0.09936600178480148
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 319.972333,
+      "end_sec": 320.472333,
+      "label": "block",
+      "confidence": 0.596962,
+      "probabilities": [
+        0.5969619750976562,
+        0.003028000006452203,
+        0.3998279869556427,
+        0.00018200000340584666
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 320.472333,
+      "end_sec": 320.972333,
+      "label": "block",
+      "confidence": 0.620284,
+      "probabilities": [
+        0.6202840209007263,
+        0.007892999798059464,
+        0.37104299664497375,
+        0.0007800000021234155
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 320.972333,
+      "end_sec": 321.472333,
+      "label": "block",
+      "confidence": 0.678218,
+      "probabilities": [
+        0.6782180070877075,
+        0.02829599939286709,
+        0.06378199905157089,
+        0.22970399260520935
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 321.472333,
+      "end_sec": 321.972333,
+      "label": "block",
+      "confidence": 0.519378,
+      "probabilities": [
+        0.5193780064582825,
+        0.02818400040268898,
+        0.1911810040473938,
+        0.26125699281692505
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 321.972333,
+      "end_sec": 322.472333,
+      "label": "block",
+      "confidence": 0.711778,
+      "probabilities": [
+        0.7117779850959778,
+        0.0056940000504255295,
+        0.018654000014066696,
+        0.26387399435043335
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 322.472333,
+      "end_sec": 322.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.7333333492279053
+    },
+    {
+      "start_sec": 322.972333,
+      "end_sec": 323.472333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.0
+    },
+    {
+      "start_sec": 323.472333,
+      "end_sec": 323.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.06666667014360428
+    },
+    {
+      "start_sec": 323.972333,
+      "end_sec": 324.472333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.8666666746139526
+    },
+    {
+      "start_sec": 324.472333,
+      "end_sec": 324.972333,
+      "label": "block",
+      "confidence": 0.741477,
+      "probabilities": [
+        0.7414780259132385,
+        0.002957999939098954,
+        0.018327999860048294,
+        0.23723599314689636
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 324.972333,
+      "end_sec": 325.472333,
+      "label": "background",
+      "confidence": 0.811301,
+      "probabilities": [
+        0.1752769947052002,
+        0.006357000209391117,
+        0.007065000012516975,
+        0.8113009929656982
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 325.472333,
+      "end_sec": 325.972333,
+      "label": "block",
+      "confidence": 0.840734,
+      "probabilities": [
+        0.8407340049743652,
+        0.002647999906912446,
+        0.09989900141954422,
+        0.05671900138258934
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 325.972333,
+      "end_sec": 326.472333,
+      "label": "block",
+      "confidence": 0.824946,
+      "probabilities": [
+        0.8249459862709045,
+        0.00060299999313429,
+        0.1672540009021759,
+        0.007195999845862389
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 326.472333,
+      "end_sec": 326.972333,
+      "label": "punch",
+      "confidence": 0.835551,
+      "probabilities": [
+        0.09047500044107437,
+        0.013132999651134014,
+        0.8355510234832764,
+        0.06084100157022476
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 326.972333,
+      "end_sec": 327.472333,
+      "label": "block",
+      "confidence": 0.75502,
+      "probabilities": [
+        0.755020022392273,
+        0.004838000051677227,
+        0.027628999203443527,
+        0.2125129997730255
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 327.472333,
+      "end_sec": 327.972333,
+      "label": "block",
+      "confidence": 0.650553,
+      "probabilities": [
+        0.650551974773407,
+        0.0029180001001805067,
+        0.008871999569237232,
+        0.33765700459480286
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 327.972333,
+      "end_sec": 328.472333,
+      "label": "background",
+      "confidence": 0.928659,
+      "probabilities": [
+        0.07005999982357025,
+        0.0005629999795928597,
+        0.0007179999956861138,
+        0.9286590218544006
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 328.472333,
+      "end_sec": 328.972333,
+      "label": "background",
+      "confidence": 0.892308,
+      "probabilities": [
+        0.09564799815416336,
+        0.007480999920517206,
+        0.004563000053167343,
+        0.8923079967498779
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 328.972333,
+      "end_sec": 329.472333,
+      "label": "block",
+      "confidence": 0.954356,
+      "probabilities": [
+        0.9543560147285461,
+        0.0006929999799467623,
+        0.04479900002479553,
+        0.00015199999324977398
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 329.472333,
+      "end_sec": 329.972333,
+      "label": "block",
+      "confidence": 0.750891,
+      "probabilities": [
+        0.7508909702301025,
+        0.009851999580860138,
+        0.10279399901628494,
+        0.13646200299263
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 329.972333,
+      "end_sec": 330.472333,
+      "label": "block",
+      "confidence": 0.592973,
+      "probabilities": [
+        0.592972993850708,
+        0.036410000175237656,
+        0.0904499962925911,
+        0.28016600012779236
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 330.472333,
+      "end_sec": 330.972333,
+      "label": "background",
+      "confidence": 0.878038,
+      "probabilities": [
+        0.11927399784326553,
+        0.0011889999732375145,
+        0.0014990000054240227,
+        0.8780379891395569
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 330.972333,
+      "end_sec": 331.472333,
+      "label": "background",
+      "confidence": 0.936466,
+      "probabilities": [
+        0.06261900067329407,
+        0.0003429999924264848,
+        0.0005719999899156392,
+        0.9364659786224365
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 331.472333,
+      "end_sec": 331.972333,
+      "label": "block",
+      "confidence": 0.511324,
+      "probabilities": [
+        0.5113239884376526,
+        0.00107999995816499,
+        0.005621999967843294,
+        0.4819749891757965
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 331.972333,
+      "end_sec": 332.472333,
+      "label": "block",
+      "confidence": 0.938163,
+      "probabilities": [
+        0.9381629824638367,
+        0.009363999590277672,
+        0.04211699962615967,
+        0.010355999693274498
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 332.472333,
+      "end_sec": 332.972333,
+      "label": "block",
+      "confidence": 0.964055,
+      "probabilities": [
+        0.9640550017356873,
+        0.00016999999934341758,
+        0.03503299877047539,
+        0.0007409999961964786
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 332.972333,
+      "end_sec": 333.472333,
+      "label": "block",
+      "confidence": 0.812571,
+      "probabilities": [
+        0.8125709891319275,
+        0.0215000007301569,
+        0.1560010015964508,
+        0.009928000159561634
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 333.472333,
+      "end_sec": 333.972333,
+      "label": "block",
+      "confidence": 0.786279,
+      "probabilities": [
+        0.786279022693634,
+        0.02364799939095974,
+        0.08363799750804901,
+        0.10643500089645386
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 333.972333,
+      "end_sec": 334.472333,
+      "label": "background",
+      "confidence": 0.877824,
+      "probabilities": [
+        0.12083099782466888,
+        0.0005050000036135316,
+        0.0008410000009462237,
+        0.8778240084648132
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 334.472333,
+      "end_sec": 334.972333,
+      "label": "background",
+      "confidence": 0.846803,
+      "probabilities": [
+        0.1511639952659607,
+        0.0007769999792799354,
+        0.001256000017747283,
+        0.8468030095100403
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 334.972333,
+      "end_sec": 335.472333,
+      "label": "block",
+      "confidence": 0.585809,
+      "probabilities": [
+        0.5858100056648254,
+        0.010565999895334244,
+        0.017962999641895294,
+        0.3856619894504547
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 335.472333,
+      "end_sec": 335.972333,
+      "label": "block",
+      "confidence": 0.943272,
+      "probabilities": [
+        0.9432719945907593,
+        0.0013830000534653664,
+        0.0549359992146492,
+        0.0004090000002179295
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 335.972333,
+      "end_sec": 336.472333,
+      "label": "block",
+      "confidence": 0.770924,
+      "probabilities": [
+        0.7709239721298218,
+        0.001993000041693449,
+        0.03859600052237511,
+        0.18848800659179688
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 336.472333,
+      "end_sec": 336.972333,
+      "label": "block",
+      "confidence": 0.912435,
+      "probabilities": [
+        0.9124339818954468,
+        0.0008520000264979899,
+        0.03225100040435791,
+        0.0544620007276535
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 336.972333,
+      "end_sec": 337.472333,
+      "label": "background",
+      "confidence": 0.931866,
+      "probabilities": [
+        0.06413400173187256,
+        0.0013050000416114926,
+        0.0026950000319629908,
+        0.9318659901618958
+      ],
+      "valid": true,
+      "reason": "accepted",
+      "quality": 1.0
+    },
+    {
+      "start_sec": 337.472333,
+      "end_sec": 337.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "reason": "pose_quality",
+      "quality": 0.20000000298023224
+    }
+  ],
+  "timeline": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 305.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 305.972333,
+      "end_sec": 305.972333,
+      "label": "background",
+      "confidence": 0.947861,
+      "probabilities": [
+        0.050657,
+        0.000556,
+        0.000926,
+        0.947861
+      ],
+      "valid": true,
+      "cut_before": true
+    },
+    {
+      "start_sec": 305.972333,
+      "end_sec": 306.472333,
+      "label": "background",
+      "confidence": 0.947861,
+      "probabilities": [
+        0.050657,
+        0.000556,
+        0.000926,
+        0.947861
+      ],
+      "valid": true,
+      "cut_before": true
+    },
+    {
+      "start_sec": 306.472333,
+      "end_sec": 306.972333,
+      "label": "block",
+      "confidence": 0.791277,
+      "probabilities": [
+        0.791277,
+        0.0057,
+        0.030158,
+        0.172864
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 306.972333,
+      "end_sec": 307.472333,
+      "label": "block",
+      "confidence": 0.830048,
+      "probabilities": [
+        0.830048,
+        0.050067,
+        0.113145,
+        0.006741
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 307.472333,
+      "end_sec": 307.972333,
+      "label": "block",
+      "confidence": 0.945066,
+      "probabilities": [
+        0.945066,
+        0.000761,
+        0.053563,
+        0.00061
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 307.972333,
+      "end_sec": 308.472333,
+      "label": "block",
+      "confidence": 0.530685,
+      "probabilities": [
+        0.530685,
+        0.180698,
+        0.266775,
+        0.021842
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 308.472333,
+      "end_sec": 308.972333,
+      "label": "background",
+      "confidence": 0.655153,
+      "probabilities": [
+        0.334409,
+        0.003605,
+        0.006833,
+        0.655153
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 308.972333,
+      "end_sec": 309.472333,
+      "label": "background",
+      "confidence": 0.923778,
+      "probabilities": [
+        0.075161,
+        0.000452,
+        0.000609,
+        0.923778
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 309.472333,
+      "end_sec": 309.972333,
+      "label": "background",
+      "confidence": 0.837352,
+      "probabilities": [
+        0.158993,
+        0.001687,
+        0.001968,
+        0.837352
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 309.972333,
+      "end_sec": 310.472333,
+      "label": "block",
+      "confidence": 0.874975,
+      "probabilities": [
+        0.874975,
+        0.004895,
+        0.101846,
+        0.018284
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 310.472333,
+      "end_sec": 310.972333,
+      "label": "block",
+      "confidence": 0.936708,
+      "probabilities": [
+        0.936708,
+        0.001479,
+        0.060428,
+        0.001385
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 310.972333,
+      "end_sec": 311.472333,
+      "label": "block",
+      "confidence": 0.75315,
+      "probabilities": [
+        0.75315,
+        0.002085,
+        0.034882,
+        0.209882
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 311.472333,
+      "end_sec": 311.972333,
+      "label": "background",
+      "confidence": 0.623335,
+      "probabilities": [
+        0.369575,
+        0.002457,
+        0.004633,
+        0.623335
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 311.972333,
+      "end_sec": 312.472333,
+      "label": "background",
+      "confidence": 0.913266,
+      "probabilities": [
+        0.085384,
+        0.000518,
+        0.000831,
+        0.913266
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 312.472333,
+      "end_sec": 312.972333,
+      "label": "background",
+      "confidence": 0.542824,
+      "probabilities": [
+        0.450846,
+        0.001185,
+        0.005145,
+        0.542824
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 312.972333,
+      "end_sec": 313.472333,
+      "label": "block",
+      "confidence": 0.520517,
+      "probabilities": [
+        0.520517,
+        0.324665,
+        0.077223,
+        0.077595
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 313.472333,
+      "end_sec": 313.972333,
+      "label": "block",
+      "confidence": 0.941618,
+      "probabilities": [
+        0.941618,
+        0.002284,
+        0.054005,
+        0.002093
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 313.972333,
+      "end_sec": 314.472333,
+      "label": "unknown",
+      "confidence": 0.384682,
+      "probabilities": [
+        0.319642,
+        0.384682,
+        0.267339,
+        0.028337
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 314.472333,
+      "end_sec": 314.972333,
+      "label": "background",
+      "confidence": 0.585075,
+      "probabilities": [
+        0.405314,
+        0.001806,
+        0.007804,
+        0.585075
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 314.972333,
+      "end_sec": 315.472333,
+      "label": "background",
+      "confidence": 0.896288,
+      "probabilities": [
+        0.102186,
+        0.000601,
+        0.000925,
+        0.896288
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 315.472333,
+      "end_sec": 315.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 315.972333,
+      "end_sec": 316.472333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 316.472333,
+      "end_sec": 316.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 316.972333,
+      "end_sec": 317.472333,
+      "label": "punch",
+      "confidence": 0.772459,
+      "probabilities": [
+        0.21379,
+        0.008877,
+        0.772459,
+        0.004873
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 317.472333,
+      "end_sec": 317.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 317.972333,
+      "end_sec": 318.472333,
+      "label": "block",
+      "confidence": 0.608892,
+      "probabilities": [
+        0.608892,
+        0.120185,
+        0.134418,
+        0.136505
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 318.472333,
+      "end_sec": 318.972333,
+      "label": "unknown",
+      "confidence": 0.482111,
+      "probabilities": [
+        0.482111,
+        0.063785,
+        0.081873,
+        0.372231
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 318.972333,
+      "end_sec": 319.472333,
+      "label": "unknown",
+      "confidence": 0.460789,
+      "probabilities": [
+        0.300963,
+        0.460789,
+        0.102654,
+        0.135594
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 319.472333,
+      "end_sec": 319.972333,
+      "label": "block",
+      "confidence": 0.679699,
+      "probabilities": [
+        0.679699,
+        0.045537,
+        0.175398,
+        0.099366
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 319.972333,
+      "end_sec": 320.472333,
+      "label": "block",
+      "confidence": 0.596962,
+      "probabilities": [
+        0.596962,
+        0.003028,
+        0.399828,
+        0.000182
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 320.472333,
+      "end_sec": 320.972333,
+      "label": "block",
+      "confidence": 0.620284,
+      "probabilities": [
+        0.620284,
+        0.007893,
+        0.371043,
+        0.00078
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 320.972333,
+      "end_sec": 321.472333,
+      "label": "block",
+      "confidence": 0.678218,
+      "probabilities": [
+        0.678218,
+        0.028296,
+        0.063782,
+        0.229704
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 321.472333,
+      "end_sec": 321.972333,
+      "label": "block",
+      "confidence": 0.519378,
+      "probabilities": [
+        0.519378,
+        0.028184,
+        0.191181,
+        0.261257
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 321.972333,
+      "end_sec": 322.472333,
+      "label": "block",
+      "confidence": 0.711778,
+      "probabilities": [
+        0.711778,
+        0.005694,
+        0.018654,
+        0.263874
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 322.472333,
+      "end_sec": 322.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 322.972333,
+      "end_sec": 323.472333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 323.472333,
+      "end_sec": 323.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 323.972333,
+      "end_sec": 324.472333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 324.472333,
+      "end_sec": 324.972333,
+      "label": "block",
+      "confidence": 0.741478,
+      "probabilities": [
+        0.741478,
+        0.002958,
+        0.018328,
+        0.237236
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 324.972333,
+      "end_sec": 325.472333,
+      "label": "background",
+      "confidence": 0.811301,
+      "probabilities": [
+        0.175277,
+        0.006357,
+        0.007065,
+        0.811301
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 325.472333,
+      "end_sec": 325.972333,
+      "label": "block",
+      "confidence": 0.840734,
+      "probabilities": [
+        0.840734,
+        0.002648,
+        0.099899,
+        0.056719
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 325.972333,
+      "end_sec": 326.472333,
+      "label": "block",
+      "confidence": 0.824946,
+      "probabilities": [
+        0.824946,
+        0.000603,
+        0.167254,
+        0.007196
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 326.472333,
+      "end_sec": 326.972333,
+      "label": "punch",
+      "confidence": 0.835551,
+      "probabilities": [
+        0.090475,
+        0.013133,
+        0.835551,
+        0.060841
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 326.972333,
+      "end_sec": 327.472333,
+      "label": "block",
+      "confidence": 0.75502,
+      "probabilities": [
+        0.75502,
+        0.004838,
+        0.027629,
+        0.212513
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 327.472333,
+      "end_sec": 327.972333,
+      "label": "block",
+      "confidence": 0.650552,
+      "probabilities": [
+        0.650552,
+        0.002918,
+        0.008872,
+        0.337657
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 327.972333,
+      "end_sec": 328.472333,
+      "label": "background",
+      "confidence": 0.928659,
+      "probabilities": [
+        0.07006,
+        0.000563,
+        0.000718,
+        0.928659
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 328.472333,
+      "end_sec": 328.972333,
+      "label": "background",
+      "confidence": 0.892308,
+      "probabilities": [
+        0.095648,
+        0.007481,
+        0.004563,
+        0.892308
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 328.972333,
+      "end_sec": 329.472333,
+      "label": "block",
+      "confidence": 0.954356,
+      "probabilities": [
+        0.954356,
+        0.000693,
+        0.044799,
+        0.000152
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 329.472333,
+      "end_sec": 329.972333,
+      "label": "block",
+      "confidence": 0.750891,
+      "probabilities": [
+        0.750891,
+        0.009852,
+        0.102794,
+        0.136462
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 329.972333,
+      "end_sec": 330.472333,
+      "label": "block",
+      "confidence": 0.592973,
+      "probabilities": [
+        0.592973,
+        0.03641,
+        0.09045,
+        0.280166
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 330.472333,
+      "end_sec": 330.972333,
+      "label": "background",
+      "confidence": 0.878038,
+      "probabilities": [
+        0.119274,
+        0.001189,
+        0.001499,
+        0.878038
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 330.972333,
+      "end_sec": 331.472333,
+      "label": "background",
+      "confidence": 0.936466,
+      "probabilities": [
+        0.062619,
+        0.000343,
+        0.000572,
+        0.936466
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 331.472333,
+      "end_sec": 331.972333,
+      "label": "block",
+      "confidence": 0.511324,
+      "probabilities": [
+        0.511324,
+        0.00108,
+        0.005622,
+        0.481975
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 331.972333,
+      "end_sec": 332.472333,
+      "label": "block",
+      "confidence": 0.938163,
+      "probabilities": [
+        0.938163,
+        0.009364,
+        0.042117,
+        0.010356
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 332.472333,
+      "end_sec": 332.972333,
+      "label": "block",
+      "confidence": 0.964055,
+      "probabilities": [
+        0.964055,
+        0.00017,
+        0.035033,
+        0.000741
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 332.972333,
+      "end_sec": 333.472333,
+      "label": "block",
+      "confidence": 0.812571,
+      "probabilities": [
+        0.812571,
+        0.0215,
+        0.156001,
+        0.009928
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 333.472333,
+      "end_sec": 333.972333,
+      "label": "block",
+      "confidence": 0.786279,
+      "probabilities": [
+        0.786279,
+        0.023648,
+        0.083638,
+        0.106435
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 333.972333,
+      "end_sec": 334.472333,
+      "label": "background",
+      "confidence": 0.877824,
+      "probabilities": [
+        0.120831,
+        0.000505,
+        0.000841,
+        0.877824
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 334.472333,
+      "end_sec": 334.972333,
+      "label": "background",
+      "confidence": 0.846803,
+      "probabilities": [
+        0.151164,
+        0.000777,
+        0.001256,
+        0.846803
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 334.972333,
+      "end_sec": 335.472333,
+      "label": "block",
+      "confidence": 0.58581,
+      "probabilities": [
+        0.58581,
+        0.010566,
+        0.017963,
+        0.385662
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 335.472333,
+      "end_sec": 335.972333,
+      "label": "block",
+      "confidence": 0.943272,
+      "probabilities": [
+        0.943272,
+        0.001383,
+        0.054936,
+        0.000409
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 335.972333,
+      "end_sec": 336.472333,
+      "label": "block",
+      "confidence": 0.770924,
+      "probabilities": [
+        0.770924,
+        0.001993,
+        0.038596,
+        0.188488
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 336.472333,
+      "end_sec": 336.972333,
+      "label": "block",
+      "confidence": 0.912434,
+      "probabilities": [
+        0.912434,
+        0.000852,
+        0.032251,
+        0.054462
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 336.972333,
+      "end_sec": 337.472333,
+      "label": "background",
+      "confidence": 0.931866,
+      "probabilities": [
+        0.064134,
+        0.001305,
+        0.002695,
+        0.931866
+      ],
+      "valid": true,
+      "cut_before": false
+    },
+    {
+      "start_sec": 337.472333,
+      "end_sec": 337.972333,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    },
+    {
+      "start_sec": 337.972333,
+      "end_sec": 366.833133,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    }
+  ],
+  "segments": [
+    {
+      "start_sec": 306.472333,
+      "end_sec": 308.472333,
+      "label": "block",
+      "confidence": 0.774269
+    },
+    {
+      "start_sec": 309.972333,
+      "end_sec": 311.472333,
+      "label": "block",
+      "confidence": 0.854944
+    },
+    {
+      "start_sec": 312.972333,
+      "end_sec": 313.972333,
+      "label": "block",
+      "confidence": 0.731067
+    },
+    {
+      "start_sec": 319.472333,
+      "end_sec": 322.472333,
+      "label": "block",
+      "confidence": 0.634387
+    },
+    {
+      "start_sec": 325.472333,
+      "end_sec": 326.472333,
+      "label": "block",
+      "confidence": 0.83284
+    },
+    {
+      "start_sec": 326.972333,
+      "end_sec": 327.972333,
+      "label": "block",
+      "confidence": 0.702786
+    },
+    {
+      "start_sec": 328.972333,
+      "end_sec": 330.472333,
+      "label": "block",
+      "confidence": 0.766073
+    },
+    {
+      "start_sec": 331.472333,
+      "end_sec": 333.972333,
+      "label": "block",
+      "confidence": 0.802478
+    },
+    {
+      "start_sec": 334.972333,
+      "end_sec": 336.972333,
+      "label": "block",
+      "confidence": 0.80311
+    }
+  ],
+  "metadata": {
+    "checkpoint_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+    "keypoints_sha256": "1a6450660f093c3ae70197a146db99ebb578b05804036f7a918bf16cfc844c7b",
+    "keypoints_path": "/workspace/scratch/ea196d57e186/taekwondo_action_search/data/raw_keypoints/oYFTJE9q79U.npz",
+    "preprocessing": {
+      "target_fps": 30.0,
+      "window_frames": 15,
+      "stride_frames": 15,
+      "feature_mode": "normalized",
+      "min_visibility": 0.3,
+      "min_valid_ratio": 0.9,
+      "max_gap_sec": 0.15,
+      "smoothing": "none",
+      "smoothing_window_sec": 0.17,
+      "smoothing_polyorder": 2,
+      "label_purity": 0.8,
+      "required_joints": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "min_core_joint_fraction": 0.8333333333333334,
+      "anchor_joints": [
+        11,
+        12,
+        23,
+        24
+      ]
+    },
+    "search_settings": {
+      "confidence": 0.5,
+      "min_duration_sec": 0.75,
+      "merge_gap_sec": 0.0
+    },
+    "selection_metric": "val_macro_f1",
+    "split_hash": "3f2f86ee07426f474a8d5dcb780eb54beeb9a71690059d76c663af141700fe97",
+    "device": "cpu",
+    "seed": 2026,
+    "valid_window_count": 55,
+    "total_window_count": 64,
+    "cuts_sec": [
+      305.9723333333333
+    ],
+    "analyzed_start_sec": 305.9723333333333,
+    "analyzed_end_sec": 338.00433333333336,
+    "probability_note": "Softmax scores are not calibrated probabilities of correctness.",
+    "evaluation_role": "validation"
+  }
+}

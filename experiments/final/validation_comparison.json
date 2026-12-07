@@ -1,0 +1,566 @@
+{
+  "groups": [
+    {
+      "experiment": "F0",
+      "seeds": [
+        42,
+        2026,
+        3407
+      ],
+      "runs": [
+        {
+          "experiment": "F0",
+          "seed": 42,
+          "duration_macro_f1": 0.3550476833432907,
+          "duration_accuracy": 0.26887989949748803,
+          "duration_coverage": 0.4101540150753768,
+          "scored_duration_sec": 132.6666666666667,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.16,
+          "event_macro_f1": 0.17320261437908493,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation"
+        },
+        {
+          "experiment": "F0",
+          "seed": 2026,
+          "duration_macro_f1": 0.30664855007114766,
+          "duration_accuracy": 0.23205955025125655,
+          "duration_coverage": 0.39211331155778856,
+          "scored_duration_sec": 132.6666666666667,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.034482758620689655,
+          "event_macro_f1": 0.06666666666666667,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_2026/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_2026/validation"
+        },
+        {
+          "experiment": "F0",
+          "seed": 3407,
+          "duration_macro_f1": 0.3197278194756022,
+          "duration_accuracy": 0.2463000000000004,
+          "duration_coverage": 0.39134295979899475,
+          "scored_duration_sec": 132.6666666666667,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.08163265306122448,
+          "event_macro_f1": 0.1037037037037037,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_3407/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_3407/validation"
+        }
+      ],
+      "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
+      "duration_macro_f1_mean": 0.3271413509633468,
+      "duration_macro_f1_std": 0.02044242911550225,
+      "duration_accuracy_mean": 0.249079816582915,
+      "duration_accuracy_std": 0.015159816727775218,
+      "duration_coverage_mean": 0.39787009547738666,
+      "duration_coverage_std": 0.00869173442512993,
+      "event_f1_mean": 0.09203847056063803,
+      "event_f1_std": 0.051767784378841504,
+      "event_macro_f1_mean": 0.11452432824981844,
+      "event_macro_f1_std": 0.04416100448300337
+    },
+    {
+      "experiment": "F1",
+      "seeds": [
+        42,
+        2026,
+        3407
+      ],
+      "runs": [
+        {
+          "experiment": "F1",
+          "seed": 42,
+          "duration_macro_f1": 0.5647003600964743,
+          "duration_accuracy": 0.49472512311557815,
+          "duration_coverage": 0.8095505050251254,
+          "scored_duration_sec": 132.66666666666674,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.27956989247311825,
+          "event_macro_f1": 0.27322504384961493,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_42/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_42/validation"
+        },
+        {
+          "experiment": "F1",
+          "seed": 2026,
+          "duration_macro_f1": 0.5095276286747263,
+          "duration_accuracy": 0.43173091206030223,
+          "duration_coverage": 0.7841065326633166,
+          "scored_duration_sec": 132.6666666666667,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.26666666666666666,
+          "event_macro_f1": 0.2940529735132434,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_2026/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_2026/validation"
+        },
+        {
+          "experiment": "F1",
+          "seed": 3407,
+          "duration_macro_f1": 0.5683191091068468,
+          "duration_accuracy": 0.4907359371859303,
+          "duration_coverage": 0.802889706030151,
+          "scored_duration_sec": 132.66666666666674,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.3177570093457944,
+          "event_macro_f1": 0.3597678916827853,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_3407/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_3407/validation"
+        }
+      ],
+      "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
+      "duration_macro_f1_mean": 0.5475156992926825,
+      "duration_macro_f1_std": 0.026902217604454527,
+      "duration_accuracy_mean": 0.4723973241206036,
+      "duration_accuracy_std": 0.028801576386128482,
+      "duration_coverage_mean": 0.7988489145728644,
+      "duration_coverage_std": 0.010773267195179067,
+      "event_f1_mean": 0.28799785616185974,
+      "event_f1_std": 0.02169222145872776,
+      "event_macro_f1_mean": 0.3090153030152145,
+      "event_macro_f1_std": 0.03688106655962276
+    },
+    {
+      "experiment": "F2",
+      "seeds": [
+        42,
+        2026,
+        3407
+      ],
+      "runs": [
+        {
+          "experiment": "F2",
+          "seed": 42,
+          "duration_macro_f1": 0.577117250176427,
+          "duration_accuracy": 0.5244238567839198,
+          "duration_coverage": 0.8479690929648241,
+          "scored_duration_sec": 132.6666666666667,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.21487603305785125,
+          "event_macro_f1": 0.21012909053821724,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation"
+        },
+        {
+          "experiment": "F2",
+          "seed": 2026,
+          "duration_macro_f1": 0.5837194757621833,
+          "duration_accuracy": 0.5301032562814079,
+          "duration_coverage": 0.8842145728643217,
+          "scored_duration_sec": 132.6666666666667,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.1925925925925926,
+          "event_macro_f1": 0.23912375609430314,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation"
+        },
+        {
+          "experiment": "F2",
+          "seed": 3407,
+          "duration_macro_f1": 0.5891812942039979,
+          "duration_accuracy": 0.5449841608040203,
+          "duration_coverage": 0.8667095502512562,
+          "scored_duration_sec": 132.6666666666667,
+          "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+          "event_f1": 0.23255813953488377,
+          "event_macro_f1": 0.2552964905203711,
+          "min_duration_sec": 0.2,
+          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
+          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/validation"
+        }
+      ],
+      "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
+      "duration_macro_f1_mean": 0.5833393400475361,
+      "duration_macro_f1_std": 0.0049324548956177295,
+      "duration_accuracy_mean": 0.5331704246231159,
+      "duration_accuracy_std": 0.008669377777634844,
+      "duration_coverage_mean": 0.8662977386934673,
+      "duration_coverage_std": 0.014800020154390933,
+      "event_f1_mean": 0.21334225506177587,
+      "event_f1_std": 0.016351872304725103,
+      "event_macro_f1_mean": 0.23484977905096383,
+      "event_macro_f1_std": 0.01868553210574449
+    }
+  ],
+  "search_alternative": {
+    "experiment": "F2",
+    "seeds": [
+      42,
+      2026,
+      3407
+    ],
+    "runs": [
+      {
+        "experiment": "F2",
+        "seed": 42,
+        "duration_macro_f1": 0.577117250176427,
+        "duration_accuracy": 0.5244238567839198,
+        "duration_coverage": 0.8479690929648241,
+        "scored_duration_sec": 132.6666666666667,
+        "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+        "event_f1": 0.3170731707317073,
+        "event_macro_f1": 0.32814814814814813,
+        "min_duration_sec": 0.75,
+        "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
+        "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75"
+      },
+      {
+        "experiment": "F2",
+        "seed": 2026,
+        "duration_macro_f1": 0.5837194757621833,
+        "duration_accuracy": 0.5301032562814079,
+        "duration_coverage": 0.8842145728643217,
+        "scored_duration_sec": 132.6666666666667,
+        "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+        "event_f1": 0.30952380952380953,
+        "event_macro_f1": 0.37386632280249305,
+        "min_duration_sec": 0.75,
+        "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
+        "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation_min_duration_0p75"
+      },
+      {
+        "experiment": "F2",
+        "seed": 3407,
+        "duration_macro_f1": 0.5891812942039979,
+        "duration_accuracy": 0.5449841608040203,
+        "duration_coverage": 0.8667095502512562,
+        "scored_duration_sec": 132.6666666666667,
+        "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+        "event_f1": 0.38961038961038963,
+        "event_macro_f1": 0.4090643274853802,
+        "min_duration_sec": 0.75,
+        "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
+        "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/validation_min_duration_0p75"
+      }
+    ],
+    "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
+    "duration_macro_f1_mean": 0.5833393400475361,
+    "duration_macro_f1_std": 0.0049324548956177295,
+    "duration_accuracy_mean": 0.5331704246231159,
+    "duration_accuracy_std": 0.008669377777634844,
+    "duration_coverage_mean": 0.8662977386934673,
+    "duration_coverage_std": 0.014800020154390933,
+    "event_f1_mean": 0.3387357899553021,
+    "event_f1_std": 0.03610555710885235,
+    "event_macro_f1_mean": 0.37035959947867375,
+    "event_macro_f1_std": 0.03312682549421378
+  },
+  "selection": {
+    "status": "frozen_from_validation_before_test",
+    "frozen_at_utc": "2026-12-07T13:24:36.421362+00:00",
+    "input_freeze_sha256": "c2fbbfe640096e7b54aed1e4170288a8479d5160e78960be2727bbb0494e5133",
+    "plan_sha256": "1b6d0822bb3d76bb67a81c0d513a195dfc9f09b699e3e7e9922d569eefcc994f",
+    "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
+    "selected_experiment": "F2",
+    "selected_min_duration_sec": 0.75,
+    "representative_seed": 3407,
+    "representative_checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
+    "selection_protocol": {
+      "primary": "highest mean validation duration-weighted operating Macro-F1 across three seeds",
+      "tie_tolerance": 1e-09,
+      "secondary": "mean event F1 at min_duration_sec=.2, numerical ties only",
+      "final_tie": "predeclared F0,F1,F2 order",
+      "search_durations": [
+        0.2,
+        0.75
+      ],
+      "search_selection": "highest mean validation event F1 on selected variant; ties prefer .2",
+      "representative_seed": "highest validation duration Macro-F1; event F1 at selected duration breaks numerical ties; final ties prefer seed order",
+      "test_evaluated": false
+    },
+    "variant_comparison_at_min_duration_0p2": [
+      {
+        "experiment": "F0",
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "runs": [
+          {
+            "experiment": "F0",
+            "seed": 42,
+            "duration_macro_f1": 0.3550476833432907,
+            "duration_accuracy": 0.26887989949748803,
+            "duration_coverage": 0.4101540150753768,
+            "scored_duration_sec": 132.6666666666667,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.16,
+            "event_macro_f1": 0.17320261437908493,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation"
+          },
+          {
+            "experiment": "F0",
+            "seed": 2026,
+            "duration_macro_f1": 0.30664855007114766,
+            "duration_accuracy": 0.23205955025125655,
+            "duration_coverage": 0.39211331155778856,
+            "scored_duration_sec": 132.6666666666667,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.034482758620689655,
+            "event_macro_f1": 0.06666666666666667,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_2026/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_2026/validation"
+          },
+          {
+            "experiment": "F0",
+            "seed": 3407,
+            "duration_macro_f1": 0.3197278194756022,
+            "duration_accuracy": 0.2463000000000004,
+            "duration_coverage": 0.39134295979899475,
+            "scored_duration_sec": 132.6666666666667,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.08163265306122448,
+            "event_macro_f1": 0.1037037037037037,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_3407/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_3407/validation"
+          }
+        ],
+        "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
+        "duration_macro_f1_mean": 0.3271413509633468,
+        "duration_macro_f1_std": 0.02044242911550225,
+        "duration_accuracy_mean": 0.249079816582915,
+        "duration_accuracy_std": 0.015159816727775218,
+        "duration_coverage_mean": 0.39787009547738666,
+        "duration_coverage_std": 0.00869173442512993,
+        "event_f1_mean": 0.09203847056063803,
+        "event_f1_std": 0.051767784378841504,
+        "event_macro_f1_mean": 0.11452432824981844,
+        "event_macro_f1_std": 0.04416100448300337
+      },
+      {
+        "experiment": "F1",
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "runs": [
+          {
+            "experiment": "F1",
+            "seed": 42,
+            "duration_macro_f1": 0.5647003600964743,
+            "duration_accuracy": 0.49472512311557815,
+            "duration_coverage": 0.8095505050251254,
+            "scored_duration_sec": 132.66666666666674,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.27956989247311825,
+            "event_macro_f1": 0.27322504384961493,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_42/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_42/validation"
+          },
+          {
+            "experiment": "F1",
+            "seed": 2026,
+            "duration_macro_f1": 0.5095276286747263,
+            "duration_accuracy": 0.43173091206030223,
+            "duration_coverage": 0.7841065326633166,
+            "scored_duration_sec": 132.6666666666667,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.26666666666666666,
+            "event_macro_f1": 0.2940529735132434,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_2026/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_2026/validation"
+          },
+          {
+            "experiment": "F1",
+            "seed": 3407,
+            "duration_macro_f1": 0.5683191091068468,
+            "duration_accuracy": 0.4907359371859303,
+            "duration_coverage": 0.802889706030151,
+            "scored_duration_sec": 132.66666666666674,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.3177570093457944,
+            "event_macro_f1": 0.3597678916827853,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_3407/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_3407/validation"
+          }
+        ],
+        "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
+        "duration_macro_f1_mean": 0.5475156992926825,
+        "duration_macro_f1_std": 0.026902217604454527,
+        "duration_accuracy_mean": 0.4723973241206036,
+        "duration_accuracy_std": 0.028801576386128482,
+        "duration_coverage_mean": 0.7988489145728644,
+        "duration_coverage_std": 0.010773267195179067,
+        "event_f1_mean": 0.28799785616185974,
+        "event_f1_std": 0.02169222145872776,
+        "event_macro_f1_mean": 0.3090153030152145,
+        "event_macro_f1_std": 0.03688106655962276
+      },
+      {
+        "experiment": "F2",
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "runs": [
+          {
+            "experiment": "F2",
+            "seed": 42,
+            "duration_macro_f1": 0.577117250176427,
+            "duration_accuracy": 0.5244238567839198,
+            "duration_coverage": 0.8479690929648241,
+            "scored_duration_sec": 132.6666666666667,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.21487603305785125,
+            "event_macro_f1": 0.21012909053821724,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation"
+          },
+          {
+            "experiment": "F2",
+            "seed": 2026,
+            "duration_macro_f1": 0.5837194757621833,
+            "duration_accuracy": 0.5301032562814079,
+            "duration_coverage": 0.8842145728643217,
+            "scored_duration_sec": 132.6666666666667,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.1925925925925926,
+            "event_macro_f1": 0.23912375609430314,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation"
+          },
+          {
+            "experiment": "F2",
+            "seed": 3407,
+            "duration_macro_f1": 0.5891812942039979,
+            "duration_accuracy": 0.5449841608040203,
+            "duration_coverage": 0.8667095502512562,
+            "scored_duration_sec": 132.6666666666667,
+            "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+            "event_f1": 0.23255813953488377,
+            "event_macro_f1": 0.2552964905203711,
+            "min_duration_sec": 0.2,
+            "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
+            "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/validation"
+          }
+        ],
+        "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
+        "duration_macro_f1_mean": 0.5833393400475361,
+        "duration_macro_f1_std": 0.0049324548956177295,
+        "duration_accuracy_mean": 0.5331704246231159,
+        "duration_accuracy_std": 0.008669377777634844,
+        "duration_coverage_mean": 0.8662977386934673,
+        "duration_coverage_std": 0.014800020154390933,
+        "event_f1_mean": 0.21334225506177587,
+        "event_f1_std": 0.016351872304725103,
+        "event_macro_f1_mean": 0.23484977905096383,
+        "event_macro_f1_std": 0.01868553210574449
+      }
+    ],
+    "search_duration_comparison": [
+      {
+        "min_duration_sec": 0.2,
+        "event_f1_mean": 0.21334225506177587
+      },
+      {
+        "min_duration_sec": 0.75,
+        "event_f1_mean": 0.3387357899553021
+      }
+    ],
+    "selected_search_runs": [
+      {
+        "experiment": "F2",
+        "seed": 42,
+        "duration_macro_f1": 0.577117250176427,
+        "duration_accuracy": 0.5244238567839198,
+        "duration_coverage": 0.8479690929648241,
+        "scored_duration_sec": 132.6666666666667,
+        "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+        "event_f1": 0.3170731707317073,
+        "event_macro_f1": 0.32814814814814813,
+        "min_duration_sec": 0.75,
+        "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
+        "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75"
+      },
+      {
+        "experiment": "F2",
+        "seed": 2026,
+        "duration_macro_f1": 0.5837194757621833,
+        "duration_accuracy": 0.5301032562814079,
+        "duration_coverage": 0.8842145728643217,
+        "scored_duration_sec": 132.6666666666667,
+        "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+        "event_f1": 0.30952380952380953,
+        "event_macro_f1": 0.37386632280249305,
+        "min_duration_sec": 0.75,
+        "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
+        "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation_min_duration_0p75"
+      },
+      {
+        "experiment": "F2",
+        "seed": 3407,
+        "duration_macro_f1": 0.5891812942039979,
+        "duration_accuracy": 0.5449841608040203,
+        "duration_coverage": 0.8667095502512562,
+        "scored_duration_sec": 132.6666666666667,
+        "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+        "event_f1": 0.38961038961038963,
+        "event_macro_f1": 0.4090643274853802,
+        "min_duration_sec": 0.75,
+        "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
+        "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/validation_min_duration_0p75"
+      }
+    ],
+    "checkpoint_sha256": {
+      "F0": [
+        {
+          "seed": 42,
+          "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/best.pt",
+          "sha256": "1862ee15ba131261edfb08e2b811830817975deb0d01526b4158a6b9afa3b9ea"
+        },
+        {
+          "seed": 2026,
+          "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_2026/best.pt",
+          "sha256": "badf621e4ff577738ca1834a6dc05fa26a49d8ebbc220e76e163266c56587438"
+        },
+        {
+          "seed": 3407,
+          "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_3407/best.pt",
+          "sha256": "2110ff76b99a8241beba96a4c9841c4d9d0911bc49b0923611a073f2027b722d"
+        }
+      ],
+      "F2": [
+        {
+          "seed": 42,
+          "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
+          "sha256": "b1fa46a93e34db86c9548b9ff94dc231990f05d03bbeb8e3b9587c56483662a4"
+        },
+        {
+          "seed": 2026,
+          "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
+          "sha256": "5fc9ade523d1aefaf0f05f3dc631a6bc208fb7e2385ec0101234e8ce431cd2a9"
+        },
+        {
+          "seed": 3407,
+          "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
+          "sha256": "8b949137ca48c68378a169d4c9df12cad9cdf3ad69051a2f8502fcf9d09c5bab"
+        }
+      ]
+    },
+    "annotation_time_sha256": "7e4a5b92fba97f18fcbf9da8313da5976577a8a76eb5e5ecede6b511de5b99d8",
+    "scored_validation_duration_sec": 132.6666666666667,
+    "test_evaluated": false,
+    "test_sources_opened": false
+  },
+  "test_evaluated": false
+}

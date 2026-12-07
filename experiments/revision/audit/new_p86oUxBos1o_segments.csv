@@ -1,0 +1,9 @@
+video_id,start_sec,end_sec,label,status,notes
+p86oUxBos1o,0.533,1.167,block,confirmed,"Low block 1: hand chamber and turn, then clear downward forearm sweep; exclude subsequent held pose."
+p86oUxBos1o,1.533,2.433,kick,confirmed,"Front kick 1: knee chamber, explicit high forward foot extension around 1.8-2.2s and retraction; stop before punch/landing overlap."
+p86oUxBos1o,2.433,2.6,kick,uncertain,Kick-to-punch transition: retracted knee lowers while first punch begins; exclude from clean single-label training.
+p86oUxBos1o,2.6,3.0,punch,confirmed,"Visible consecutive straight punches after kick: first settles and opposite arm extends around 2.77-2.87s; short interval, do not pad with static hold to fit a window."
+p86oUxBos1o,3.467,4.133,block,confirmed,Low block 2: turning chamber followed by downward forearm sweep around 3.97-4.07s; exclude subsequent held pose.
+p86oUxBos1o,4.467,5.4,kick,confirmed,"Front kick 2: chamber, explicit high forward foot extension around 4.8-5.1s and retraction; stop before punch/landing overlap."
+p86oUxBos1o,5.4,5.6,kick,uncertain,Kick-to-punch transition with foot lowering and first punching arm moving; exclude from clean single-label training.
+p86oUxBos1o,5.6,5.967,punch,confirmed,"Visible straight-punch sequence ending with opposite-arm extension around 5.73-5.83s; short interval, no label extension into long terminal hold."

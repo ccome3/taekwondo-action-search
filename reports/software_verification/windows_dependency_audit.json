@@ -1,0 +1,454 @@
+{
+  "target": "CPython3.12 Windows x86-64",
+  "actual_execution_environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "checks": [
+    {
+      "package": "numpy",
+      "pin": "1.26.4",
+      "installed": "1.26.4",
+      "official_metadata_url": "https://pypi.org/pypi/numpy/1.26.4/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "numpy-1.26.4-cp312-cp312-win_amd64.whl",
+          "requires_python": ">=3.9",
+          "sha256": "08beddf13648eb95f8d867350f6a018a4be2e5ad54c8d8caed89ebca558b2818"
+        }
+      ],
+      "official_project_python": ">=3.9",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "scipy",
+      "pin": "1.17.0",
+      "installed": "1.17.0",
+      "official_metadata_url": "https://pypi.org/pypi/scipy/1.17.0/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "scipy-1.17.0-cp312-cp312-win_amd64.whl",
+          "requires_python": ">=3.11",
+          "sha256": "0937a0b0d8d593a198cededd4c439a0ea216a3f36653901ea1f3e4be949056f8"
+        }
+      ],
+      "official_project_python": ">=3.11",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "scikit-learn",
+      "pin": "1.8.0",
+      "installed": "1.8.0",
+      "official_metadata_url": "https://pypi.org/pypi/scikit-learn/1.8.0/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "scikit_learn-1.8.0-cp312-cp312-win_amd64.whl",
+          "requires_python": ">=3.11",
+          "sha256": "35c007dedb2ffe38fe3ee7d201ebac4a2deccd2408e8621d53067733e3c74809"
+        }
+      ],
+      "official_project_python": ">=3.11",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "matplotlib",
+      "pin": "3.10.8",
+      "installed": "3.10.8",
+      "official_metadata_url": "https://pypi.org/pypi/matplotlib/3.10.8/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "matplotlib-3.10.8-cp312-cp312-win_amd64.whl",
+          "requires_python": ">=3.10",
+          "sha256": "dd80ecb295460a5d9d260df63c43f4afbdd832d725a531f008dad1664f458adf"
+        }
+      ],
+      "official_project_python": ">=3.10",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "mediapipe",
+      "pin": "0.10.21",
+      "installed": "0.10.21",
+      "official_metadata_url": "https://pypi.org/pypi/mediapipe/0.10.21/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "mediapipe-0.10.21-cp312-cp312-win_amd64.whl",
+          "requires_python": null,
+          "sha256": "d07b5e69308411161286ea4e48be2ea3e9ab62745143fcb0cb4acced0517e341"
+        }
+      ],
+      "official_project_python": null,
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "opencv-contrib-python",
+      "pin": "4.11.0.86",
+      "installed": "4.11.0.86",
+      "official_metadata_url": "https://pypi.org/pypi/opencv-contrib-python/4.11.0.86/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "opencv_contrib_python-4.11.0.86-cp37-abi3-win_amd64.whl",
+          "requires_python": ">=3.6",
+          "sha256": "654758a9ae8ca9a75fca7b64b19163636534f0eedffe1e14c3d7218988625c8d"
+        }
+      ],
+      "official_project_python": ">=3.6",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "fastapi",
+      "pin": "0.141.1",
+      "installed": "0.141.1",
+      "official_metadata_url": "https://pypi.org/pypi/fastapi/0.141.1/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "fastapi-0.141.1-py3-none-any.whl",
+          "requires_python": ">=3.10",
+          "sha256": "bfb91aa2d334c61cb35ba9a116fc123b3d3df31640b801cf57a7a78ec3f603b3"
+        }
+      ],
+      "official_project_python": ">=3.10",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "uvicorn",
+      "pin": "0.52.1",
+      "installed": "0.52.1",
+      "official_metadata_url": "https://pypi.org/pypi/uvicorn/0.52.1/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "uvicorn-0.52.1-py3-none-any.whl",
+          "requires_python": ">=3.10",
+          "sha256": "e4403f9d93188cf9d1088e9f40e3acd12630e2df8675316704379a7fc20fff6a"
+        }
+      ],
+      "official_project_python": ">=3.10",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "torch",
+      "pin": "2.15.0",
+      "installed": "2.15.0+cpu",
+      "official_metadata_url": "https://pypi.org/pypi/torch/2.15.0/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "torch-2.15.0-cp312-cp312-win_amd64.whl",
+          "requires_python": ">=3.11",
+          "sha256": "f2bd0a3709a7493a6ef2ac5a654111242a854439f7558f910b6b653b56f7504d"
+        }
+      ],
+      "official_project_python": ">=3.11",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    },
+    {
+      "package": "Pillow",
+      "pin": "13.0.0",
+      "installed": "13.0.0",
+      "official_metadata_url": "https://pypi.org/pypi/Pillow/13.0.0/json",
+      "windows_cp312_candidate_wheels": [
+        {
+          "filename": "pillow-13.0.0-cp312-cp312-win_amd64.whl",
+          "requires_python": ">=3.11",
+          "sha256": "ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b"
+        }
+      ],
+      "official_project_python": ">=3.11",
+      "status": "candidate_wheel_found",
+      "installed_matches_pin": true,
+      "python312_satisfies_requires_python": true
+    }
+  ],
+  "windows_installed_or_executed": false,
+  "scope": "Official wheel metadata presence, not a Windows installation test.",
+  "torch_cpu_official_index": {
+    "url": "https://download.pytorch.org/whl/cpu/torch/",
+    "wheel_url": "https://download-r2.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp312-cp312-win_amd64.whl#sha256=5af9fb357790db09e62484b12032304f046c22c4b1895ca88c4cf5987ea369ca",
+    "candidate_found": true
+  },
+  "dependency_resolution": {
+    "success": true,
+    "platform": "win_amd64",
+    "python": "3.12",
+    "marker_environment": "Windows/nt/win32/AMD64/CPython3.12 explicitly simulated for dependency resolution",
+    "mode": "pip --dry-run --ignore-installed --only-binary=:all:; no packages installed",
+    "package_count": 52,
+    "packages": [
+      {
+        "name": "numpy",
+        "version": "1.26.4",
+        "wheel": "numpy-1.26.4-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "scipy",
+        "version": "1.17.0",
+        "wheel": "scipy-1.17.0-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "scikit-learn",
+        "version": "1.8.0",
+        "wheel": "scikit_learn-1.8.0-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "matplotlib",
+        "version": "3.10.8",
+        "wheel": "matplotlib-3.10.8-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "mediapipe",
+        "version": "0.10.21",
+        "wheel": "mediapipe-0.10.21-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "opencv-contrib-python",
+        "version": "4.11.0.86",
+        "wheel": "opencv_contrib_python-4.11.0.86-cp37-abi3-win_amd64.whl"
+      },
+      {
+        "name": "fastapi",
+        "version": "0.141.1",
+        "wheel": "fastapi-0.141.1-py3-none-any.whl"
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.52.1",
+        "wheel": "uvicorn-0.52.1-py3-none-any.whl"
+      },
+      {
+        "name": "torch",
+        "version": "2.15.0+cpu",
+        "wheel": "torch-2.15.0%2Bcpu-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0",
+        "wheel": "pillow-13.0.0-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "protobuf",
+        "version": "4.25.9",
+        "wheel": "protobuf-4.25.9-cp310-abi3-win_amd64.whl"
+      },
+      {
+        "name": "annotated-doc",
+        "version": "0.0.7",
+        "wheel": "annotated_doc-0.0.7-py3-none-any.whl"
+      },
+      {
+        "name": "attrs",
+        "version": "26.1.0",
+        "wheel": "attrs-26.1.0-py3-none-any.whl"
+      },
+      {
+        "name": "click",
+        "version": "8.5.1",
+        "wheel": "click-8.5.1-py3-none-any.whl"
+      },
+      {
+        "name": "contourpy",
+        "version": "1.3.3",
+        "wheel": "contourpy-1.3.3-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "cycler",
+        "version": "0.12.1",
+        "wheel": "cycler-0.12.1-py3-none-any.whl"
+      },
+      {
+        "name": "flatbuffers",
+        "version": "25.12.19",
+        "wheel": "flatbuffers-25.12.19-py2.py3-none-any.whl"
+      },
+      {
+        "name": "fonttools",
+        "version": "4.69.1",
+        "wheel": "fonttools-4.69.1-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "fsspec",
+        "version": "2026.9.0",
+        "wheel": "fsspec-2026.9.0-py3-none-any.whl"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0",
+        "wheel": "h11-0.16.0-py3-none-any.whl"
+      },
+      {
+        "name": "joblib",
+        "version": "1.6.0",
+        "wheel": "joblib-1.6.0-py3-none-any.whl"
+      },
+      {
+        "name": "cloudpickle",
+        "version": "3.1.3",
+        "wheel": "cloudpickle-3.1.3-py3-none-any.whl"
+      },
+      {
+        "name": "kiwisolver",
+        "version": "1.5.1",
+        "wheel": "kiwisolver-1.5.1-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "networkx",
+        "version": "3.7",
+        "wheel": "networkx-3.7-py3-none-any.whl"
+      },
+      {
+        "name": "packaging",
+        "version": "26.4",
+        "wheel": "packaging-26.4-py3-none-any.whl"
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4",
+        "wheel": "pydantic-2.14.4-py3-none-any.whl"
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5",
+        "wheel": "pydantic_core-2.50.5-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0",
+        "wheel": "annotated_types-0.8.0-py3-none-any.whl"
+      },
+      {
+        "name": "pyparsing",
+        "version": "3.3.3",
+        "wheel": "pyparsing-3.3.3-py3-none-any.whl"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0",
+        "wheel": "python_dateutil-4.0.0-py3-none-any.whl"
+      },
+      {
+        "name": "setuptools",
+        "version": "84.2.1",
+        "wheel": "setuptools-84.2.1-py3-none-any.whl"
+      },
+      {
+        "name": "sounddevice",
+        "version": "0.5.6",
+        "wheel": "sounddevice-0.5.6-py3-none-win_amd64.whl"
+      },
+      {
+        "name": "starlette",
+        "version": "1.10.0",
+        "wheel": "starlette-1.10.0-py3-none-any.whl"
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0",
+        "wheel": "anyio-4.16.0-py3-none-any.whl"
+      },
+      {
+        "name": "idna",
+        "version": "3.21",
+        "wheel": "idna-3.21-py3-none-any.whl"
+      },
+      {
+        "name": "sympy",
+        "version": "1.14.0",
+        "wheel": "sympy-1.14.0-py3-none-any.whl"
+      },
+      {
+        "name": "mpmath",
+        "version": "1.3.0",
+        "wheel": "mpmath-1.3.0-py3-none-any.whl"
+      },
+      {
+        "name": "threadpoolctl",
+        "version": "3.8.0",
+        "wheel": "threadpoolctl-3.8.0-py3-none-any.whl"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "wheel": "typing_extensions-4.16.0-py3-none-any.whl"
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5",
+        "wheel": "typing_inspection-0.4.5-py3-none-any.whl"
+      },
+      {
+        "name": "absl-py",
+        "version": "2.5.1",
+        "wheel": "absl_py-2.5.1-py3-none-any.whl"
+      },
+      {
+        "name": "cffi",
+        "version": "2.1.1",
+        "wheel": "cffi-2.1.1-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "filelock",
+        "version": "4.3.3",
+        "wheel": "filelock-4.3.3-py3-none-any.whl"
+      },
+      {
+        "name": "jax",
+        "version": "0.7.1",
+        "wheel": "jax-0.7.1-py3-none-any.whl"
+      },
+      {
+        "name": "jaxlib",
+        "version": "0.7.1",
+        "wheel": "jaxlib-0.7.1-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "ml_dtypes",
+        "version": "0.5.4",
+        "wheel": "ml_dtypes-0.5.4-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "Jinja2",
+        "version": "3.1.6",
+        "wheel": "jinja2-3.1.6-py3-none-any.whl"
+      },
+      {
+        "name": "MarkupSafe",
+        "version": "3.0.4",
+        "wheel": "markupsafe-3.0.4-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "opt_einsum",
+        "version": "3.4.0",
+        "wheel": "opt_einsum-3.4.0-py3-none-any.whl"
+      },
+      {
+        "name": "pycparser",
+        "version": "3.12",
+        "wheel": "pycparser-3.12-py3-none-any.whl"
+      },
+      {
+        "name": "sentencepiece",
+        "version": "0.2.3",
+        "wheel": "sentencepiece-0.2.3-cp312-cp312-win_amd64.whl"
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6",
+        "wheel": "tzdata-2026.6-py2.py3-none-any.whl"
+      }
+    ],
+    "initial_cross_target_caveat": "Unmodified pip --platform still used Linux platform_system for dependency markers. Repeated metadata resolution with Windows marker environment; this does not constitute Windows runtime execution."
+  }
+}

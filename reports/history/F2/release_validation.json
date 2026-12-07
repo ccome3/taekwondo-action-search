@@ -1,0 +1,146 @@
+{
+  "root": "/mnt/data/Taekwondo_Action_Search_Final",
+  "model_hash_validated": true,
+  "original_workspace_reads_blocked": true,
+  "windows_tested": false,
+  "environment": "Linux CPU; package copied to independent /mnt/data directory",
+  "final_inputs": {
+    "status": "verified",
+    "phase": "final",
+    "test_data_opened": false
+  },
+  "pilot_inputs": {
+    "status": "verified",
+    "phase": "pilot",
+    "test_data_opened": false
+  },
+  "test_videos": [
+    {
+      "video_id": "EFH6m9XeJeY",
+      "windows": 302,
+      "segments": 19,
+      "all_predictions_exact_match": true
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "windows": 81,
+      "segments": 5,
+      "all_predictions_exact_match": true
+    },
+    {
+      "video_id": "vZH6vd6SBrQ",
+      "windows": 258,
+      "segments": 8,
+      "all_predictions_exact_match": true
+    }
+  ],
+  "inference_predictions_exact_match": true,
+  "evaluation_metrics_match": true,
+  "model_selection_changed": false,
+  "original_workspace_access_attempts": 0,
+  "final_dataset_regeneration": {
+    "F0": "all arrays match",
+    "F1": "all arrays match",
+    "F2": "all arrays match",
+    "float_rtol": 1e-06,
+    "float_atol": 1e-07,
+    "source": "real frozen inputs, not synthetic fixtures"
+  },
+  "pilot_dataset_regeneration": {
+    "experiments": [
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "counts_match_recorded": true,
+    "source": "historical pilot inputs retained",
+    "array_comparisons": {
+      "E0": {
+        "all_arrays_match": true,
+        "float_rtol": 1e-06,
+        "float_atol": 1e-07
+      },
+      "E1": {
+        "all_arrays_match": true,
+        "float_rtol": 1e-06,
+        "float_atol": 1e-07
+      },
+      "E2": {
+        "all_arrays_match": true,
+        "float_rtol": 1e-06,
+        "float_atol": 1e-07
+      },
+      "E3": {
+        "all_arrays_match": true,
+        "float_rtol": 1e-06,
+        "float_atol": 1e-07
+      },
+      "E4": {
+        "all_arrays_match": true,
+        "float_rtol": 1e-06,
+        "float_atol": 1e-07
+      },
+      "E5": {
+        "all_arrays_match": true,
+        "float_rtol": 1e-06,
+        "float_atol": 1e-07
+      },
+      "E6": {
+        "all_arrays_match": true,
+        "float_rtol": 1e-06,
+        "float_atol": 1e-07
+      }
+    }
+  },
+  "new_reproduction_guard_tests": {
+    "passed": 3,
+    "purpose": "prevent frozen-record replacement and catch rebuilt-array mismatch"
+  },
+  "video_playback_note": "MP4 playback was checked separately; this portability check uses only included keypoints and model.",
+  "stage_full_unit_suite": {
+    "passed": 71,
+    "seconds": 31.019,
+    "log": "reports/software_verification/release_unit_tests.txt"
+  },
+  "frozen_test_cli_reproduction": {
+    "command": "python -m scripts.reproduce_experiments --phase final --stage test --allow-test",
+    "completed": true,
+    "output_separate_from_submitted_records": true,
+    "runs": [
+      {
+        "experiment": "F0",
+        "seed": 42,
+        "all_numeric_metrics_match": true
+      },
+      {
+        "experiment": "F0",
+        "seed": 2026,
+        "all_numeric_metrics_match": true
+      },
+      {
+        "experiment": "F0",
+        "seed": 3407,
+        "all_numeric_metrics_match": true
+      },
+      {
+        "experiment": "F2",
+        "seed": 42,
+        "all_numeric_metrics_match": true
+      },
+      {
+        "experiment": "F2",
+        "seed": 2026,
+        "all_numeric_metrics_match": true
+      },
+      {
+        "experiment": "F2",
+        "seed": 3407,
+        "all_numeric_metrics_match": true
+      }
+    ]
+  }
+}

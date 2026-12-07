@@ -1,0 +1,5580 @@
+[
+  {
+    "video_id": "SXJOaEgkvlQ",
+    "duration_sec": 309.075433,
+    "annotation_coverage": 0.07635676433720316,
+    "complete_annotation": false,
+    "window_label_purity": 0.8,
+    "excluded_ambiguous_or_unannotated_windows": 24,
+    "model_on_valid_windows": {
+      "n_samples": 34,
+      "accuracy": 0.3235294117647059,
+      "macro_f1": 0.12222222222222222,
+      "weighted_f1": 0.4888888888888888,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.3235294117647059,
+      "confusion_matrix": [
+        [
+          11,
+          2,
+          2,
+          19
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 1.0,
+          "recall": 0.3235294117647059,
+          "f1-score": 0.4888888888888889,
+          "support": 34.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 0.3235294117647059,
+        "macro avg": {
+          "precision": 0.25,
+          "recall": 0.08088235294117647,
+          "f1-score": 0.12222222222222222,
+          "support": 34.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.3235294117647059,
+          "f1-score": 0.4888888888888888,
+          "support": 34.0
+        }
+      }
+    },
+    "model_with_pose_abstentions": {
+      "n_samples": 40,
+      "accuracy": 0.275,
+      "macro_f1": 0.10784313725490197,
+      "weighted_f1": 0.4313725490196079,
+      "coverage": 0.85,
+      "abstentions": 6,
+      "covered_accuracy": 0.3235294117647059,
+      "confusion_matrix": [
+        [
+          11,
+          2,
+          2,
+          19,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 1.0,
+          "recall": 0.275,
+          "f1-score": 0.43137254901960786,
+          "support": 40.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 0.3235294117647059,
+          "recall": 0.275,
+          "f1-score": 0.2972972972972973,
+          "support": 40.0
+        },
+        "macro avg": {
+          "precision": 0.25,
+          "recall": 0.06875,
+          "f1-score": 0.10784313725490197,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.275,
+          "f1-score": 0.4313725490196079,
+          "support": 40.0
+        },
+        "accuracy": 0.275
+      }
+    },
+    "operating_with_abstentions": {
+      "n_samples": 40,
+      "accuracy": 0.275,
+      "macro_f1": 0.10784313725490197,
+      "weighted_f1": 0.4313725490196079,
+      "coverage": 0.825,
+      "abstentions": 7,
+      "covered_accuracy": 0.3333333333333333,
+      "confusion_matrix": [
+        [
+          11,
+          2,
+          2,
+          18,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 1.0,
+          "recall": 0.275,
+          "f1-score": 0.43137254901960786,
+          "support": 40.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 0.3333333333333333,
+          "recall": 0.275,
+          "f1-score": 0.3013698630136986,
+          "support": 40.0
+        },
+        "macro avg": {
+          "precision": 0.25,
+          "recall": 0.06875,
+          "f1-score": 0.10784313725490197,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.275,
+          "f1-score": 0.4313725490196079,
+          "support": 40.0
+        },
+        "accuracy": 0.275
+      }
+    },
+    "events": {
+      "iou_threshold": 0.5,
+      "matching": "maximum cardinality then total IoU; class-aware one-to-one",
+      "scored_duration_sec": 23.600000000000023,
+      "overall": {
+        "true_positives": 1,
+        "false_positives": 5,
+        "false_negatives": 9,
+        "support": 10,
+        "precision": 0.16666666666666666,
+        "recall": 0.1,
+        "f1": 0.125,
+        "false_positives_per_minute": 12.711864406779648,
+        "mean_matched_iou": 0.8530633333333298,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.3085670000000107
+      },
+      "per_class": {
+        "block": {
+          "true_positives": 1,
+          "false_positives": 5,
+          "false_negatives": 9,
+          "support": 10,
+          "precision": 0.16666666666666666,
+          "recall": 0.1,
+          "f1": 0.125,
+          "false_positives_per_minute": 12.711864406779648,
+          "mean_matched_iou": 0.8530633333333298,
+          "start_mae_sec": 0.0,
+          "end_mae_sec": 0.3085670000000107
+        },
+        "kick": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "punch": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        }
+      },
+      "macro_f1": 0.041666666666666664,
+      "matches": [
+        {
+          "prediction_index": 2,
+          "truth_index": 4,
+          "label": "block",
+          "iou": 0.8530633333333298,
+          "start_error_sec": 0.0,
+          "end_error_sec": -0.3085670000000107
+        }
+      ],
+      "false_positive_indices": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "false_negative_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "predictions": [
+        {
+          "start_sec": 228.491433,
+          "end_sec": 229.3,
+          "label": "block",
+          "confidence": 0.662088,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 229.8,
+          "end_sec": 229.991433,
+          "label": "block",
+          "confidence": 0.662088,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 238.7,
+          "end_sec": 240.491433,
+          "label": "block",
+          "confidence": 0.749777,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 245.491433,
+          "end_sec": 246.6,
+          "label": "block",
+          "confidence": 0.782275,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 251.491433,
+          "end_sec": 252.2,
+          "label": "block",
+          "confidence": 0.726782,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 252.9,
+          "end_sec": 252.991433,
+          "label": "block",
+          "confidence": 0.726782,
+          "clipped_to_annotation": true
+        }
+      ],
+      "truth": [
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 227.0,
+          "end_sec": 229.3,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 1: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 229.8,
+          "end_sec": 232.3,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 2: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 232.7,
+          "end_sec": 235.1,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 3: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 235.7,
+          "end_sec": 238.2,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 4: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 238.7,
+          "end_sec": 240.8,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 5: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 241.2,
+          "end_sec": 243.6,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 6: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 244.0,
+          "end_sec": 246.6,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 7: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 247.1,
+          "end_sec": 249.4,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 8: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 249.8,
+          "end_sec": 252.2,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 9: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "SXJOaEgkvlQ",
+          "start_sec": 252.9,
+          "end_sec": 255.0,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted low-block repetition 10: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+        }
+      ]
+    },
+    "window_predictions": [
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 226.991433,
+        "end_sec": 227.491433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.740538
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 227.491433,
+        "end_sec": 227.991433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.42255
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 227.991433,
+        "end_sec": 228.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.94313
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 228.491433,
+        "end_sec": 228.991433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.557014
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 229.991433,
+        "end_sec": 230.491433,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 230.491433,
+        "end_sec": 230.991433,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 230.991433,
+        "end_sec": 231.491433,
+        "true_label": "block",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.940135
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 231.491433,
+        "end_sec": 231.991433,
+        "true_label": "block",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.617664
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 232.991433,
+        "end_sec": 233.491433,
+        "true_label": "block",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.715936
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 233.491433,
+        "end_sec": 233.991433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.946975
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 233.991433,
+        "end_sec": 234.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.965237
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 234.491433,
+        "end_sec": 234.991433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.674
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 235.991433,
+        "end_sec": 236.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.689919
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 236.491433,
+        "end_sec": 236.991433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.989718
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 236.991433,
+        "end_sec": 237.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.976095
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 237.491433,
+        "end_sec": 237.991433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.903362
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 238.991433,
+        "end_sec": 239.491433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.921492
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 239.491433,
+        "end_sec": 239.991433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.742941
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 239.991433,
+        "end_sec": 240.491433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.558793
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 241.491433,
+        "end_sec": 241.991433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.863718
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 241.991433,
+        "end_sec": 242.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.989057
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 242.491433,
+        "end_sec": 242.991433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.97022
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 242.991433,
+        "end_sec": 243.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.92952
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 243.991433,
+        "end_sec": 244.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.878547
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 244.491433,
+        "end_sec": 244.991433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.749282
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 244.991433,
+        "end_sec": 245.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.648293
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 245.491433,
+        "end_sec": 245.991433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.785001
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 245.991433,
+        "end_sec": 246.491433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.826552
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 247.491433,
+        "end_sec": 247.991433,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 247.991433,
+        "end_sec": 248.491433,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 248.491433,
+        "end_sec": 248.991433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.559978
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 248.991433,
+        "end_sec": 249.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.628212
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 249.991433,
+        "end_sec": 250.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.689629
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 250.491433,
+        "end_sec": 250.991433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.918889
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 250.991433,
+        "end_sec": 251.491433,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.921621
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 251.491433,
+        "end_sec": 251.991433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.656648
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 252.991433,
+        "end_sec": 253.491433,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 253.491433,
+        "end_sec": 253.991433,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 253.991433,
+        "end_sec": 254.491433,
+        "true_label": "block",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.981766
+      },
+      {
+        "video_id": "SXJOaEgkvlQ",
+        "start_sec": 254.491433,
+        "end_sec": 254.991433,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.635583
+      }
+    ]
+  },
+  {
+    "video_id": "oYFTJE9q79U",
+    "duration_sec": 366.833133,
+    "annotation_coverage": 0.060245375926824926,
+    "complete_annotation": false,
+    "window_label_purity": 0.8,
+    "excluded_ambiguous_or_unannotated_windows": 25,
+    "model_on_valid_windows": {
+      "n_samples": 32,
+      "accuracy": 0.59375,
+      "macro_f1": 0.18627450980392157,
+      "weighted_f1": 0.7450980392156863,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.59375,
+      "confusion_matrix": [
+        [
+          19,
+          2,
+          1,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 1.0,
+          "recall": 0.59375,
+          "f1-score": 0.7450980392156863,
+          "support": 32.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 0.59375,
+        "macro avg": {
+          "precision": 0.25,
+          "recall": 0.1484375,
+          "f1-score": 0.18627450980392157,
+          "support": 32.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.59375,
+          "f1-score": 0.7450980392156863,
+          "support": 32.0
+        }
+      }
+    },
+    "model_with_pose_abstentions": {
+      "n_samples": 39,
+      "accuracy": 0.48717948717948717,
+      "macro_f1": 0.16379310344827586,
+      "weighted_f1": 0.6551724137931034,
+      "coverage": 0.8205128205128205,
+      "abstentions": 7,
+      "covered_accuracy": 0.59375,
+      "confusion_matrix": [
+        [
+          19,
+          2,
+          1,
+          10,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 1.0,
+          "recall": 0.48717948717948717,
+          "f1-score": 0.6551724137931034,
+          "support": 39.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 0.59375,
+          "recall": 0.48717948717948717,
+          "f1-score": 0.5352112676056338,
+          "support": 39.0
+        },
+        "macro avg": {
+          "precision": 0.25,
+          "recall": 0.12179487179487179,
+          "f1-score": 0.16379310344827586,
+          "support": 39.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.48717948717948717,
+          "f1-score": 0.6551724137931034,
+          "support": 39.0
+        },
+        "accuracy": 0.48717948717948717
+      }
+    },
+    "operating_with_abstentions": {
+      "n_samples": 39,
+      "accuracy": 0.46153846153846156,
+      "macro_f1": 0.15789473684210525,
+      "weighted_f1": 0.631578947368421,
+      "coverage": 0.7435897435897436,
+      "abstentions": 10,
+      "covered_accuracy": 0.6206896551724138,
+      "confusion_matrix": [
+        [
+          18,
+          2,
+          1,
+          8,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 1.0,
+          "recall": 0.46153846153846156,
+          "f1-score": 0.631578947368421,
+          "support": 39.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "micro avg": {
+          "precision": 0.6206896551724138,
+          "recall": 0.46153846153846156,
+          "f1-score": 0.5294117647058824,
+          "support": 39.0
+        },
+        "macro avg": {
+          "precision": 0.25,
+          "recall": 0.11538461538461539,
+          "f1-score": 0.15789473684210525,
+          "support": 39.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.46153846153846156,
+          "f1-score": 0.631578947368421,
+          "support": 39.0
+        },
+        "accuracy": 0.46153846153846156
+      }
+    },
+    "events": {
+      "iou_threshold": 0.5,
+      "matching": "maximum cardinality then total IoU; class-aware one-to-one",
+      "scored_duration_sec": 22.099999999999966,
+      "overall": {
+        "true_positives": 3,
+        "false_positives": 6,
+        "false_negatives": 7,
+        "support": 10,
+        "precision": 0.3333333333333333,
+        "recall": 0.3,
+        "f1": 0.3157894736842105,
+        "false_positives_per_minute": 16.28959276018102,
+        "mean_matched_iou": 0.911666515151511,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.19433366666667476
+      },
+      "per_class": {
+        "block": {
+          "true_positives": 3,
+          "false_positives": 5,
+          "false_negatives": 7,
+          "support": 10,
+          "precision": 0.375,
+          "recall": 0.3,
+          "f1": 0.33333333333333326,
+          "false_positives_per_minute": 13.574660633484184,
+          "mean_matched_iou": 0.911666515151511,
+          "start_mae_sec": 0.0,
+          "end_mae_sec": 0.19433366666667476
+        },
+        "kick": {
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 2.7149321266968367,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "punch": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        }
+      },
+      "macro_f1": 0.11111111111111109,
+      "matches": [
+        {
+          "prediction_index": 0,
+          "truth_index": 0,
+          "label": "block",
+          "iou": 0.7601513636363587,
+          "start_error_sec": 0.0,
+          "end_error_sec": -0.5276670000000081
+        },
+        {
+          "prediction_index": 2,
+          "truth_index": 2,
+          "label": "block",
+          "iou": 0.9874240909090871,
+          "start_error_sec": 0.0,
+          "end_error_sec": -0.027667000000008102
+        },
+        {
+          "prediction_index": 7,
+          "truth_index": 8,
+          "label": "block",
+          "iou": 0.9874240909090871,
+          "start_error_sec": 0.0,
+          "end_error_sec": -0.027667000000008102
+        }
+      ],
+      "false_positive_indices": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "false_negative_indices": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "predictions": [
+        {
+          "start_sec": 306.8,
+          "end_sec": 308.472333,
+          "label": "block",
+          "confidence": 0.808377,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 309.972333,
+          "end_sec": 310.972333,
+          "label": "block",
+          "confidence": 0.858012,
+          "clipped_to_annotation": false
+        },
+        {
+          "start_sec": 312.8,
+          "end_sec": 314.972333,
+          "label": "block",
+          "confidence": 0.723654,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 317.972333,
+          "end_sec": 318.3,
+          "label": "block",
+          "confidence": 0.807773,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 319.4,
+          "end_sec": 319.972333,
+          "label": "kick",
+          "confidence": 0.740199,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 320.972333,
+          "end_sec": 321.5,
+          "label": "block",
+          "confidence": 0.885895,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 325.6,
+          "end_sec": 326.472333,
+          "label": "block",
+          "confidence": 0.712768,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 331.8,
+          "end_sec": 333.972333,
+          "label": "block",
+          "confidence": 0.797703,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 334.972333,
+          "end_sec": 335.972333,
+          "label": "block",
+          "confidence": 0.831941,
+          "clipped_to_annotation": false
+        }
+      ],
+      "truth": [
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 306.8,
+          "end_sec": 309.0,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 1: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 309.8,
+          "end_sec": 312.0,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 2: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 312.8,
+          "end_sec": 315.0,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 3: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 315.8,
+          "end_sec": 318.3,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 4: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 319.4,
+          "end_sec": 321.5,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 5: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 322.5,
+          "end_sec": 324.5,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 6: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 325.6,
+          "end_sec": 327.5,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 7: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 328.4,
+          "end_sec": 330.8,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 8: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 331.8,
+          "end_sec": 334.0,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 9: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        },
+        {
+          "video_id": "oYFTJE9q79U",
+          "start_sec": 334.8,
+          "end_sec": 337.2,
+          "label": "block",
+          "status": "confirmed",
+          "notes": "Counted inner-forearm middle-block repetition 10: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+        }
+      ]
+    },
+    "window_predictions": [
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 306.972333,
+        "end_sec": 307.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.916492
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 307.472333,
+        "end_sec": 307.972333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.865474
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 307.972333,
+        "end_sec": 308.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.721068
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 308.472333,
+        "end_sec": 308.972333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.492602
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 309.972333,
+        "end_sec": 310.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.821443
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 310.472333,
+        "end_sec": 310.972333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.89458
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 310.972333,
+        "end_sec": 311.472333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.765626
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 311.472333,
+        "end_sec": 311.972333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.878556
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 312.972333,
+        "end_sec": 313.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.94629
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 313.472333,
+        "end_sec": 313.972333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.892078
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 313.972333,
+        "end_sec": 314.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.664917
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 314.472333,
+        "end_sec": 314.972333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.598978
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 315.972333,
+        "end_sec": 316.472333,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 316.472333,
+        "end_sec": 316.972333,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 316.972333,
+        "end_sec": 317.472333,
+        "true_label": "block",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.785952
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 317.472333,
+        "end_sec": 317.972333,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 319.472333,
+        "end_sec": 319.972333,
+        "true_label": "block",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.941185
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 319.972333,
+        "end_sec": 320.472333,
+        "true_label": "block",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.770783
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 320.472333,
+        "end_sec": 320.972333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.465477
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 320.972333,
+        "end_sec": 321.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.933571
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 322.472333,
+        "end_sec": 322.972333,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 322.972333,
+        "end_sec": 323.472333,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 323.472333,
+        "end_sec": 323.972333,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 323.972333,
+        "end_sec": 324.472333,
+        "true_label": "block",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 325.972333,
+        "end_sec": 326.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.619673
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 326.472333,
+        "end_sec": 326.972333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.806867
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 326.972333,
+        "end_sec": 327.472333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.475838
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 328.472333,
+        "end_sec": 328.972333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.742944
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 328.972333,
+        "end_sec": 329.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.995738
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 329.472333,
+        "end_sec": 329.972333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.804206
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 329.972333,
+        "end_sec": 330.472333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.890756
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 331.972333,
+        "end_sec": 332.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.979337
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 332.472333,
+        "end_sec": 332.972333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.911411
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 332.972333,
+        "end_sec": 333.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.792624
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 333.472333,
+        "end_sec": 333.972333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.760985
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 334.972333,
+        "end_sec": 335.472333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.680715
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 335.472333,
+        "end_sec": 335.972333,
+        "true_label": "block",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.983167
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 335.972333,
+        "end_sec": 336.472333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.861708
+      },
+      {
+        "video_id": "oYFTJE9q79U",
+        "start_sec": 336.472333,
+        "end_sec": 336.972333,
+        "true_label": "block",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.667904
+      }
+    ]
+  },
+  {
+    "video_id": "l8m06qzbQPo",
+    "duration_sec": 252.885967,
+    "annotation_coverage": 0.06247875351659977,
+    "complete_annotation": false,
+    "window_label_purity": 0.8,
+    "excluded_ambiguous_or_unannotated_windows": 23,
+    "model_on_valid_windows": {
+      "n_samples": 24,
+      "accuracy": 0.7083333333333334,
+      "macro_f1": 0.35119047619047616,
+      "weighted_f1": 0.7896825396825397,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.7083333333333334,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          15,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.9375,
+          "recall": 0.75,
+          "f1-score": 0.8333333333333334,
+          "support": 20.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1-score": 0.5714285714285714,
+          "support": 4.0
+        },
+        "accuracy": 0.7083333333333334,
+        "macro avg": {
+          "precision": 0.40104166666666663,
+          "recall": 0.3125,
+          "f1-score": 0.35119047619047616,
+          "support": 24.0
+        },
+        "weighted avg": {
+          "precision": 0.8923611111111112,
+          "recall": 0.7083333333333334,
+          "f1-score": 0.7896825396825397,
+          "support": 24.0
+        }
+      }
+    },
+    "model_with_pose_abstentions": {
+      "n_samples": 25,
+      "accuracy": 0.68,
+      "macro_f1": 0.34555984555984554,
+      "weighted_f1": 0.7725096525096525,
+      "coverage": 0.96,
+      "abstentions": 1,
+      "covered_accuracy": 0.7083333333333334,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          15,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.9375,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.8108108108108109,
+          "support": 21.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1-score": 0.5714285714285714,
+          "support": 4.0
+        },
+        "micro avg": {
+          "precision": 0.7083333333333334,
+          "recall": 0.68,
+          "f1-score": 0.6938775510204082,
+          "support": 25.0
+        },
+        "macro avg": {
+          "precision": 0.40104166666666663,
+          "recall": 0.3035714285714286,
+          "f1-score": 0.34555984555984554,
+          "support": 25.0
+        },
+        "weighted avg": {
+          "precision": 0.8941666666666667,
+          "recall": 0.68,
+          "f1-score": 0.7725096525096525,
+          "support": 25.0
+        },
+        "accuracy": 0.68
+      }
+    },
+    "operating_with_abstentions": {
+      "n_samples": 25,
+      "accuracy": 0.68,
+      "macro_f1": 0.34555984555984554,
+      "weighted_f1": 0.7725096525096525,
+      "coverage": 0.96,
+      "abstentions": 1,
+      "covered_accuracy": 0.7083333333333334,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          15,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.9375,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.8108108108108109,
+          "support": 21.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1-score": 0.5714285714285714,
+          "support": 4.0
+        },
+        "micro avg": {
+          "precision": 0.7083333333333334,
+          "recall": 0.68,
+          "f1-score": 0.6938775510204082,
+          "support": 25.0
+        },
+        "macro avg": {
+          "precision": 0.40104166666666663,
+          "recall": 0.3035714285714286,
+          "f1-score": 0.34555984555984554,
+          "support": 25.0
+        },
+        "weighted avg": {
+          "precision": 0.8941666666666667,
+          "recall": 0.68,
+          "f1-score": 0.7725096525096525,
+          "support": 25.0
+        },
+        "accuracy": 0.68
+      }
+    },
+    "events": {
+      "iou_threshold": 0.5,
+      "matching": "maximum cardinality then total IoU; class-aware one-to-one",
+      "scored_duration_sec": 15.799999999999983,
+      "overall": {
+        "true_positives": 6,
+        "false_positives": 8,
+        "false_negatives": 4,
+        "support": 10,
+        "precision": 0.42857142857142855,
+        "recall": 0.6,
+        "f1": 0.5,
+        "false_positives_per_minute": 30.379746835443072,
+        "mean_matched_iou": 0.7741200244200312,
+        "start_mae_sec": 0.0492666666666679,
+        "end_mae_sec": 0.26849999999998886
+      },
+      "per_class": {
+        "block": {
+          "true_positives": 0,
+          "false_positives": 8,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 30.379746835443072,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "kick": {
+          "true_positives": 6,
+          "false_positives": 0,
+          "false_negatives": 4,
+          "support": 10,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.7499999999999999,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": 0.7741200244200312,
+          "start_mae_sec": 0.0492666666666679,
+          "end_mae_sec": 0.26849999999998886
+        },
+        "punch": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        }
+      },
+      "macro_f1": 0.24999999999999997,
+      "matches": [
+        {
+          "prediction_index": 1,
+          "truth_index": 0,
+          "label": "kick",
+          "iou": 0.5985333333333452,
+          "start_error_sec": 0.0,
+          "end_error_sec": -0.6021999999999821
+        },
+        {
+          "prediction_index": 2,
+          "truth_index": 1,
+          "label": "kick",
+          "iou": 0.7142857142857258,
+          "start_error_sec": 0.19780000000000086,
+          "end_error_sec": -0.2021999999999764
+        },
+        {
+          "prediction_index": 3,
+          "truth_index": 2,
+          "label": "kick",
+          "iou": 0.7142857142857114,
+          "start_error_sec": 0.09780000000000655,
+          "end_error_sec": -0.30219999999999914
+        },
+        {
+          "prediction_index": 4,
+          "truth_index": 3,
+          "label": "kick",
+          "iou": 0.6906153846153924,
+          "start_error_sec": 0.0,
+          "end_error_sec": -0.40219999999999345
+        },
+        {
+          "prediction_index": 12,
+          "truth_index": 7,
+          "label": "kick",
+          "iou": 1.0,
+          "start_error_sec": 0.0,
+          "end_error_sec": 0.0
+        },
+        {
+          "prediction_index": 13,
+          "truth_index": 8,
+          "label": "kick",
+          "iou": 0.9270000000000131,
+          "start_error_sec": 0.0,
+          "end_error_sec": -0.10219999999998208
+        }
+      ],
+      "false_positive_indices": [
+        0,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "false_negative_indices": [
+        4,
+        5,
+        6,
+        9
+      ],
+      "predictions": [
+        {
+          "start_sec": 199.4,
+          "end_sec": 199.9978,
+          "label": "block",
+          "confidence": 0.716997,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 201.6,
+          "end_sec": 202.4978,
+          "label": "kick",
+          "confidence": 0.99426,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 203.9978,
+          "end_sec": 204.9978,
+          "label": "kick",
+          "confidence": 0.997944,
+          "clipped_to_annotation": false
+        },
+        {
+          "start_sec": 205.9978,
+          "end_sec": 206.9978,
+          "label": "kick",
+          "confidence": 0.999994,
+          "clipped_to_annotation": false
+        },
+        {
+          "start_sec": 208.1,
+          "end_sec": 208.9978,
+          "label": "kick",
+          "confidence": 0.762069,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 208.9978,
+          "end_sec": 209.4,
+          "label": "block",
+          "confidence": 0.730669,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 210.1,
+          "end_sec": 210.4978,
+          "label": "block",
+          "confidence": 0.730669,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 210.9978,
+          "end_sec": 211.5,
+          "label": "block",
+          "confidence": 0.806219,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 212.2,
+          "end_sec": 212.4978,
+          "label": "block",
+          "confidence": 0.806219,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 212.9978,
+          "end_sec": 213.6,
+          "label": "block",
+          "confidence": 0.812454,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 214.3,
+          "end_sec": 214.4978,
+          "label": "block",
+          "confidence": 0.812454,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 215.4978,
+          "end_sec": 215.7,
+          "label": "block",
+          "confidence": 0.862629,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 216.5,
+          "end_sec": 217.9,
+          "label": "kick",
+          "confidence": 0.956126,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 218.7,
+          "end_sec": 219.9978,
+          "label": "kick",
+          "confidence": 0.991158,
+          "clipped_to_annotation": true
+        }
+      ],
+      "truth": [
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 201.6,
+          "end_sec": 203.1,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 203.8,
+          "end_sec": 205.2,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 205.9,
+          "end_sec": 207.3,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 208.1,
+          "end_sec": 209.4,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 210.1,
+          "end_sec": 211.5,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 212.2,
+          "end_sec": 213.6,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 214.3,
+          "end_sec": 215.7,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 216.5,
+          "end_sec": 217.9,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 218.7,
+          "end_sec": 220.1,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "start_sec": 220.8,
+          "end_sec": 222.0,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8."
+        }
+      ]
+    },
+    "window_predictions": [
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 199.4978,
+        "end_sec": 199.9978,
+        "true_label": "background",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.622959
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 199.9978,
+        "end_sec": 200.4978,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.763933
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 200.4978,
+        "end_sec": 200.9978,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.807725
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 200.9978,
+        "end_sec": 201.4978,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.640205
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 201.9978,
+        "end_sec": 202.4978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 1.0
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 202.4978,
+        "end_sec": 202.9978,
+        "true_label": "kick",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.609049
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 203.9978,
+        "end_sec": 204.4978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999998
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 204.4978,
+        "end_sec": 204.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.995889
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 205.9978,
+        "end_sec": 206.4978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999995
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 206.4978,
+        "end_sec": 206.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999993
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 208.4978,
+        "end_sec": 208.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.529579
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 208.9978,
+        "end_sec": 209.4978,
+        "true_label": "kick",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.783756
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 210.4978,
+        "end_sec": 210.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.985079
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 210.9978,
+        "end_sec": 211.4978,
+        "true_label": "kick",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.668104
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 212.4978,
+        "end_sec": 212.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999676
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 212.9978,
+        "end_sec": 213.4978,
+        "true_label": "kick",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.646747
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 214.4978,
+        "end_sec": 214.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999883
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 214.9978,
+        "end_sec": 215.4978,
+        "true_label": "kick",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.659864
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 216.4978,
+        "end_sec": 216.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999822
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 216.9978,
+        "end_sec": 217.4978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 1.0
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 217.4978,
+        "end_sec": 217.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.868556
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 218.9978,
+        "end_sec": 219.4978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 1.0
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 219.4978,
+        "end_sec": 219.9978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.996202
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 220.9978,
+        "end_sec": 221.4978,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 1.0
+      },
+      {
+        "video_id": "l8m06qzbQPo",
+        "start_sec": 221.4978,
+        "end_sec": 221.9978,
+        "true_label": "kick",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      }
+    ]
+  },
+  {
+    "video_id": "pur4QMR9xmg",
+    "duration_sec": 266.232633,
+    "annotation_coverage": 0.07587349369000923,
+    "complete_annotation": false,
+    "window_label_purity": 0.8,
+    "excluded_ambiguous_or_unannotated_windows": 32,
+    "model_on_valid_windows": {
+      "n_samples": 38,
+      "accuracy": 0.9736842105263158,
+      "macro_f1": 0.4807692307692308,
+      "weighted_f1": 0.98582995951417,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.9736842105263158,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          6
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        },
+        "background": {
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.9230769230769231,
+          "support": 7.0
+        },
+        "accuracy": 0.9736842105263158,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.4642857142857143,
+          "f1-score": 0.4807692307692308,
+          "support": 38.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.9736842105263158,
+          "f1-score": 0.98582995951417,
+          "support": 38.0
+        }
+      }
+    },
+    "model_with_pose_abstentions": {
+      "n_samples": 38,
+      "accuracy": 0.9736842105263158,
+      "macro_f1": 0.4807692307692308,
+      "weighted_f1": 0.98582995951417,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.9736842105263158,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          6
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        },
+        "background": {
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.9230769230769231,
+          "support": 7.0
+        },
+        "accuracy": 0.9736842105263158,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.4642857142857143,
+          "f1-score": 0.4807692307692308,
+          "support": 38.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.9736842105263158,
+          "f1-score": 0.98582995951417,
+          "support": 38.0
+        }
+      }
+    },
+    "operating_with_abstentions": {
+      "n_samples": 38,
+      "accuracy": 0.9736842105263158,
+      "macro_f1": 0.4807692307692308,
+      "weighted_f1": 0.98582995951417,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.9736842105263158,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          31,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          6
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        },
+        "background": {
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.9230769230769231,
+          "support": 7.0
+        },
+        "accuracy": 0.9736842105263158,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.4642857142857143,
+          "f1-score": 0.4807692307692308,
+          "support": 38.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.9736842105263158,
+          "f1-score": 0.98582995951417,
+          "support": 38.0
+        }
+      }
+    },
+    "events": {
+      "iou_threshold": 0.5,
+      "matching": "maximum cardinality then total IoU; class-aware one-to-one",
+      "scored_duration_sec": 20.200000000000045,
+      "overall": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 0.9832422360248445,
+        "start_mae_sec": 0.2698000000000036,
+        "end_mae_sec": 0.0
+      },
+      "per_class": {
+        "block": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "kick": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "punch": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": 0.9832422360248445,
+          "start_mae_sec": 0.2698000000000036,
+          "end_mae_sec": 0.0
+        }
+      },
+      "macro_f1": 0.3333333333333333,
+      "matches": [
+        {
+          "prediction_index": 0,
+          "truth_index": 0,
+          "label": "punch",
+          "iou": 0.9832422360248445,
+          "start_error_sec": 0.2698000000000036,
+          "end_error_sec": 0.0
+        }
+      ],
+      "false_positive_indices": [],
+      "false_negative_indices": [],
+      "predictions": [
+        {
+          "start_sec": 179.4698,
+          "end_sec": 195.3,
+          "label": "punch",
+          "confidence": 0.947549,
+          "clipped_to_annotation": true
+        }
+      ],
+      "truth": [
+        {
+          "video_id": "pur4QMR9xmg",
+          "start_sec": 179.2,
+          "end_sec": 195.3,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Full-body frontal numbered sequence of ten sitting-stance middle punches."
+        }
+      ]
+    },
+    "window_predictions": [
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 172.9698,
+        "end_sec": 173.4698,
+        "true_label": "background",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.717852
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 173.4698,
+        "end_sec": 173.9698,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.904225
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 173.9698,
+        "end_sec": 174.4698,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.937607
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 174.4698,
+        "end_sec": 174.9698,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.935194
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 174.9698,
+        "end_sec": 175.4698,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.944737
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 179.4698,
+        "end_sec": 179.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.921636
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 179.9698,
+        "end_sec": 180.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.867641
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 180.4698,
+        "end_sec": 180.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.871236
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 180.9698,
+        "end_sec": 181.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.794309
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 181.4698,
+        "end_sec": 181.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.982394
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 181.9698,
+        "end_sec": 182.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.966712
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 182.4698,
+        "end_sec": 182.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.929347
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 182.9698,
+        "end_sec": 183.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.965664
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 183.4698,
+        "end_sec": 183.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.983895
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 183.9698,
+        "end_sec": 184.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.811553
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 184.4698,
+        "end_sec": 184.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.98273
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 184.9698,
+        "end_sec": 185.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.970728
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 185.4698,
+        "end_sec": 185.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.968242
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 185.9698,
+        "end_sec": 186.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.971288
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 186.4698,
+        "end_sec": 186.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.972873
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 186.9698,
+        "end_sec": 187.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.985237
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 187.4698,
+        "end_sec": 187.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.985677
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 187.9698,
+        "end_sec": 188.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.988962
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 188.4698,
+        "end_sec": 188.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.985436
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 188.9698,
+        "end_sec": 189.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.956806
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 189.4698,
+        "end_sec": 189.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.948408
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 189.9698,
+        "end_sec": 190.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.987791
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 190.4698,
+        "end_sec": 190.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.972871
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 190.9698,
+        "end_sec": 191.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.96448
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 191.4698,
+        "end_sec": 191.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.984
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 191.9698,
+        "end_sec": 192.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.947716
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 192.4698,
+        "end_sec": 192.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.854752
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 192.9698,
+        "end_sec": 193.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.982908
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 193.4698,
+        "end_sec": 193.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.975232
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 193.9698,
+        "end_sec": 194.4698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.957984
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 194.4698,
+        "end_sec": 194.9698,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.991998
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 195.4698,
+        "end_sec": 195.9698,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.500143
+      },
+      {
+        "video_id": "pur4QMR9xmg",
+        "start_sec": 195.9698,
+        "end_sec": 196.4698,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.823597
+      }
+    ]
+  },
+  {
+    "video_id": "uaEgPwE10pM",
+    "duration_sec": 223.756867,
+    "annotation_coverage": 0.1005555731167796,
+    "complete_annotation": false,
+    "window_label_purity": 0.8,
+    "excluded_ambiguous_or_unannotated_windows": 31,
+    "model_on_valid_windows": {
+      "n_samples": 36,
+      "accuracy": 0.6111111111111112,
+      "macro_f1": 0.3319327731092437,
+      "weighted_f1": 0.7175536881419233,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.6111111111111112,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          5,
+          0,
+          18
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.3076923076923077,
+          "f1-score": 0.47058823529411764,
+          "support": 13.0
+        },
+        "background": {
+          "precision": 0.9473684210526315,
+          "recall": 0.782608695652174,
+          "f1-score": 0.8571428571428571,
+          "support": 23.0
+        },
+        "accuracy": 0.6111111111111112,
+        "macro avg": {
+          "precision": 0.48684210526315785,
+          "recall": 0.27257525083612044,
+          "f1-score": 0.3319327731092437,
+          "support": 36.0
+        },
+        "weighted avg": {
+          "precision": 0.9663742690058478,
+          "recall": 0.6111111111111112,
+          "f1-score": 0.7175536881419233,
+          "support": 36.0
+        }
+      }
+    },
+    "model_with_pose_abstentions": {
+      "n_samples": 41,
+      "accuracy": 0.5365853658536586,
+      "macro_f1": 0.3051948051948052,
+      "weighted_f1": 0.6404814697497624,
+      "coverage": 0.8780487804878049,
+      "abstentions": 5,
+      "covered_accuracy": 0.6111111111111112,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          2,
+          4,
+          1,
+          5
+        ],
+        [
+          0,
+          5,
+          0,
+          18,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.36363636363636365,
+          "support": 18.0
+        },
+        "background": {
+          "precision": 0.9473684210526315,
+          "recall": 0.782608695652174,
+          "f1-score": 0.8571428571428571,
+          "support": 23.0
+        },
+        "micro avg": {
+          "precision": 0.6111111111111112,
+          "recall": 0.5365853658536586,
+          "f1-score": 0.5714285714285714,
+          "support": 41.0
+        },
+        "macro avg": {
+          "precision": 0.48684210526315785,
+          "recall": 0.25120772946859904,
+          "f1-score": 0.3051948051948052,
+          "support": 41.0
+        },
+        "weighted avg": {
+          "precision": 0.9704749679075737,
+          "recall": 0.5365853658536586,
+          "f1-score": 0.6404814697497624,
+          "support": 41.0
+        },
+        "accuracy": 0.5365853658536586
+      }
+    },
+    "operating_with_abstentions": {
+      "n_samples": 41,
+      "accuracy": 0.4878048780487805,
+      "macro_f1": 0.2909090909090909,
+      "weighted_f1": 0.6084257206208427,
+      "coverage": 0.8292682926829268,
+      "abstentions": 7,
+      "covered_accuracy": 0.5882352941176471,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          2,
+          4,
+          1,
+          5
+        ],
+        [
+          0,
+          5,
+          0,
+          16,
+          2
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.36363636363636365,
+          "support": 18.0
+        },
+        "background": {
+          "precision": 0.9411764705882353,
+          "recall": 0.6956521739130435,
+          "f1-score": 0.8,
+          "support": 23.0
+        },
+        "micro avg": {
+          "precision": 0.5882352941176471,
+          "recall": 0.4878048780487805,
+          "f1-score": 0.5333333333333333,
+          "support": 41.0
+        },
+        "macro avg": {
+          "precision": 0.4852941176470588,
+          "recall": 0.22946859903381642,
+          "f1-score": 0.2909090909090909,
+          "support": 41.0
+        },
+        "weighted avg": {
+          "precision": 0.9670014347202296,
+          "recall": 0.4878048780487805,
+          "f1-score": 0.6084257206208427,
+          "support": 41.0
+        },
+        "accuracy": 0.4878048780487805
+      }
+    },
+    "events": {
+      "iou_threshold": 0.5,
+      "matching": "maximum cardinality then total IoU; class-aware one-to-one",
+      "scored_duration_sec": 22.50000000000003,
+      "overall": {
+        "true_positives": 0,
+        "false_positives": 4,
+        "false_negatives": 4,
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 10.666666666666654,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "per_class": {
+        "block": {
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 2.6666666666666634,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "kick": {
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 2.6666666666666634,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "punch": {
+          "true_positives": 0,
+          "false_positives": 2,
+          "false_negatives": 4,
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 5.333333333333327,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        }
+      },
+      "macro_f1": 0.0,
+      "matches": [],
+      "false_positive_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "false_negative_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        {
+          "start_sec": 147.473167,
+          "end_sec": 147.5,
+          "label": "punch",
+          "confidence": 0.750864,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 159.473167,
+          "end_sec": 160.473167,
+          "label": "kick",
+          "confidence": 0.747363,
+          "clipped_to_annotation": false
+        },
+        {
+          "start_sec": 162.473167,
+          "end_sec": 163.973167,
+          "label": "block",
+          "confidence": 0.713238,
+          "clipped_to_annotation": false
+        },
+        {
+          "start_sec": 171.973167,
+          "end_sec": 173.473167,
+          "label": "punch",
+          "confidence": 0.652471,
+          "clipped_to_annotation": false
+        }
+      ],
+      "truth": [
+        {
+          "video_id": "uaEgPwE10pM",
+          "start_sec": 144.6,
+          "end_sec": 147.5,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Full body side view; advancing walking-stance punch and recovery."
+        },
+        {
+          "video_id": "uaEgPwE10pM",
+          "start_sec": 149.1,
+          "end_sec": 150.7,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Full body side view; next advancing punch."
+        },
+        {
+          "video_id": "uaEgPwE10pM",
+          "start_sec": 162.2,
+          "end_sec": 165.5,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Slow full-body advancing punch with explicit chamber and extension."
+        },
+        {
+          "video_id": "uaEgPwE10pM",
+          "start_sec": 171.2,
+          "end_sec": 174.3,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Full-body repeated advancing punch; ends before upper-body close-up cut."
+        }
+      ]
+    },
+    "window_predictions": [
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 139.973167,
+        "end_sec": 140.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.589984
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 140.473167,
+        "end_sec": 140.973167,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.708012
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 140.973167,
+        "end_sec": 141.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.943034
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 141.473167,
+        "end_sec": 141.973167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.939211
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 141.973167,
+        "end_sec": 142.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.503879
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 142.473167,
+        "end_sec": 142.973167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.788724
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 142.973167,
+        "end_sec": 143.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.903624
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 143.473167,
+        "end_sec": 143.973167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.982887
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 143.973167,
+        "end_sec": 144.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.929668
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 144.973167,
+        "end_sec": 145.473167,
+        "true_label": "punch",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 145.473167,
+        "end_sec": 145.973167,
+        "true_label": "punch",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 145.973167,
+        "end_sec": 146.473167,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.871954
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 146.473167,
+        "end_sec": 146.973167,
+        "true_label": "punch",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.961255
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 146.973167,
+        "end_sec": 147.473167,
+        "true_label": "punch",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.862356
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 149.473167,
+        "end_sec": 149.973167,
+        "true_label": "punch",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 149.973167,
+        "end_sec": 150.473167,
+        "true_label": "punch",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 154.973167,
+        "end_sec": 155.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.968899
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 155.473167,
+        "end_sec": 155.973167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.737381
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 155.973167,
+        "end_sec": 156.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.760249
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 156.473167,
+        "end_sec": 156.973167,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.845556
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 156.973167,
+        "end_sec": 157.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.52741
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 157.473167,
+        "end_sec": 157.973167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.360499
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 157.973167,
+        "end_sec": 158.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.983683
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 158.473167,
+        "end_sec": 158.973167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.862948
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 158.973167,
+        "end_sec": 159.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.348572
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 159.473167,
+        "end_sec": 159.973167,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.973802
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 159.973167,
+        "end_sec": 160.473167,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.520924
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 160.473167,
+        "end_sec": 160.973167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.549862
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 160.973167,
+        "end_sec": 161.473167,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.530346
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 161.473167,
+        "end_sec": 161.973167,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.944706
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 162.473167,
+        "end_sec": 162.973167,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.91801
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 162.973167,
+        "end_sec": 163.473167,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.558865
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 163.473167,
+        "end_sec": 163.973167,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.66284
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 163.973167,
+        "end_sec": 164.473167,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.667413
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 164.473167,
+        "end_sec": 164.973167,
+        "true_label": "punch",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.692393
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 164.973167,
+        "end_sec": 165.473167,
+        "true_label": "punch",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 171.473167,
+        "end_sec": 171.973167,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.789534
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 171.973167,
+        "end_sec": 172.473167,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.520052
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 172.473167,
+        "end_sec": 172.973167,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.896857
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 172.973167,
+        "end_sec": 173.473167,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.540503
+      },
+      {
+        "video_id": "uaEgPwE10pM",
+        "start_sec": 173.473167,
+        "end_sec": 173.973167,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.807882
+      }
+    ]
+  },
+  {
+    "video_id": "hB5GQRfAvPQ",
+    "duration_sec": 26.766667,
+    "annotation_coverage": 0.7945205380508027,
+    "complete_annotation": false,
+    "window_label_purity": 0.8,
+    "excluded_ambiguous_or_unannotated_windows": 13,
+    "model_on_valid_windows": {
+      "n_samples": 39,
+      "accuracy": 0.5641025641025641,
+      "macro_f1": 0.24369747899159663,
+      "weighted_f1": 0.5537599655246713,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.5641025641025641,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          5,
+          1,
+          5
+        ],
+        [
+          2,
+          0,
+          0,
+          21
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.0625,
+          "f1-score": 0.11764705882352941,
+          "support": 16.0
+        },
+        "background": {
+          "precision": 0.8076923076923077,
+          "recall": 0.9130434782608695,
+          "f1-score": 0.8571428571428571,
+          "support": 23.0
+        },
+        "accuracy": 0.5641025641025641,
+        "macro avg": {
+          "precision": 0.4519230769230769,
+          "recall": 0.24388586956521738,
+          "f1-score": 0.24369747899159663,
+          "support": 39.0
+        },
+        "weighted avg": {
+          "precision": 0.8865877712031559,
+          "recall": 0.5641025641025641,
+          "f1-score": 0.5537599655246713,
+          "support": 39.0
+        }
+      }
+    },
+    "model_with_pose_abstentions": {
+      "n_samples": 40,
+      "accuracy": 0.55,
+      "macro_f1": 0.23941176470588235,
+      "weighted_f1": 0.5510588235294118,
+      "coverage": 0.975,
+      "abstentions": 1,
+      "covered_accuracy": 0.5641025641025641,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          5,
+          1,
+          5,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          21,
+          1
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.0625,
+          "f1-score": 0.11764705882352941,
+          "support": 16.0
+        },
+        "background": {
+          "precision": 0.8076923076923077,
+          "recall": 0.875,
+          "f1-score": 0.84,
+          "support": 24.0
+        },
+        "micro avg": {
+          "precision": 0.5641025641025641,
+          "recall": 0.55,
+          "f1-score": 0.5569620253164557,
+          "support": 40.0
+        },
+        "macro avg": {
+          "precision": 0.4519230769230769,
+          "recall": 0.234375,
+          "f1-score": 0.23941176470588235,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 0.8846153846153847,
+          "recall": 0.55,
+          "f1-score": 0.5510588235294118,
+          "support": 40.0
+        },
+        "accuracy": 0.55
+      }
+    },
+    "operating_with_abstentions": {
+      "n_samples": 40,
+      "accuracy": 0.475,
+      "macro_f1": 0.22506393861892585,
+      "weighted_f1": 0.5166240409207161,
+      "coverage": 0.8,
+      "abstentions": 8,
+      "covered_accuracy": 0.59375,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          3,
+          1,
+          4,
+          4
+        ],
+        [
+          2,
+          0,
+          0,
+          18,
+          4
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.0625,
+          "f1-score": 0.11764705882352941,
+          "support": 16.0
+        },
+        "background": {
+          "precision": 0.8181818181818182,
+          "recall": 0.75,
+          "f1-score": 0.782608695652174,
+          "support": 24.0
+        },
+        "micro avg": {
+          "precision": 0.59375,
+          "recall": 0.475,
+          "f1-score": 0.5277777777777778,
+          "support": 40.0
+        },
+        "macro avg": {
+          "precision": 0.4545454545454546,
+          "recall": 0.203125,
+          "f1-score": 0.22506393861892585,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 0.890909090909091,
+          "recall": 0.475,
+          "f1-score": 0.5166240409207161,
+          "support": 40.0
+        },
+        "accuracy": 0.475
+      }
+    },
+    "events": {
+      "iou_threshold": 0.5,
+      "matching": "maximum cardinality then total IoU; class-aware one-to-one",
+      "scored_duration_sec": 21.266666666666666,
+      "overall": {
+        "true_positives": 0,
+        "false_positives": 3,
+        "false_negatives": 4,
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 8.463949843260188,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "per_class": {
+        "block": {
+          "true_positives": 0,
+          "false_positives": 2,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 5.6426332288401255,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "kick": {
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 2.8213166144200628,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "punch": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 4,
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        }
+      },
+      "macro_f1": 0.0,
+      "matches": [],
+      "false_positive_indices": [
+        0,
+        1,
+        2
+      ],
+      "false_negative_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "predictions": [
+        {
+          "start_sec": 2.0,
+          "end_sec": 3.0,
+          "label": "kick",
+          "confidence": 0.819435,
+          "clipped_to_annotation": false
+        },
+        {
+          "start_sec": 8.0,
+          "end_sec": 9.5,
+          "label": "block",
+          "confidence": 0.693642,
+          "clipped_to_annotation": false
+        },
+        {
+          "start_sec": 12.5,
+          "end_sec": 13.25,
+          "label": "block",
+          "confidence": 0.864178,
+          "clipped_to_annotation": true
+        }
+      ],
+      "truth": [
+        {
+          "video_id": "hB5GQRfAvPQ",
+          "start_sec": 1.5,
+          "end_sec": 4.0,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Body punch#1; visible arm chamber, forward fist extension and brief terminal pose. First two face sideways; last two advance toward camera. Full body visible; actual0.25s review."
+        },
+        {
+          "video_id": "hB5GQRfAvPQ",
+          "start_sec": 6.5,
+          "end_sec": 9.0,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Body punch#2; visible arm chamber, forward fist extension and brief terminal pose. First two face sideways; last two advance toward camera. Full body visible; actual0.25s review."
+        },
+        {
+          "video_id": "hB5GQRfAvPQ",
+          "start_sec": 11.5,
+          "end_sec": 13.25,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Body punch#3; visible arm chamber, forward fist extension and brief terminal pose. First two face sideways; last two advance toward camera. Full body visible; actual0.25s review."
+        },
+        {
+          "video_id": "hB5GQRfAvPQ",
+          "start_sec": 14.0,
+          "end_sec": 15.75,
+          "label": "punch",
+          "status": "confirmed",
+          "notes": "Body punch#4; visible arm chamber, forward fist extension and brief terminal pose. First two face sideways; last two advance toward camera. Full body visible; actual0.25s review."
+        }
+      ]
+    },
+    "window_predictions": [
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 0.0,
+        "end_sec": 0.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.596493
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 0.5,
+        "end_sec": 1.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.587961
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 1.0,
+        "end_sec": 1.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.673664
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 1.5,
+        "end_sec": 2.0,
+        "true_label": "punch",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.560408
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 2.0,
+        "end_sec": 2.5,
+        "true_label": "punch",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.997853
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 2.5,
+        "end_sec": 3.0,
+        "true_label": "punch",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.641018
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 3.0,
+        "end_sec": 3.5,
+        "true_label": "punch",
+        "model_label": "kick",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.481143
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 3.5,
+        "end_sec": 4.0,
+        "true_label": "punch",
+        "model_label": "punch",
+        "operating_label": "punch",
+        "valid_pose": true,
+        "confidence": 0.682622
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 4.0,
+        "end_sec": 4.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.993295
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 4.5,
+        "end_sec": 5.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.405465
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 5.0,
+        "end_sec": 5.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.503527
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 5.5,
+        "end_sec": 6.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.851762
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 6.0,
+        "end_sec": 6.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.830344
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 6.5,
+        "end_sec": 7.0,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.823455
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 7.0,
+        "end_sec": 7.5,
+        "true_label": "punch",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.85762
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 7.5,
+        "end_sec": 8.0,
+        "true_label": "punch",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.431272
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 8.0,
+        "end_sec": 8.5,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.708191
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 8.5,
+        "end_sec": 9.0,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.622762
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 9.0,
+        "end_sec": 9.5,
+        "true_label": "background",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.749974
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 9.5,
+        "end_sec": 10.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.379013
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 10.0,
+        "end_sec": 10.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.751159
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 10.5,
+        "end_sec": 11.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.870885
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 11.0,
+        "end_sec": 11.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.86152
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 11.5,
+        "end_sec": 12.0,
+        "true_label": "punch",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.595095
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 12.0,
+        "end_sec": 12.5,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.379563
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 12.5,
+        "end_sec": 13.0,
+        "true_label": "punch",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.847431
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 14.0,
+        "end_sec": 14.5,
+        "true_label": "punch",
+        "model_label": "kick",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.463084
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 14.5,
+        "end_sec": 15.0,
+        "true_label": "punch",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.911422
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 15.0,
+        "end_sec": 15.5,
+        "true_label": "punch",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.814824
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 21.0,
+        "end_sec": 21.5,
+        "true_label": "background",
+        "model_label": "unknown",
+        "operating_label": "unknown",
+        "valid_pose": false,
+        "confidence": 0.0
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 21.5,
+        "end_sec": 22.0,
+        "true_label": "background",
+        "model_label": "block",
+        "operating_label": "block",
+        "valid_pose": true,
+        "confidence": 0.538034
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 22.0,
+        "end_sec": 22.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.83723
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 22.5,
+        "end_sec": 23.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.527233
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 23.0,
+        "end_sec": 23.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "unknown",
+        "valid_pose": true,
+        "confidence": 0.433518
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 23.5,
+        "end_sec": 24.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.815315
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 24.0,
+        "end_sec": 24.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.845289
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 24.5,
+        "end_sec": 25.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.849173
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 25.0,
+        "end_sec": 25.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.8733
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 25.5,
+        "end_sec": 26.0,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.879618
+      },
+      {
+        "video_id": "hB5GQRfAvPQ",
+        "start_sec": 26.0,
+        "end_sec": 26.5,
+        "true_label": "background",
+        "model_label": "background",
+        "operating_label": "background",
+        "valid_pose": true,
+        "confidence": 0.87622
+      }
+    ]
+  },
+  {
+    "video_id": "Xu94CP3hqOg",
+    "duration_sec": 48.866667,
+    "annotation_coverage": 0.14733969885852885,
+    "complete_annotation": false,
+    "window_label_purity": 0.8,
+    "excluded_ambiguous_or_unannotated_windows": 87,
+    "model_on_valid_windows": {
+      "n_samples": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.1875,
+      "weighted_f1": 0.45,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.6,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 6.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 4.0
+        },
+        "accuracy": 0.6,
+        "macro avg": {
+          "precision": 0.15,
+          "recall": 0.25,
+          "f1-score": 0.1875,
+          "support": 10.0
+        },
+        "weighted avg": {
+          "precision": 0.36,
+          "recall": 0.6,
+          "f1-score": 0.45,
+          "support": 10.0
+        }
+      }
+    },
+    "model_with_pose_abstentions": {
+      "n_samples": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.1875,
+      "weighted_f1": 0.45,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.6,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 6.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 4.0
+        },
+        "accuracy": 0.6,
+        "macro avg": {
+          "precision": 0.15,
+          "recall": 0.25,
+          "f1-score": 0.1875,
+          "support": 10.0
+        },
+        "weighted avg": {
+          "precision": 0.36,
+          "recall": 0.6,
+          "f1-score": 0.45,
+          "support": 10.0
+        }
+      }
+    },
+    "operating_with_abstentions": {
+      "n_samples": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.1875,
+      "weighted_f1": 0.45,
+      "coverage": 1.0,
+      "abstentions": 0,
+      "covered_accuracy": 0.6,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "classification_report": {
+        "block": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "kick": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1-score": 0.75,
+          "support": 6.0
+        },
+        "punch": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "background": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 4.0
+        },
+        "accuracy": 0.6,
+        "macro avg": {
+          "precision": 0.15,
+          "recall": 0.25,
+          "f1-score": 0.1875,
+          "support": 10.0
+        },
+        "weighted avg": {
+          "precision": 0.36,
+          "recall": 0.6,
+          "f1-score": 0.45,
+          "support": 10.0
+        }
+      }
+    },
+    "events": {
+      "iou_threshold": 0.5,
+      "matching": "maximum cardinality then total IoU; class-aware one-to-one",
+      "scored_duration_sec": 7.20000000000001,
+      "overall": {
+        "true_positives": 2,
+        "false_positives": 1,
+        "false_negatives": 1,
+        "support": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "false_positives_per_minute": 8.333333333333321,
+        "mean_matched_iou": 0.6676829268292668,
+        "start_mae_sec": 0.5,
+        "end_mae_sec": 0.12500000000000355
+      },
+      "per_class": {
+        "block": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        },
+        "kick": {
+          "true_positives": 2,
+          "false_positives": 1,
+          "false_negatives": 1,
+          "support": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "false_positives_per_minute": 8.333333333333321,
+          "mean_matched_iou": 0.6676829268292668,
+          "start_mae_sec": 0.5,
+          "end_mae_sec": 0.12500000000000355
+        },
+        "punch": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positives_per_minute": 0.0,
+          "mean_matched_iou": null,
+          "start_mae_sec": null,
+          "end_mae_sec": null
+        }
+      },
+      "macro_f1": 0.2222222222222222,
+      "matches": [
+        {
+          "prediction_index": 0,
+          "truth_index": 0,
+          "label": "kick",
+          "iou": 0.7499999999999967,
+          "start_error_sec": -0.25,
+          "end_error_sec": 0.15000000000000568
+        },
+        {
+          "prediction_index": 1,
+          "truth_index": 1,
+          "label": "kick",
+          "iou": 0.5853658536585368,
+          "start_error_sec": -0.75,
+          "end_error_sec": 0.10000000000000142
+        }
+      ],
+      "false_positive_indices": [
+        2
+      ],
+      "false_negative_indices": [
+        2
+      ],
+      "predictions": [
+        {
+          "start_sec": 39.35,
+          "end_sec": 40.95,
+          "label": "kick",
+          "confidence": 0.986067,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 41.05,
+          "end_sec": 43.1,
+          "label": "kick",
+          "confidence": 0.986067,
+          "clipped_to_annotation": true
+        },
+        {
+          "start_sec": 43.3,
+          "end_sec": 46.5,
+          "label": "kick",
+          "confidence": 0.986067,
+          "clipped_to_annotation": true
+        }
+      ],
+      "truth": [
+        {
+          "video_id": "Xu94CP3hqOg",
+          "start_sec": 39.6,
+          "end_sec": 40.8,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Front kick1 in user-selected final section; preparation, visible extension at40.0-40.1s and landing by40.7s.0.1s actual-frame review."
+        },
+        {
+          "video_id": "Xu94CP3hqOg",
+          "start_sec": 41.8,
+          "end_sec": 43.0,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Front kick2; preparation, visible extension at42.2-42.3s and landing by42.9s.0.1s actual-frame review; no long hold."
+        },
+        {
+          "video_id": "Xu94CP3hqOg",
+          "start_sec": 43.9,
+          "end_sec": 45.2,
+          "label": "kick",
+          "status": "confirmed",
+          "notes": "Front kick3; preparatory arm/body shift at43.9s, knee lift, visible extension at44.3-44.5s and landing by45.1s.0.1s review."
+        }
+      ]
+    },
+    "window_predictions": [
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 39.5,
+        "end_sec": 40.0,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999996
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 40.0,
+        "end_sec": 40.5,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 1.0
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 41.0,
+        "end_sec": 41.5,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.939761
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 42.0,
+        "end_sec": 42.5,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 1.0
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 42.5,
+        "end_sec": 43.0,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999931
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 43.5,
+        "end_sec": 44.0,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.999926
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 44.0,
+        "end_sec": 44.5,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 1.0
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 44.5,
+        "end_sec": 45.0,
+        "true_label": "kick",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 1.0
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 45.5,
+        "end_sec": 46.0,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.990211
+      },
+      {
+        "video_id": "Xu94CP3hqOg",
+        "start_sec": 46.0,
+        "end_sec": 46.5,
+        "true_label": "background",
+        "model_label": "kick",
+        "operating_label": "kick",
+        "valid_pose": true,
+        "confidence": 0.986608
+      }
+    ]
+  }
+]

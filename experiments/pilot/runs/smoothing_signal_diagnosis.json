@@ -1,0 +1,10 @@
+{
+  "train": {
+    "unsmoothed_median_second_difference_rms": 0.02575201727449894,
+    "savgol_median_second_difference_rms": 0.013054685667157173
+  },
+  "val": {
+    "unsmoothed_median_second_difference_rms": 0.03712357580661774,
+    "savgol_median_second_difference_rms": 0.023565955460071564
+  }
+}

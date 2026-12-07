@@ -1,0 +1,977 @@
+{
+  "scope": "Read-only post-test training-data audit; all existing annotations, models, validation and test results left unchanged.",
+  "method": "All 21 confirmed kick intervals from the three assigned original MP4 files reviewed as actual-frame contact sheets every 0.1 seconds with 0.2-second margins; boundary precision approximately +/-0.1 seconds.",
+  "annotation_file_sha256": "79a2f91c38886c5b0afb6c5e003f3d8174d522d6d6c3773ab01707f635495b64",
+  "summary": {
+    "confirmed_intervals_reviewed": 21,
+    "contains_actual_front_kick": 21,
+    "wrong_action_class_intervals": 0,
+    "long_chamber_hold_intervals": 6,
+    "short_hold_window_review": 1,
+    "optional_landed_guard_tail_trims": 13,
+    "clean_retained": 1
+  },
+  "observations": [
+    "No whole interval was merely standing or a non-kick action: all21 contain visible front-kick extension.",
+    "All6 SSc intervals contain approximately0.9–1.2 seconds of raised-knee hold after a rapid kick, conflicting with the project long-hold-exclusion rule and generating hold-only kick windows.",
+    "13 BSU intervals contain actual complete kicks but typically0.3–0.5 seconds of post-landing guard at the end. These are boundary noise rather than false class labels.",
+    "Some valid windows can contain initial lift or final recovery without maximum extension; this is not by itself a semantic label error when the label policy deliberately includes preparation/recovery. Long isolated holds are the clear problem.",
+    "Do not stretch candidate boundaries to force a 0.5-second window to pass purity. Lost window counts should be measured honestly or solved through a separately validated sampling change."
+  ],
+  "segments": [
+    {
+      "video_id": "D01r29wCzwI",
+      "start_sec": 297.55,
+      "end_sec": 298.6,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_01_297.55_298.6.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "retain",
+      "evidence": "정상 앞차기. 무릎을 들고 앞쪽으로 뻗은 뒤 지면으로 복귀한다.",
+      "extension_interval_sec": [
+        297.85,
+        298.15
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 298.55,
+      "conservative_motion_candidate_sec": [
+        297.55,
+        298.55
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 297.4966333333333,
+          "end_sec": 297.9966333333333
+        },
+        {
+          "start_sec": 297.9966333333333,
+          "end_sec": 298.4966333333333
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "D01r29wCzwI",
+      "start_sec": 313.2,
+      "end_sec": 314.7,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_02_313.2_314.7.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "review_short_hold_window",
+      "evidence": "실제 앞차기이나 재접기 뒤 약0.3초 무릎을 유지한다. 314.0초 이후 독립 창에는 타격 신전 없이 유지·내리기만 들어간다.",
+      "extension_interval_sec": [
+        313.5,
+        313.8
+      ],
+      "stable_hold_intervals_sec": [
+        [
+          313.9,
+          314.2
+        ]
+      ],
+      "first_landed_stance_sec": 314.6,
+      "conservative_motion_candidate_sec": [
+        313.2,
+        313.9
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 313.4966333333333,
+          "end_sec": 313.9966333333333
+        },
+        {
+          "start_sec": 313.9966333333333,
+          "end_sec": 314.4966333333333
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "start_sec": 676.1,
+      "end_sec": 678.6,
+      "fps": 30.0,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/SScEiYDPZPQ_01_676.1_678.6.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "75506a16ab59e3428218c3adcb158113dadca19e8949345631a061ad2bf7e8b7",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "split_long_hold",
+      "evidence": "실제 앞차기 뒤 약1.2초 무릎 유지, 이후 내리기와 이미 선 자세까지 포함한다.",
+      "extension_interval_sec": [
+        676.35,
+        676.55
+      ],
+      "stable_hold_intervals_sec": [
+        [
+          676.6,
+          677.8
+        ]
+      ],
+      "first_landed_stance_sec": 678.3,
+      "conservative_motion_candidate_sec": [
+        676.1,
+        676.6
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 676.0,
+          "end_sec": 676.5
+        },
+        {
+          "start_sec": 676.5,
+          "end_sec": 677.0
+        },
+        {
+          "start_sec": 677.0,
+          "end_sec": 677.5
+        },
+        {
+          "start_sec": 677.5,
+          "end_sec": 678.0
+        },
+        {
+          "start_sec": 678.0,
+          "end_sec": 678.5
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": "small lower-leg subtitle overlap"
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "start_sec": 679.8,
+      "end_sec": 682.0,
+      "fps": 30.0,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/SScEiYDPZPQ_02_679.8_682.0.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "75506a16ab59e3428218c3adcb158113dadca19e8949345631a061ad2bf7e8b7",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "split_long_hold",
+      "evidence": "실제 앞차기 뒤 약1.0초 무릎 유지. 현재 시작 이전679.7초부터 준비 움직임이 보인다.",
+      "extension_interval_sec": [
+        680.0,
+        680.15
+      ],
+      "stable_hold_intervals_sec": [
+        [
+          680.3,
+          681.3
+        ]
+      ],
+      "first_landed_stance_sec": 681.9,
+      "conservative_motion_candidate_sec": [
+        679.7,
+        680.3
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 680.0,
+          "end_sec": 680.5
+        },
+        {
+          "start_sec": 680.5,
+          "end_sec": 681.0
+        },
+        {
+          "start_sec": 681.0,
+          "end_sec": 681.5
+        },
+        {
+          "start_sec": 681.5,
+          "end_sec": 682.0
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": "small lower-leg subtitle overlap"
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "start_sec": 686.2,
+      "end_sec": 688.6,
+      "fps": 30.0,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/SScEiYDPZPQ_03_686.2_688.6.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "75506a16ab59e3428218c3adcb158113dadca19e8949345631a061ad2bf7e8b7",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "split_long_hold",
+      "evidence": "반대 방향 앞차기 뒤 약1.0초 무릎 유지. 688.3초에는 이미 두 발이 지면에 있다.",
+      "extension_interval_sec": [
+        686.45,
+        686.6
+      ],
+      "stable_hold_intervals_sec": [
+        [
+          686.7,
+          687.7
+        ]
+      ],
+      "first_landed_stance_sec": 688.3,
+      "conservative_motion_candidate_sec": [
+        686.2,
+        686.7
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 686.5,
+          "end_sec": 687.0
+        },
+        {
+          "start_sec": 687.0,
+          "end_sec": 687.5
+        },
+        {
+          "start_sec": 687.5,
+          "end_sec": 688.0
+        },
+        {
+          "start_sec": 688.0,
+          "end_sec": 688.5
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": "small lower-leg subtitle overlap"
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "start_sec": 689.8,
+      "end_sec": 691.8,
+      "fps": 30.0,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/SScEiYDPZPQ_04_689.8_691.8.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "75506a16ab59e3428218c3adcb158113dadca19e8949345631a061ad2bf7e8b7",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "split_long_hold",
+      "evidence": "실제 앞차기 뒤 약0.9초 무릎 유지.",
+      "extension_interval_sec": [
+        690.0,
+        690.2
+      ],
+      "stable_hold_intervals_sec": [
+        [
+          690.3,
+          691.2
+        ]
+      ],
+      "first_landed_stance_sec": 691.7,
+      "conservative_motion_candidate_sec": [
+        689.8,
+        690.3
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 690.0,
+          "end_sec": 690.5
+        },
+        {
+          "start_sec": 690.5,
+          "end_sec": 691.0
+        },
+        {
+          "start_sec": 691.0,
+          "end_sec": 691.5
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": "small lower-leg subtitle overlap"
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "start_sec": 693.2,
+      "end_sec": 695.3,
+      "fps": 30.0,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/SScEiYDPZPQ_05_693.2_695.3.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "75506a16ab59e3428218c3adcb158113dadca19e8949345631a061ad2bf7e8b7",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "split_long_hold",
+      "evidence": "실제 앞차기 뒤 약0.9초 무릎 유지. 시작 직전693.1초에 이미 다리를 들기 시작한다.",
+      "extension_interval_sec": [
+        693.35,
+        693.5
+      ],
+      "stable_hold_intervals_sec": [
+        [
+          693.6,
+          694.5
+        ]
+      ],
+      "first_landed_stance_sec": 695.1,
+      "conservative_motion_candidate_sec": [
+        693.1,
+        693.6
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 693.5,
+          "end_sec": 694.0
+        },
+        {
+          "start_sec": 694.0,
+          "end_sec": 694.5
+        },
+        {
+          "start_sec": 694.5,
+          "end_sec": 695.0
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": "small lower-leg subtitle overlap"
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "start_sec": 696.5,
+      "end_sec": 698.5,
+      "fps": 30.0,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/SScEiYDPZPQ_06_696.5_698.5.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "75506a16ab59e3428218c3adcb158113dadca19e8949345631a061ad2bf7e8b7",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "split_long_hold",
+      "evidence": "실제 앞차기 뒤 약0.9초 무릎 유지.",
+      "extension_interval_sec": [
+        696.75,
+        696.95
+      ],
+      "stable_hold_intervals_sec": [
+        [
+          697.1,
+          698.0
+        ]
+      ],
+      "first_landed_stance_sec": 698.4,
+      "conservative_motion_candidate_sec": [
+        696.5,
+        697.0
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 696.5,
+          "end_sec": 697.0
+        },
+        {
+          "start_sec": 697.0,
+          "end_sec": 697.5
+        },
+        {
+          "start_sec": 697.5,
+          "end_sec": 698.0
+        },
+        {
+          "start_sec": 698.0,
+          "end_sec": 698.5
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": "small lower-leg subtitle overlap"
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 493.0,
+      "end_sec": 494.4,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_01_493.0_494.4.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "정면 앞차기. 말미494.0–494.4는 이미 발을 내린 준비 자세이다.",
+      "extension_interval_sec": [
+        493.3,
+        493.6
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 494.0,
+      "conservative_motion_candidate_sec": [
+        493,
+        494.0
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 492.97450000000003,
+          "end_sec": 493.47450000000003
+        },
+        {
+          "start_sec": 493.47450000000003,
+          "end_sec": 493.97450000000003
+        },
+        {
+          "start_sec": 493.97450000000003,
+          "end_sec": 494.47450000000003
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 496.0,
+      "end_sec": 497.6,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_02_496.0_497.6.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "정면 앞차기. 말미497.1–497.6은 지면 복귀 후 가드이다.",
+      "extension_interval_sec": [
+        496.4,
+        496.6
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 497.1,
+      "conservative_motion_candidate_sec": [
+        496.1,
+        497.1
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 495.97450000000003,
+          "end_sec": 496.47450000000003
+        },
+        {
+          "start_sec": 496.47450000000003,
+          "end_sec": 496.97450000000003
+        },
+        {
+          "start_sec": 496.97450000000003,
+          "end_sec": 497.47450000000003
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 499.0,
+      "end_sec": 500.4,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_03_499.0_500.4.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "정면 앞차기. 말미500.1–500.4는 복귀 후 자세이다.",
+      "extension_interval_sec": [
+        499.4,
+        499.6
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 500.1,
+      "conservative_motion_candidate_sec": [
+        499.1,
+        500.1
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 498.97450000000003,
+          "end_sec": 499.47450000000003
+        },
+        {
+          "start_sec": 499.47450000000003,
+          "end_sec": 499.97450000000003
+        },
+        {
+          "start_sec": 499.97450000000003,
+          "end_sec": 500.47450000000003
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 519.0,
+      "end_sec": 520.5,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_04_519.0_520.5.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "정면 앞차기. 말미520.1–520.5는 복귀 후 자세이다.",
+      "extension_interval_sec": [
+        519.4,
+        519.6
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 520.1,
+      "conservative_motion_candidate_sec": [
+        519.1,
+        520.1
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 518.9745,
+          "end_sec": 519.4745
+        },
+        {
+          "start_sec": 519.4745,
+          "end_sec": 519.9745
+        },
+        {
+          "start_sec": 519.9745,
+          "end_sec": 520.4745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 522.0,
+      "end_sec": 523.5,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_05_522.0_523.5.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "정면 앞차기. 말미523.1–523.5는 복귀 후 자세이다.",
+      "extension_interval_sec": [
+        522.4,
+        522.6
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 523.1,
+      "conservative_motion_candidate_sec": [
+        522.1,
+        523.1
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 521.9745,
+          "end_sec": 522.4745
+        },
+        {
+          "start_sec": 522.4745,
+          "end_sec": 522.9745
+        },
+        {
+          "start_sec": 522.9745,
+          "end_sec": 523.4745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 528.0,
+      "end_sec": 529.7,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_06_528.0_529.7.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "측면 앞차기. 무릎 접기와 착지가 연속된다. 말미에는 가드로 서 있다.",
+      "extension_interval_sec": [
+        528.4,
+        528.7
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 529.2,
+      "conservative_motion_candidate_sec": [
+        528,
+        529.2
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 536.5,
+      "end_sec": 538.2,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_07_536.5_538.2.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "측면 중간 높이 앞차기. 차고 접은 뒤 내리는 흐름이 보인다.",
+      "extension_interval_sec": [
+        536.9,
+        537.1
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 537.9,
+      "conservative_motion_candidate_sec": [
+        536.5,
+        537.9
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 536.4745,
+          "end_sec": 536.9745
+        },
+        {
+          "start_sec": 536.9745,
+          "end_sec": 537.4745
+        },
+        {
+          "start_sec": 537.4745,
+          "end_sec": 537.9745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 541.0,
+      "end_sec": 542.8,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_08_541.0_542.8.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "측면 앞차기. 약0.3초 신전 자세와 회수가 보인다. 장시간 정지 교육은 아니다.",
+      "extension_interval_sec": [
+        541.5,
+        541.9
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 542.4,
+      "conservative_motion_candidate_sec": [
+        541,
+        542.4
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 540.9745,
+          "end_sec": 541.4745
+        },
+        {
+          "start_sec": 541.4745,
+          "end_sec": 541.9745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 544.4,
+      "end_sec": 546.0,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_09_544.4_546.0.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "측면 높은 앞차기. 말미0.5초 정도가 복귀한 가드이다.",
+      "extension_interval_sec": [
+        544.8,
+        545.1
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 545.5,
+      "conservative_motion_candidate_sec": [
+        544.4,
+        545.5
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 544.4745,
+          "end_sec": 544.9745
+        },
+        {
+          "start_sec": 545.4745,
+          "end_sec": 545.9745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 547.5,
+      "end_sec": 549.1,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_10_547.5_549.1.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "측면 앞차기. 내린 뒤 가드가 라벨 말미에 포함된다.",
+      "extension_interval_sec": [
+        547.9,
+        548.2
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 548.7,
+      "conservative_motion_candidate_sec": [
+        547.5,
+        548.7
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 547.4745,
+          "end_sec": 547.9745
+        },
+        {
+          "start_sec": 547.9745,
+          "end_sec": 548.4745
+        },
+        {
+          "start_sec": 548.4745,
+          "end_sec": 548.9745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 551.5,
+      "end_sec": 553.0,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_11_551.5_553.0.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "반대 방향 앞차기. 전신과 발의 신전·회수·착지가 보인다.",
+      "extension_interval_sec": [
+        551.8,
+        552.1
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 552.6,
+      "conservative_motion_candidate_sec": [
+        551.5,
+        552.6
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 551.4745,
+          "end_sec": 551.9745
+        },
+        {
+          "start_sec": 551.9745,
+          "end_sec": 552.4745
+        },
+        {
+          "start_sec": 552.4745,
+          "end_sec": 552.9745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 554.4,
+      "end_sec": 556.0,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_12_554.4_556.0.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "반대 방향 앞차기. 말미555.6–556.0은 착지 후 자세이다.",
+      "extension_interval_sec": [
+        554.9,
+        555.2
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 555.6,
+      "conservative_motion_candidate_sec": [
+        554.5,
+        555.6
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 554.4745,
+          "end_sec": 554.9745
+        },
+        {
+          "start_sec": 554.9745,
+          "end_sec": 555.4745
+        },
+        {
+          "start_sec": 555.4745,
+          "end_sec": 555.9745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "start_sec": 557.4,
+      "end_sec": 559.0,
+      "fps": 29.97002997002997,
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/BSUPraGS_vo_13_557.4_559.0.jpg",
+      "frame_step_sec": 0.1,
+      "original_sha256": "6d07ff77e65f5c0380cd690708876047443e1a5c687417714f7d94b47caa41aa",
+      "class_is_kick": true,
+      "subtype": "front_kick",
+      "verdict": "trim_guard_tail_optional",
+      "evidence": "반대 방향 앞차기. 현재 시작부 약0.1초는 아직 가드이고 끝부분은 착지 후 자세이다.",
+      "extension_interval_sec": [
+        558.0,
+        558.2
+      ],
+      "stable_hold_intervals_sec": [],
+      "first_landed_stance_sec": 558.8,
+      "conservative_motion_candidate_sec": [
+        557.5,
+        558.8
+      ],
+      "candidate_policy": "lift/extension/initial_retraction; stop before prolonged hold. Optional guard-tail trims are not semantic class errors.",
+      "accepted_training_windows": [
+        {
+          "start_sec": 557.4745,
+          "end_sec": 557.9745
+        },
+        {
+          "start_sec": 557.9745,
+          "end_sec": 558.4745
+        },
+        {
+          "start_sec": 558.4745,
+          "end_sec": 558.9745
+        }
+      ],
+      "body_visible": true,
+      "camera_cut_within_labeled_interval": false,
+      "caption_occlusion": null
+    }
+  ],
+  "additional_training_candidates": [
+    {
+      "video_id": "D01r29wCzwI",
+      "start_sec": 354.0,
+      "end_sec": 355.05,
+      "label": "kick",
+      "status": "candidate_reviewed_not_applied",
+      "peak_extension_sec": 354.4,
+      "evidence": "정면 정상속도 앞차기. 354.1 무릎들기,354.4 신전,354.9–355.0 착지. 장시간hold없음.",
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_extra_353.6_355.4.jpg",
+      "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+      "body_visible": true,
+      "camera_cut": false,
+      "frame_review_step_sec": 0.1,
+      "requires_keypoint_extraction": true,
+      "independent_new_video": false
+    },
+    {
+      "video_id": "D01r29wCzwI",
+      "start_sec": 373.8,
+      "end_sec": 374.95,
+      "label": "kick",
+      "status": "candidate_reviewed_not_applied",
+      "peak_extension_sec": 374.3,
+      "evidence": "정면 정상속도 앞차기.373.9 무릎들기,374.3 신전,374.8–374.9 착지. 장시간hold없음.",
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_extra_373.5_375.2.jpg",
+      "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+      "body_visible": true,
+      "camera_cut": false,
+      "frame_review_step_sec": 0.1,
+      "requires_keypoint_extraction": true,
+      "independent_new_video": false
+    },
+    {
+      "video_id": "D01r29wCzwI",
+      "start_sec": 379.3,
+      "end_sec": 380.3,
+      "label": "kick",
+      "status": "candidate_reviewed_not_applied",
+      "peak_extension_sec": 379.8,
+      "evidence": "측면 정상속도 앞차기.379.5 준비,379.8 신전,380.2–380.3 착지. 장시간hold없음.",
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_extra_379.1_380.5.jpg",
+      "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+      "body_visible": true,
+      "camera_cut": false,
+      "frame_review_step_sec": 0.1,
+      "requires_keypoint_extraction": true,
+      "independent_new_video": false
+    },
+    {
+      "video_id": "D01r29wCzwI",
+      "start_sec": 413.9,
+      "end_sec": 414.9,
+      "label": "kick",
+      "status": "candidate_reviewed_not_applied",
+      "peak_extension_sec": 414.3,
+      "evidence": "측면 정상속도 앞차기.414.1 무릎들기,414.3–414.4 신전,414.8–414.9 착지. 장시간hold없음.",
+      "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_extra_413.8_415.3.jpg",
+      "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+      "body_visible": true,
+      "camera_cut": false,
+      "frame_review_step_sec": 0.1,
+      "requires_keypoint_extraction": true,
+      "independent_new_video": false
+    }
+  ],
+  "extra_candidate_note": "Four existing-train-source late-video kicks were visually reviewed at0.1s; no model predictions were used. Current D01 keypoints end around323s, so any adoption requires extension extraction without overwriting historical data. They do not add new people/sources."
+}

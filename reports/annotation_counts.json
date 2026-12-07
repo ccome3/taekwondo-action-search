@@ -1,0 +1,68 @@
+{
+  "train": {
+    "block": {
+      "intervals": 47,
+      "seconds": 72.59999999999998,
+      "original_videos": 8
+    },
+    "kick": {
+      "intervals": 57,
+      "seconds": 70.51633333330007,
+      "original_videos": 10
+    },
+    "punch": {
+      "intervals": 51,
+      "seconds": 108.46700000000004,
+      "original_videos": 10
+    },
+    "background": {
+      "intervals": 38,
+      "seconds": 195.7833333334001,
+      "original_videos": 14
+    }
+  },
+  "val": {
+    "block": {
+      "intervals": 20,
+      "seconds": 45.69999999999999,
+      "original_videos": 2
+    },
+    "kick": {
+      "intervals": 13,
+      "seconds": 17.499999999999986,
+      "original_videos": 2
+    },
+    "punch": {
+      "intervals": 9,
+      "seconds": 35.50000000000006,
+      "original_videos": 3
+    },
+    "background": {
+      "intervals": 16,
+      "seconds": 33.96666666666669,
+      "original_videos": 5
+    }
+  },
+  "test": {
+    "block": {
+      "intervals": 39,
+      "seconds": 88.5,
+      "original_videos": 3
+    },
+    "kick": {
+      "intervals": 21,
+      "seconds": 24.5,
+      "original_videos": 3
+    },
+    "punch": {
+      "intervals": 41,
+      "seconds": 69.25,
+      "original_videos": 3
+    },
+    "background": {
+      "intervals": 12,
+      "seconds": 75.75713333333334,
+      "original_videos": 3
+    }
+  }
+}

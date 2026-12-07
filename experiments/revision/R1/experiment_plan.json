@@ -1,0 +1,70 @@
+{
+  "experiment": "R1_label_correction",
+  "comparison_parent": "F2",
+  "only_change": "Training annotation correction from original video audit",
+  "preprocessing": {
+    "target_fps": 30.0,
+    "window_frames": 15,
+    "stride_frames": 15,
+    "feature_mode": "normalized",
+    "min_visibility": 0.3,
+    "min_valid_ratio": 0.9,
+    "max_gap_sec": 0.15,
+    "smoothing": "none",
+    "smoothing_window_sec": 0.17,
+    "smoothing_polyorder": 2,
+    "label_purity": 0.8,
+    "required_joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "min_core_joint_fraction": 0.8333333333333334,
+    "anchor_joints": [
+      11,
+      12,
+      23,
+      24
+    ]
+  },
+  "training": {
+    "architecture": "mlp",
+    "epochs": 30,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "class_weight": "balanced",
+    "selection_metric": "val_macro_f1",
+    "patience": 0,
+    "seeds": [
+      42,
+      2026,
+      3407
+    ],
+    "device": "cpu",
+    "num_threads": 2
+  },
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "input_freeze_sha256": "b2b8a78a5c2d4b8f787169f59414a2329d0eabb37cb631e125d0cccfa78db48b",
+  "representative_seed_selection": "Highest validation fixed-time Macro-F1; event F1 breaks ties; fixed seed order final tie",
+  "old_test_already_inspected": true,
+  "new_test_required_for_untouched_holdout_claim": true
+}

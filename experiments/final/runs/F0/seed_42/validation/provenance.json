@@ -1,0 +1,47 @@
+{
+  "checkpoint_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/best.pt",
+  "checkpoint_sha256": "1862ee15ba131261edfb08e2b811830817975deb0d01526b4158a6b9afa3b9ea",
+  "predictions": [
+    {
+      "video_id": "SXJOaEgkvlQ",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation/predictions/SXJOaEgkvlQ.json",
+      "prediction_sha256": "21265f999a1e2c804662ccef0852bdee632e3002e3171ca80b9b1c46f45d0eff"
+    },
+    {
+      "video_id": "oYFTJE9q79U",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation/predictions/oYFTJE9q79U.json",
+      "prediction_sha256": "9a52e0725fede71e1fd471f1a2e3cac61f6b6f5dcc950da56add97bf6fde8199"
+    },
+    {
+      "video_id": "l8m06qzbQPo",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation/predictions/l8m06qzbQPo.json",
+      "prediction_sha256": "e9dd38f78a16515007b1abc6616ed7347d6ea6dbda651829adddc7d8ba046a95"
+    },
+    {
+      "video_id": "pur4QMR9xmg",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation/predictions/pur4QMR9xmg.json",
+      "prediction_sha256": "dddcac1364bad052d9ca7c30f03fb2d76290a01cc3a5db4c311bd792a7f6fbf8"
+    },
+    {
+      "video_id": "uaEgPwE10pM",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation/predictions/uaEgPwE10pM.json",
+      "prediction_sha256": "7de37bf961ffe0d12c588e0331c4f3486672bac5e79e6b6d403d17c258f4750f"
+    },
+    {
+      "video_id": "hB5GQRfAvPQ",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation/predictions/hB5GQRfAvPQ.json",
+      "prediction_sha256": "ee954a66481b0219e5b069af70d34d08cd5f1c3ce090ff95a8109b5c6dc227ca"
+    },
+    {
+      "video_id": "Xu94CP3hqOg",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation/predictions/Xu94CP3hqOg.json",
+      "prediction_sha256": "132c821dba28996c01c32b0bdea4e77bac1c9770cf24ff4fc807147b3b695339"
+    }
+  ],
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.2,
+    "merge_gap_sec": 0.0
+  },
+  "test_evaluated": false
+}

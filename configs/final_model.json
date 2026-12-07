@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "checkpoint": "models/final_model.pt",
+  "checkpoint_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+  "experiment": "R3",
+  "seed": 2026,
+  "labels": [
+    "block",
+    "kick",
+    "punch",
+    "background"
+  ],
+  "model_config": {
+    "architecture": "mlp",
+    "input_features": 99,
+    "sequence_length": 15,
+    "num_classes": 4
+  },
+  "preprocessing": {
+    "target_fps": 30.0,
+    "window_frames": 15,
+    "stride_frames": 15,
+    "feature_mode": "normalized",
+    "min_visibility": 0.3,
+    "min_valid_ratio": 0.9,
+    "max_gap_sec": 0.15,
+    "smoothing": "none",
+    "smoothing_window_sec": 0.17,
+    "smoothing_polyorder": 2,
+    "label_purity": 0.8,
+    "required_joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "min_core_joint_fraction": 0.8333333333333334,
+    "anchor_joints": [
+      11,
+      12,
+      23,
+      24
+    ]
+  },
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "selection_frozen_at_utc": "2026-12-07T15:05:32.861791+00:00",
+  "selection_split_hash": "3f2f86ee07426f474a8d5dcb780eb54beeb9a71690059d76c663af141700fe97",
+  "selection_freeze_sha256": "3a83f355e8aac9290eeefd3336815bbaf7f7c9431473234aad1c58f7f9470be2",
+  "selection_source": "Fixed validation only. Existing test had previously motivated the audit and is used only for post-selection re-evaluation.",
+  "status": "frozen",
+  "search": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "training_augmentation": {
+    "mirror_probability": 0.5,
+    "yaw_degrees": 15.0
+  },
+  "revision_protocol": "experiments/revision/revision_selection_protocol.json",
+  "evaluation_role": "existing_test_reevaluation"
+}

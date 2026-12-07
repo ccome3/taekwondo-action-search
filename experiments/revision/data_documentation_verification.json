@@ -1,0 +1,230 @@
+{
+  "inputs": {
+    "manifest_sha256": "7250a22e48e214db804524d3b6209742d8723564ea4982b4a2c6a046ae0d8192",
+    "annotations_sha256": "3cac0c832a59d73c5ac0deb17d6b536178ccf003a8ecc747087e087127fb8fdb",
+    "trainval_annotations_sha256": "14f17600dc27b485a341033b65bf4abd4849b93cb3df2afaca0cf52266370884",
+    "split_hash": "3f2f86ee07426f474a8d5dcb780eb54beeb9a71690059d76c663af141700fe97"
+  },
+  "verified": {
+    "original_mp4_hashes_verified": 29,
+    "npz_hashes_verified_against_R2_freeze": 26,
+    "manifest_split_hash_verified": true,
+    "source_and_group_splits_disjoint": true,
+    "trainval_annotations_equal_R2_frozen_csv": true,
+    "validation_annotations_unchanged_from_R1": true,
+    "test_annotations_unchanged_from_original_frozen_source": true,
+    "original_test_annotations_sha256": "73268580da6e1d462796230e6301b8392e58f313f295e223f753b7939ec3c7a0",
+    "annotation_seconds_outside_video": 3.33333360913457e-11,
+    "prediction_results_used_for_descriptive_counts": false
+  },
+  "current_totals": {
+    "annotation_rows": 521,
+    "originals": 29,
+    "all_candidates": 37,
+    "confirmed_seconds": 838.0404666667002,
+    "extracted_seconds": 2073.974345741879
+  },
+  "splits": {
+    "train": {
+      "original_videos": 19,
+      "source_or_person_groups": 17,
+      "uploader_channels": 17,
+      "original_duration_seconds": 5054.7804930107795,
+      "extracted_seconds": 1518.0612124085458,
+      "annotation_rows": 329,
+      "confirmed_seconds_full": 447.36666666670016,
+      "uncertain_seconds_full": 435.92336666663346,
+      "class_confirmed": {
+        "block": {
+          "interval_count": 47,
+          "seconds": 72.59999999999998,
+          "original_videos": 8,
+          "video_ids": [
+            "4blW8fL7LQ0",
+            "AkXVGkfzoWg",
+            "FggbmUaZlkA",
+            "MKWo4UBD02A",
+            "MUuaQQlZ6CE",
+            "WvnQmtjBmo8",
+            "p86oUxBos1o",
+            "u_-gfpYK5NQ"
+          ]
+        },
+        "kick": {
+          "interval_count": 57,
+          "seconds": 70.51633333330007,
+          "original_videos": 10,
+          "video_ids": [
+            "AL09XBAL4i8",
+            "BSUPraGS_vo",
+            "D01r29wCzwI",
+            "FggbmUaZlkA",
+            "Ga4lPtUsjx4",
+            "LY9pQ0VR2FM",
+            "SScEiYDPZPQ",
+            "WvnQmtjBmo8",
+            "p86oUxBos1o",
+            "u_-gfpYK5NQ"
+          ]
+        },
+        "punch": {
+          "interval_count": 51,
+          "seconds": 108.46700000000004,
+          "original_videos": 10,
+          "video_ids": [
+            "DvumeUtIyUA",
+            "FSQrJ5iRZX8",
+            "FggbmUaZlkA",
+            "MUuaQQlZ6CE",
+            "OF-J9fF6Acs",
+            "WvnQmtjBmo8",
+            "a3DOb25cQRA",
+            "p86oUxBos1o",
+            "u_-gfpYK5NQ",
+            "xsvcW0qtTto"
+          ]
+        },
+        "background": {
+          "interval_count": 38,
+          "seconds": 195.7833333334001,
+          "original_videos": 14,
+          "video_ids": [
+            "AL09XBAL4i8",
+            "AkXVGkfzoWg",
+            "BSUPraGS_vo",
+            "D01r29wCzwI",
+            "FSQrJ5iRZX8",
+            "FggbmUaZlkA",
+            "Ga4lPtUsjx4",
+            "LY9pQ0VR2FM",
+            "MKWo4UBD02A",
+            "MUuaQQlZ6CE",
+            "SScEiYDPZPQ",
+            "WvnQmtjBmo8",
+            "u_-gfpYK5NQ",
+            "xsvcW0qtTto"
+          ]
+        }
+      }
+    },
+    "val": {
+      "original_videos": 7,
+      "source_or_person_groups": 3,
+      "uploader_channels": 3,
+      "original_duration_seconds": 1494.4173666666668,
+      "extracted_seconds": 234.79233333333337,
+      "annotation_rows": 70,
+      "confirmed_seconds_full": 132.6666666666667,
+      "uncertain_seconds_full": 24.199999999999996,
+      "class_confirmed": {
+        "block": {
+          "interval_count": 20,
+          "seconds": 45.69999999999999,
+          "original_videos": 2,
+          "video_ids": [
+            "SXJOaEgkvlQ",
+            "oYFTJE9q79U"
+          ]
+        },
+        "kick": {
+          "interval_count": 13,
+          "seconds": 17.499999999999986,
+          "original_videos": 2,
+          "video_ids": [
+            "Xu94CP3hqOg",
+            "l8m06qzbQPo"
+          ]
+        },
+        "punch": {
+          "interval_count": 9,
+          "seconds": 35.50000000000006,
+          "original_videos": 3,
+          "video_ids": [
+            "hB5GQRfAvPQ",
+            "pur4QMR9xmg",
+            "uaEgPwE10pM"
+          ]
+        },
+        "background": {
+          "interval_count": 16,
+          "seconds": 33.96666666666669,
+          "original_videos": 5,
+          "video_ids": [
+            "Xu94CP3hqOg",
+            "hB5GQRfAvPQ",
+            "l8m06qzbQPo",
+            "pur4QMR9xmg",
+            "uaEgPwE10pM"
+          ]
+        }
+      }
+    },
+    "test": {
+      "original_videos": 3,
+      "source_or_person_groups": 1,
+      "uploader_channels": 2,
+      "original_duration_seconds": 321.12080000000003,
+      "extracted_seconds": 321.12080000000003,
+      "annotation_rows": 122,
+      "confirmed_seconds_full": 258.00713333333334,
+      "uncertain_seconds_full": 63.11366666666669,
+      "class_confirmed": {
+        "block": {
+          "interval_count": 39,
+          "seconds": 88.5,
+          "original_videos": 3,
+          "video_ids": [
+            "EFH6m9XeJeY",
+            "tM6GrevREyg",
+            "vZH6vd6SBrQ"
+          ]
+        },
+        "kick": {
+          "interval_count": 21,
+          "seconds": 24.5,
+          "original_videos": 3,
+          "video_ids": [
+            "EFH6m9XeJeY",
+            "tM6GrevREyg",
+            "vZH6vd6SBrQ"
+          ]
+        },
+        "punch": {
+          "interval_count": 41,
+          "seconds": 69.25,
+          "original_videos": 3,
+          "video_ids": [
+            "EFH6m9XeJeY",
+            "tM6GrevREyg",
+            "vZH6vd6SBrQ"
+          ]
+        },
+        "background": {
+          "interval_count": 12,
+          "seconds": 75.75713333333334,
+          "original_videos": 3,
+          "video_ids": [
+            "EFH6m9XeJeY",
+            "tM6GrevREyg",
+            "vZH6vd6SBrQ"
+          ]
+        }
+      }
+    }
+  },
+  "documents": [
+    "docs/DATASET.md",
+    "docs/SOURCES.md",
+    "docs/SOURCES_FINAL.csv",
+    "reports/dataset_summary.json",
+    "reports/annotation_counts.json",
+    "reports/history/F2/annotation_counts.json",
+    "docs/KICK_DATA_AUDIT.md"
+  ],
+  "annotation_counts": {
+    "current_sha256": "8a6901620d8c6887bb5abc94905864fc715ffc5d0241850b7a83ba314d647b6b",
+    "historical_F2_path": "reports/history/F2/annotation_counts.json",
+    "historical_F2_sha256": "604964d723d9539790b62f631ab57cdc78acb606bf7391d2235dfe861ad6fca8",
+    "counts_match_current_dataset_summary": true
+  }
+}

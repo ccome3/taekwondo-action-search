@@ -1,0 +1,12 @@
+{
+  "target_fps": 30,
+  "window_frames": 30,
+  "stride_frames": 15,
+  "feature_mode": "normalized_velocity",
+  "min_visibility": 0.5,
+  "min_valid_ratio": 0.9,
+  "max_gap_sec": 0.15,
+  "smoothing": "none",
+  "smoothing_window_sec": 0.17,
+  "label_purity": 0.8
+}

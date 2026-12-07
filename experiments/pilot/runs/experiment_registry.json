@@ -1,0 +1,68 @@
+[
+  {
+    "experiment": "E0",
+    "run_name": "mlp_v05",
+    "parent": "",
+    "diagnosis": "학습 창에서 기타가 192/334로 가장 많고, 검증 막기를 0/7개 맞췄다.",
+    "one_change": "기준선: xyz + 가시성 .5 + 일반 CE + 제공 MLP",
+    "next_step": "기타 편향의 영향을 확인하기 위해 손실 가중치만 바꾼다."
+  },
+  {
+    "experiment": "E1",
+    "run_name": "mlp_v05_balanced",
+    "parent": "E0",
+    "diagnosis": "기타 비중이 크고 막기를 기타로 예측했다.",
+    "one_change": "class_weight: none → balanced",
+    "next_step": "유효 막기 창은 여전히 7개뿐이다. 체격 차이를 줄이는 정규화를 시험한다."
+  },
+  {
+    "experiment": "E2",
+    "run_name": "mlp_v05_balanced_normalized",
+    "parent": "E1",
+    "diagnosis": "균형 손실 후에도 막기 5/7개를 기타로 예측했다. 신체 크기에 따른 좌표 분포 차이가 남아 있다.",
+    "one_change": "feature_mode: xyz → normalized",
+    "next_step": "유효창 점수와 전체 운영 지표의 방향이 달랐다. 고정 정답 창에서 가시성 기준을 비교한다."
+  },
+  {
+    "experiment": "E3",
+    "run_name": "mlp_v03_balanced_normalized",
+    "parent": "E2",
+    "diagnosis": "정답 창 159개 중 50개만 관절 품질 기준을 통과했다. 전신이 보여도 먼 관절의 가시성이 낮았다.",
+    "one_change": "min_visibility: .5 → .3",
+    "next_step": "운영 판정 범위가 넓어졌다. 같은 창에서 SG가 분류와 구간 검출에 도움이 되는지 확인한다."
+  },
+  {
+    "experiment": "E4",
+    "run_name": "mlp_v03_balanced_normalized_sg",
+    "parent": "E3",
+    "diagnosis": "낮은 가시성 좌표까지 포함한 입력에서 프레임 사이 변화가 크다.",
+    "one_change": "smoothing: none → savgol (.17초, 2차)",
+    "next_step": "막기 재현율과 다른 클래스 및 검색 지표 사이의 손익을 함께 기록하고, SG를 무조건 채택하지 않는다."
+  },
+  {
+    "experiment": "E5",
+    "run_name": "tcnn_v03_balanced_normalized",
+    "parent": "E3",
+    "diagnosis": "MLP의 훈련·검증 Macro-F1 차이가 남아 있다. 작은 시계열 모델로 과적합 완화를 시험한다.",
+    "one_change": "architecture: MLP(388804) → Temporal CNN(22340)",
+    "next_step": "새 자료가 도착하면 분할을 다시 고정하고 기준선과 후보를 3개 seed로 재검증한다."
+  },
+  {
+    "experiment": "E6",
+    "run_name": "mlp_v03_balanced_normalized_core10",
+    "parent": "E3",
+    "diagnosis": "몸통은 보이지만 먼 쪽 팔꿈치와 손목 가시성 때문에 전신이 나온 구간도 탈락했다. 같은 관절 정책으로 평가 창 159개 중 62개만 유효했다.",
+    "one_change": "min_core_joint_fraction: 1.0 → 10/12; 몸통4개 필수 및 기존 컷·긴 실패 구간 거부 유지",
+    "next_step": "판정 범위 증가와 동작 혼동 증가를 공통159창에서 함께 비교한다. 새 자료에서 기준선과 최종후보를 3개 seed로 다시 검증한다."
+  },
+  {
+    "experiment": "E7",
+    "run_name": "search_E7_min_duration075",
+    "training_run_name": "mlp_v03_balanced_normalized_core10",
+    "experiment_type": "search_postprocessing_only",
+    "parent": "E6",
+    "diagnosis": "E6 검색 TP15개는 모두 원본 검출 길이가 1초 이상인데 FP22개 중8개는 0.5초 구간에서 생겼다. 올바른 검출과 오검출의 신뢰도 분포는 크게 겹쳤다.",
+    "one_change": "검색 min_duration_sec: .2 → .75; E6 분류기와 모든 창의 확률·라벨 그대로 재사용",
+    "next_step": "빠른 실제 동작이 삭제될 수 있으므로 추가 자료와 독립 영상에서 검증해야 한다. 걷는 지르기의 차기 혼동은 검색 필터로 해결되지 않으며 학습 동작 분포를 보완한다."
+  }
+]

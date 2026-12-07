@@ -1,0 +1,33 @@
+{
+  "source_video": "/workspace/scratch/ea196d57e186/taekwondo_action_search/data/videos/pur4QMR9xmg.mp4",
+  "source_url": null,
+  "source_sha256": "545c60724af739f6e2bf74f6a8a982d22ffba37fde641794fc5379b9537c7752",
+  "fps": 29.97002997002997,
+  "width": 1280,
+  "height": 720,
+  "decoded_frames": 1050,
+  "reported_frames": 7979,
+  "detected_frames": 976,
+  "timestamp_fallbacks": 0,
+  "source_start_sec": 169.96980000000002,
+  "source_end_sec": 205.00480000000002,
+  "full_video_duration_sec": 266.23263333333335,
+  "extraction_config": {
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "auto_cuts": true,
+    "cut_frames": [],
+    "max_width": 640,
+    "start_sec": 170.0,
+    "end_sec": 205.0
+  },
+  "coordinate_system": "MediaPipe hip-midpoint origin, meters, y-up (original y sign inverted)",
+  "cut_frame_indices": [
+    5094
+  ],
+  "cut_detection_note": "Histogram and pixel-change heuristic; manually review flagged boundaries",
+  "timestamp_note": "OpenCV presentation time, original-frame/FPS fallback recorded; no detection-based frame removal",
+  "mediapipe_version": "0.10.21",
+  "opencv_version": "4.11.0",
+  "ground_truth_available": false
+}

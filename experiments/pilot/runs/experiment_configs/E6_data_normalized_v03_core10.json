@@ -1,0 +1,28 @@
+{
+  "target_fps": 30,
+  "window_frames": 30,
+  "stride_frames": 15,
+  "feature_mode": "normalized",
+  "min_visibility": 0.3,
+  "min_valid_ratio": 0.9,
+  "max_gap_sec": 0.15,
+  "smoothing": "none",
+  "smoothing_window_sec": 0.17,
+  "smoothing_polyorder": 2,
+  "label_purity": 0.8,
+  "required_joints": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "min_core_joint_fraction": 0.8333333333333334
+}

@@ -1,0 +1,11 @@
+video_id,start_sec,end_sec,label,status,notes
+LY9pQ0VR2FM,0,0.4,background,confirmed,Single performer stands/resets before the first kick; no target action.
+LY9pQ0VR2FM,0.4,1.1,kick,confirmed,"Forward high kick: preparatory weight shift then knee lift and clear extension at0.667-0.867s, retraction by1.1s. Landing is interrupted by next shot at1.133s; do not cross the cut. Front-kick-type visual classification; not a long knee hold."
+LY9pQ0VR2FM,1.1,1.167,kick,uncertain,Cut at frame34/1.133s interrupts recovery and changes framing; exclude cut boundary.
+LY9pQ0VR2FM,1.167,1.767,kick,confirmed,"Second forward high kick within one shot: lift at1.233s, clear extension1.367-1.600s, retraction1.633-1.767s. Landing is cut off at1.800s; do not cross cut."
+LY9pQ0VR2FM,1.767,2.2333333333,kick,uncertain,Cut at1.800s starts next shot with already-extended leg; no preparation. Incomplete kick excerpt; exclude from front-kick core.
+LY9pQ0VR2FM,2.2333333333,2.3666666667,background,confirmed,Short reset/guard with both feet down after shot change; too short for a0.5s window.
+LY9pQ0VR2FM,2.3666666667,3.1,kick,confirmed,"Forward high kick: knee lift2.433-2.533s, extension2.600-2.833s, retraction2.867-3.100s. Cut at3.133s truncates final landing."
+LY9pQ0VR2FM,3.1,3.8333333333,kick,uncertain,Cut at3.133s. Body rotates and leg extends laterally/high; side-kick/roundhouse-type rather than confidently the same front-snap-kick subtype. Exclude until broader kick subtype policy is explicit.
+LY9pQ0VR2FM,3.8333333333,4.6333333333,kick,uncertain,"Cut at3.833s. Rotated side-facing high kick; subtype differs/uncertain, landing cut. Do not merge with adjacent shot."
+LY9pQ0VR2FM,4.6333333333,5.0666666667,kick,uncertain,"Cut at4.633s to tighter side-facing kick. Video ends during full extension; no recovery/landing, incomplete final action."

@@ -1,0 +1,55 @@
+{
+  "scope": "R3 revision release validation",
+  "status": "release_checks_passed",
+  "model": "R3 seed 2026",
+  "checkpoint_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+  "environment": "Linux CPU",
+  "windows_tested": false,
+  "unit_tests": {
+    "passed": 77,
+    "seconds": 32.675,
+    "log": "reports/software_verification/revision_unit_tests.txt"
+  },
+  "representative_model_evaluation": {
+    "receipt": "reports/software_verification/evaluate_launcher_r3/verification.json",
+    "three_videos_reinferred": true,
+    "prediction_windows": 641,
+    "frozen_predictions_exact_match": true,
+    "frozen_metrics_exact_match": true
+  },
+  "revision_retraining": {
+    "receipt": "reports/software_verification/revision_reproduction.json",
+    "runs": 9,
+    "validation_metrics_match": true
+  },
+  "relocated_stage_portability": {
+    "receipt": "reports/software_verification/staged_runtime.json",
+    "original_workspace_reads_blocked": true,
+    "blocked_access_attempts": 0,
+    "frozen_predictions_and_metrics_exact": true
+  },
+  "historical_F2_validation": "reports/history/F2/release_validation.json",
+  "model_selection_changed_by_verification": false,
+  "isolated_revision_portability": {
+    "receipt": "reports/software_verification/revision_portability.json",
+    "verify_and_build_completed": true,
+    "rebuilt_arrays_bitwise_identical": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "original_workspace_access_attempts": 0,
+    "scope": "separate planned repository layout; original workspace reads blocked"
+  },
+  "windows_dependency_resolution": {
+    "receipt": "reports/software_verification/windows_dependency_audit.json",
+    "official_compatible_wheels_verified": true,
+    "resolved_packages": 52,
+    "actual_windows_installation_or_execution": false
+  },
+  "actual_R3_browser": {
+    "receipt": "reports/software_verification/final_browser_r3/smoke_report.json",
+    "passed": true,
+    "javascript_errors": 0
+  }
+}

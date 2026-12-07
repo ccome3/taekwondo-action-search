@@ -1,0 +1,946 @@
+{
+  "status": "existing_test_reevaluation_R3_frozen_before_reevaluation",
+  "model": "R3",
+  "seed": 2026,
+  "checkpoint_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "prediction_files_sha256": {
+    "vZH6vd6SBrQ": "43d7b61fb3021b015113730deae39b2f75cf182697334042be79ae1e04770939",
+    "tM6GrevREyg": "c6eedf0dcee5d14520c58bf8062fca7dfaec562466c2e2afc7fc5109f473d87e",
+    "EFH6m9XeJeY": "f0fba779d05f123173555c43c61d46b6eb4897df7984ea7809a48ef736691aba"
+  },
+  "annotations_sha256": "3cac0c832a59d73c5ac0deb17d6b536178ccf003a8ecc747087e087127fb8fdb",
+  "test_labels_sha256": "73268580da6e1d462796230e6301b8392e58f313f295e223f753b7939ec3c7a0",
+  "primary_failure_cases": [
+    {
+      "video_id": "tM6GrevREyg",
+      "time_sec": 24.75,
+      "overlap_start_sec": 24.5,
+      "overlap_end_sec": 25.0,
+      "overlap_duration_sec": 0.5,
+      "truth": "block",
+      "predicted": "kick",
+      "correct": false,
+      "confidence": 0.640208,
+      "valid": true,
+      "probabilities": [
+        0.214193,
+        0.640208,
+        0.082999,
+        0.0626
+      ],
+      "core_visible_at_0p3": 12,
+      "torso_visible_at_0p3": true,
+      "raw_pose_missing": false,
+      "ground_truth_interval": [
+        20.5,
+        26.25
+      ],
+      "truth_notes": "consecutive_high_middle_and_low_blocks",
+      "timeline_cell": [
+        24.5,
+        25.0
+      ],
+      "search_hits_covering_time": [],
+      "source_url": "https://www.youtube.com/watch?v=tM6GrevREyg",
+      "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/tM6GrevREyg.json",
+      "prediction_sha256": "c6eedf0dcee5d14520c58bf8062fca7dfaec562466c2e2afc7fc5109f473d87e",
+      "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+      "input_windows": [
+        {
+          "start_sec": 24.5,
+          "end_sec": 25.0,
+          "label": "kick",
+          "confidence": 0.640207,
+          "probabilities": [
+            0.21419300138950348,
+            0.6402080059051514,
+            0.08299899846315384,
+            0.06260000169277191
+          ],
+          "valid": true,
+          "reason": "accepted",
+          "quality": 1.0
+        }
+      ],
+      "case_id": "classification",
+      "caption_ko": "막기 동작을 차기로 분류한 사례",
+      "observation_ko": "24.5–25.0초의 입력 구간은 관절 품질 기준을 통과했지만 막기를 차기로 분류했다. 24.75초의 핵심 관절 12개가 모두 보이며, 다리를 차올리는 동작은 보이지 않는다. 이 예시는 관절 품질 통과만으로 분류 정확도가 보장되지 않음을 보여준다.",
+      "interpretation_limit_ko": "다리 움직임에 과도하게 의존했다고 이 한 장면만으로 단정하지 않는다. 이동 중 자세와 팔 궤적의 구분 부족은 가능한 원인이다.",
+      "crop_method": "manual full-body rectangle visually checked against original MP4 frame",
+      "assets": {
+        "frame": "reports/assets/final_failure_classification_frame.jpg",
+        "overlay": "reports/assets/final_failure_classification_overlay.jpg",
+        "comparison": "reports/assets/final_failure_classification.png",
+        "report_pair": "reports/assets/final_failure_classification_report.png"
+      },
+      "crop_pixels": [
+        350,
+        0,
+        780,
+        620
+      ],
+      "search_result_note": "The 0.5 second wrong kick cell is shorter than the frozen 0.75 second search minimum and is absent from retrieved segments; it remains visible in timeline and playback overlay."
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "time_sec": 19.0,
+      "overlap_start_sec": 19.0,
+      "overlap_end_sec": 19.5,
+      "overlap_duration_sec": 0.5,
+      "truth": "kick",
+      "predicted": "unknown",
+      "correct": false,
+      "confidence": 0.0,
+      "valid": false,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "core_visible_at_0p3": 9,
+      "torso_visible_at_0p3": true,
+      "raw_pose_missing": false,
+      "ground_truth_interval": [
+        18.5,
+        19.5
+      ],
+      "truth_notes": "visual_review; preparation_execution_brief_terminal_pose",
+      "timeline_cell": [
+        19.0,
+        19.5
+      ],
+      "search_hits_covering_time": [],
+      "source_url": "https://www.youtube.com/watch?v=tM6GrevREyg",
+      "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/tM6GrevREyg.json",
+      "prediction_sha256": "c6eedf0dcee5d14520c58bf8062fca7dfaec562466c2e2afc7fc5109f473d87e",
+      "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+      "input_windows": [
+        {
+          "start_sec": 19.0,
+          "end_sec": 19.5,
+          "label": "unknown",
+          "confidence": 0.0,
+          "probabilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "valid": false,
+          "reason": "pose_quality",
+          "quality": 0.8666666746139526
+        }
+      ],
+      "case_id": "kick_quality",
+      "caption_ko": "앞차기를 관절 품질 부족으로 판정 보류한 사례",
+      "observation_ko": "18.5–19.0초 차기 입력 창의 품질 통과 프레임 비율은 73.3%로 기준 90%보다 낮아 판정 보류했다. 이어지는 19.0–19.5초도 86.7%로 보류되어 실제 차기 전체가 검색에서 빠졌다.",
+      "interpretation_limit_ko": "관절 품질 통과 비율은 사람 검출률이나 분류 정확도가 아니다. 품질 기준을 바꾸어 이 장면을 통과시키지 않았다.",
+      "crop_method": "pose-based proposal, visually checked against original MP4 frame",
+      "assets": {
+        "frame": "reports/assets/final_failure_kick_quality_frame.jpg",
+        "overlay": "reports/assets/final_failure_kick_quality_overlay.jpg",
+        "comparison": "reports/assets/final_failure_kick_quality.png",
+        "report_pair": "reports/assets/final_failure_kick_quality_report.png"
+      },
+      "crop_pixels": [
+        379,
+        10,
+        793,
+        527
+      ]
+    }
+  ],
+  "additional_quality_case": {
+    "video_id": "vZH6vd6SBrQ",
+    "time_sec": 55.25,
+    "overlap_start_sec": 55.0,
+    "overlap_end_sec": 55.5,
+    "overlap_duration_sec": 0.5,
+    "truth": "kick",
+    "predicted": "unknown",
+    "correct": false,
+    "confidence": 0.0,
+    "valid": false,
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "core_visible_at_0p3": 10,
+    "torso_visible_at_0p3": true,
+    "raw_pose_missing": false,
+    "ground_truth_interval": [
+      54.75,
+      55.75
+    ],
+    "truth_notes": "visual_review; preparation_execution_brief_terminal_pose",
+    "timeline_cell": [
+      55.0,
+      55.5
+    ],
+    "search_hits_covering_time": [],
+    "source_url": "https://www.youtube.com/watch?v=vZH6vd6SBrQ",
+    "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/vZH6vd6SBrQ.json",
+    "prediction_sha256": "43d7b61fb3021b015113730deae39b2f75cf182697334042be79ae1e04770939",
+    "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+    "input_windows": [
+      {
+        "start_sec": 55.0,
+        "end_sec": 55.5,
+        "label": "unknown",
+        "confidence": 0.0,
+        "probabilities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "valid": false,
+        "reason": "pose_quality",
+        "quality": 0.6666666865348816
+      }
+    ],
+    "case_id": "quality",
+    "caption_ko": "차기 구간을 관절 품질 부족으로 판정 보류한 사례",
+    "observation_ko": "55.0–55.5초에 앞차기가 보이지만 품질 조건을 충족한 프레임 비율이 66.7%로, 기준 90%에 미달해 분류기에 보내지 않았다. 원본에서 동작이 식별되는 경우에도 입력 품질 기준 때문에 검색에서 빠질 수 있다.",
+    "interpretation_limit_ko": "66.7%는 해당 구간의 관절 품질 조건을 통과한 프레임 비율이며, 사람 검출률이나 분류 정확도가 아니다. 대표 시점에 관절 일부가 보인다는 사실과 구간 전체의 품질은 다르다.",
+    "crop_method": "manual full-body rectangle visually checked against original MP4 frame",
+    "assets": {
+      "frame": "reports/assets/final_failure_quality_frame.jpg",
+      "overlay": "reports/assets/final_failure_quality_overlay.jpg",
+      "comparison": "reports/assets/final_failure_quality.png",
+      "report_pair": "reports/assets/final_failure_quality_report.png"
+    },
+    "crop_pixels": [
+      600,
+      250,
+      900,
+      680
+    ]
+  },
+  "additional_search_false_positive_case": {
+    "video_id": "tM6GrevREyg",
+    "time_sec": 19.75,
+    "overlap_start_sec": 19.5,
+    "overlap_end_sec": 20.0,
+    "overlap_duration_sec": 0.5,
+    "truth": "punch",
+    "predicted": "kick",
+    "correct": false,
+    "confidence": 0.610238,
+    "valid": true,
+    "probabilities": [
+      0.000579,
+      0.610238,
+      0.388989,
+      0.000195
+    ],
+    "core_visible_at_0p3": 11,
+    "torso_visible_at_0p3": true,
+    "raw_pose_missing": false,
+    "ground_truth_interval": [
+      19.5,
+      20.5
+    ],
+    "truth_notes": "visual_review; preparation_execution_brief_terminal_pose",
+    "timeline_cell": [
+      19.5,
+      20.0
+    ],
+    "search_hits_covering_time": [
+      {
+        "start_sec": 19.5,
+        "end_sec": 20.5,
+        "label": "kick",
+        "confidence": 0.622531
+      }
+    ],
+    "source_url": "https://www.youtube.com/watch?v=tM6GrevREyg",
+    "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/tM6GrevREyg.json",
+    "prediction_sha256": "c6eedf0dcee5d14520c58bf8062fca7dfaec562466c2e2afc7fc5109f473d87e",
+    "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+    "input_windows": [
+      {
+        "start_sec": 19.5,
+        "end_sec": 20.0,
+        "label": "kick",
+        "confidence": 0.610238,
+        "probabilities": [
+          0.0005789999850094318,
+          0.6102380156517029,
+          0.38898900151252747,
+          0.00019500000053085387
+        ],
+        "valid": true,
+        "reason": "accepted",
+        "quality": 1.0
+      }
+    ],
+    "case_id": "search_false_positive",
+    "caption_ko": "지르기 구간이 차기 검색 결과에 남은 사례",
+    "observation_ko": "19.5–20.5초는 정답 지르기 구간이지만 차기 검색 결과로 반환되었다. 19.75초 원본에서는 발을 내려놓고 주먹을 앞으로 뻗는 모습이 확인된다. 구간 평균 차기 점수는 62.25%이다.",
+    "crop_method": "pose-based proposal, visually checked against original MP4 frame",
+    "assets": {
+      "frame": "reports/assets/final_failure_search_false_positive_frame.jpg",
+      "overlay": "reports/assets/final_failure_search_false_positive_overlay.jpg",
+      "comparison": "reports/assets/final_failure_search_false_positive.png",
+      "report_pair": "reports/assets/final_failure_search_false_positive_report.png"
+    },
+    "crop_pixels": [
+      290,
+      81,
+      725,
+      541
+    ]
+  },
+  "additional_failure_case": {
+    "video_id": "EFH6m9XeJeY",
+    "time_sec": 38.75,
+    "overlap_start_sec": 38.5,
+    "overlap_end_sec": 39.0,
+    "overlap_duration_sec": 0.5,
+    "truth": "background",
+    "predicted": "block",
+    "correct": false,
+    "confidence": 0.668687,
+    "valid": true,
+    "probabilities": [
+      0.668687,
+      0.236907,
+      0.023846,
+      0.070561
+    ],
+    "core_visible_at_0p3": 12,
+    "torso_visible_at_0p3": true,
+    "raw_pose_missing": false,
+    "ground_truth_interval": [
+      36.25,
+      40.75
+    ],
+    "truth_notes": "out_of_scope_knifehand_strike; open_hand_chopping_toward_neck_height_not_straight_fist_punch",
+    "timeline_cell": [
+      38.5,
+      39.0
+    ],
+    "search_hits_covering_time": [],
+    "source_url": "https://www.youtube.com/watch?v=EFH6m9XeJeY",
+    "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/EFH6m9XeJeY.json",
+    "prediction_sha256": "f0fba779d05f123173555c43c61d46b6eb4897df7984ea7809a48ef736691aba",
+    "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+    "input_windows": [
+      {
+        "start_sec": 38.5,
+        "end_sec": 39.0,
+        "label": "block",
+        "confidence": 0.668687,
+        "probabilities": [
+          0.6686869859695435,
+          0.2369070053100586,
+          0.02384600043296814,
+          0.0705609992146492
+        ],
+        "valid": true,
+        "reason": "accepted",
+        "quality": 1.0
+      }
+    ],
+    "case_id": "out_of_scope",
+    "caption_ko": "비대상 손날치기를 막기로 분류한 사례",
+    "observation_ko": "38.75초의 정답은 손날 목치기이므로 기타이며, 모델은 막기로 분류했다. 손날치기와 막기를 같은 라벨로 취급하지 않은 결과이다.",
+    "crop_method": "pose-based proposal, visually checked against original MP4 frame",
+    "assets": {
+      "frame": "reports/assets/final_failure_out_of_scope_frame.jpg",
+      "overlay": "reports/assets/final_failure_out_of_scope_overlay.jpg",
+      "comparison": "reports/assets/final_failure_out_of_scope.png",
+      "report_pair": "reports/assets/final_failure_out_of_scope_report.png"
+    },
+    "crop_pixels": [
+      527,
+      228,
+      807,
+      577
+    ]
+  },
+  "success_examples": [
+    {
+      "video_id": "tM6GrevREyg",
+      "time_sec": 13.75,
+      "overlap_start_sec": 13.5,
+      "overlap_end_sec": 14.0,
+      "overlap_duration_sec": 0.5,
+      "truth": "block",
+      "predicted": "block",
+      "correct": true,
+      "confidence": 0.96661,
+      "valid": true,
+      "probabilities": [
+        0.96661,
+        0.015049,
+        0.014777,
+        0.003564
+      ],
+      "core_visible_at_0p3": 12,
+      "torso_visible_at_0p3": true,
+      "raw_pose_missing": false,
+      "ground_truth_interval": [
+        12.5,
+        15.5
+      ],
+      "truth_notes": "consecutive_middle_blocks_then_low_block",
+      "timeline_cell": [
+        13.5,
+        14.0
+      ],
+      "search_hits_covering_time": [
+        {
+          "start_sec": 12.5,
+          "end_sec": 14.5,
+          "label": "block",
+          "confidence": 0.915741
+        }
+      ],
+      "source_url": "https://www.youtube.com/watch?v=tM6GrevREyg",
+      "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/tM6GrevREyg.json",
+      "prediction_sha256": "c6eedf0dcee5d14520c58bf8062fca7dfaec562466c2e2afc7fc5109f473d87e",
+      "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+      "input_windows": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 14.0,
+          "label": "block",
+          "confidence": 0.96661,
+          "probabilities": [
+            0.9666100144386292,
+            0.015049000270664692,
+            0.014777000062167645,
+            0.0035639998968690634
+          ],
+          "valid": true,
+          "reason": "accepted",
+          "quality": 1.0
+        }
+      ],
+      "asset": "reports/assets/final_success_block.jpg",
+      "event_matches": [
+        {
+          "prediction_index": 2,
+          "truth_index": 4,
+          "label": "block",
+          "iou": 0.6666666666666666,
+          "start_error_sec": 0.0,
+          "end_error_sec": -1.0,
+          "prediction": {
+            "start_sec": 12.5,
+            "end_sec": 14.5,
+            "label": "block",
+            "confidence": 0.915741,
+            "clipped_to_annotation": false
+          },
+          "truth": {
+            "video_id": "tM6GrevREyg",
+            "start_sec": 12.5,
+            "end_sec": 15.5,
+            "label": "block",
+            "status": "confirmed",
+            "notes": "consecutive_middle_blocks_then_low_block"
+          }
+        }
+      ],
+      "success_scope": "correct point classification and strict temporal IoU >= 0.5 event match"
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "time_sec": 16.25,
+      "overlap_start_sec": 16.0,
+      "overlap_end_sec": 16.5,
+      "overlap_duration_sec": 0.5,
+      "truth": "kick",
+      "predicted": "kick",
+      "correct": true,
+      "confidence": 0.999998,
+      "valid": true,
+      "probabilities": [
+        0.0,
+        0.999998,
+        2e-06,
+        0.0
+      ],
+      "core_visible_at_0p3": 12,
+      "torso_visible_at_0p3": true,
+      "raw_pose_missing": false,
+      "ground_truth_interval": [
+        15.5,
+        16.5
+      ],
+      "truth_notes": "visual_review; preparation_execution_brief_terminal_pose",
+      "timeline_cell": [
+        16.0,
+        16.5
+      ],
+      "search_hits_covering_time": [
+        {
+          "start_sec": 15.5,
+          "end_sec": 16.5,
+          "label": "kick",
+          "confidence": 0.999999
+        }
+      ],
+      "source_url": "https://www.youtube.com/watch?v=tM6GrevREyg",
+      "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/tM6GrevREyg.json",
+      "prediction_sha256": "c6eedf0dcee5d14520c58bf8062fca7dfaec562466c2e2afc7fc5109f473d87e",
+      "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+      "input_windows": [
+        {
+          "start_sec": 16.0,
+          "end_sec": 16.5,
+          "label": "kick",
+          "confidence": 0.999997,
+          "probabilities": [
+            0.0,
+            0.9999979734420776,
+            1.9999999949504854e-06,
+            0.0
+          ],
+          "valid": true,
+          "reason": "accepted",
+          "quality": 1.0
+        }
+      ],
+      "asset": "reports/assets/final_success_kick.jpg",
+      "event_matches": [
+        {
+          "prediction_index": 3,
+          "truth_index": 5,
+          "label": "kick",
+          "iou": 1.0,
+          "start_error_sec": 0.0,
+          "end_error_sec": 0.0,
+          "prediction": {
+            "start_sec": 15.5,
+            "end_sec": 16.5,
+            "label": "kick",
+            "confidence": 0.999999,
+            "clipped_to_annotation": false
+          },
+          "truth": {
+            "video_id": "tM6GrevREyg",
+            "start_sec": 15.5,
+            "end_sec": 16.5,
+            "label": "kick",
+            "status": "confirmed",
+            "notes": "visual_review; preparation_execution_brief_terminal_pose"
+          }
+        }
+      ],
+      "success_scope": "correct point classification and strict temporal IoU >= 0.5 event match"
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "time_sec": 11.75,
+      "overlap_start_sec": 11.5,
+      "overlap_end_sec": 12.0,
+      "overlap_duration_sec": 0.5,
+      "truth": "punch",
+      "predicted": "punch",
+      "correct": true,
+      "confidence": 0.993939,
+      "valid": true,
+      "probabilities": [
+        3.1e-05,
+        0.006029,
+        0.993939,
+        1e-06
+      ],
+      "core_visible_at_0p3": 12,
+      "torso_visible_at_0p3": true,
+      "raw_pose_missing": false,
+      "ground_truth_interval": [
+        11.25,
+        12.5
+      ],
+      "truth_notes": "visual_review; preparation_execution_brief_terminal_pose",
+      "timeline_cell": [
+        11.5,
+        12.0
+      ],
+      "search_hits_covering_time": [
+        {
+          "start_sec": 11.5,
+          "end_sec": 12.5,
+          "label": "punch",
+          "confidence": 0.980576
+        }
+      ],
+      "source_url": "https://www.youtube.com/watch?v=tM6GrevREyg",
+      "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/tM6GrevREyg.json",
+      "prediction_sha256": "c6eedf0dcee5d14520c58bf8062fca7dfaec562466c2e2afc7fc5109f473d87e",
+      "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+      "input_windows": [
+        {
+          "start_sec": 11.5,
+          "end_sec": 12.0,
+          "label": "punch",
+          "confidence": 0.993939,
+          "probabilities": [
+            3.099999958067201e-05,
+            0.006029000040143728,
+            0.9939389824867249,
+            9.999999974752427e-07
+          ],
+          "valid": true,
+          "reason": "accepted",
+          "quality": 1.0
+        }
+      ],
+      "asset": "reports/assets/final_success_punch.jpg",
+      "event_matches": [
+        {
+          "prediction_index": 1,
+          "truth_index": 3,
+          "label": "punch",
+          "iou": 0.8,
+          "start_error_sec": 0.25,
+          "end_error_sec": 0.0,
+          "prediction": {
+            "start_sec": 11.5,
+            "end_sec": 12.5,
+            "label": "punch",
+            "confidence": 0.980576,
+            "clipped_to_annotation": false
+          },
+          "truth": {
+            "video_id": "tM6GrevREyg",
+            "start_sec": 11.25,
+            "end_sec": 12.5,
+            "label": "punch",
+            "status": "confirmed",
+            "notes": "visual_review; preparation_execution_brief_terminal_pose"
+          }
+        }
+      ],
+      "success_scope": "correct point classification and strict temporal IoU >= 0.5 event match"
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "time_sec": 39.25,
+      "overlap_start_sec": 39.0,
+      "overlap_end_sec": 39.5,
+      "overlap_duration_sec": 0.5,
+      "truth": "background",
+      "predicted": "background",
+      "correct": true,
+      "confidence": 0.999592,
+      "valid": true,
+      "probabilities": [
+        0.0004,
+        6e-06,
+        2e-06,
+        0.999592
+      ],
+      "core_visible_at_0p3": 12,
+      "torso_visible_at_0p3": true,
+      "raw_pose_missing": false,
+      "ground_truth_interval": [
+        31.25,
+        40.507133333333336
+      ],
+      "truth_notes": "long_terminal_hold_return_to_ready_stance_and_bow",
+      "timeline_cell": [
+        39.0,
+        39.5
+      ],
+      "search_hits_covering_time": [],
+      "source_url": "https://www.youtube.com/watch?v=tM6GrevREyg",
+      "prediction_path": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions/tM6GrevREyg.json",
+      "prediction_sha256": "c6eedf0dcee5d14520c58bf8062fca7dfaec562466c2e2afc7fc5109f473d87e",
+      "model_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+      "input_windows": [
+        {
+          "start_sec": 39.0,
+          "end_sec": 39.5,
+          "label": "background",
+          "confidence": 0.999592,
+          "probabilities": [
+            0.00039999998989515007,
+            6.000000212225132e-06,
+            1.9999999949504854e-06,
+            0.9995920062065125
+          ],
+          "valid": true,
+          "reason": "accepted",
+          "quality": 1.0
+        }
+      ],
+      "asset": "reports/assets/final_success_background.jpg",
+      "event_matches": [],
+      "success_scope": "correct background classification; background is not a search event"
+    }
+  ],
+  "timeline_assets": [
+    "reports/assets/final_timeline_vZH6vd6SBrQ.png",
+    "reports/assets/final_timeline_tM6GrevREyg.png",
+    "reports/assets/final_timeline_EFH6m9XeJeY.png",
+    "reports/assets/final_timeline_T2_report_full.png",
+    "reports/assets/final_timeline_T2_report_zoom.png"
+  ],
+  "demo_primary_video_id": "tM6GrevREyg",
+  "demo_source_title": "TKS Martial Arts Taegeuk 2",
+  "review_scope": "Selected actual MP4 frames at case time and +/-0.25sec inspected with original 2D landmark overlay; illustrative cases do not replace aggregate metrics. Labels and predictions unchanged.",
+  "limitations": [
+    "Existing test was inspected before this revision; reevaluation is not a new untouched holdout. Ground-truth boundaries were not changed for R3.",
+    "Scores shown are model probabilities, not calibrated correctness probabilities.",
+    "This is one primary performer; no two-person simultaneous recognition claim."
+  ],
+  "demo_instructions": "docs/DEMO_RECORDING.md",
+  "event_evaluation_source": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/per_video_events.json",
+  "prediction_provenance_directory": "experiments/revision/R3/runs/seed_2026/existing_test_reevaluation/predictions",
+  "prediction_provenance_note": "File SHA256 values refer to immutable evaluation predictions. UI copies update video_path, title and metadata.keypoints_path for portability; model output windows, timeline and segments remain identical.",
+  "semantic_prediction_sha256_definition": "SHA256 of UTF-8 json.dumps({k: prediction[k] for k in [windows,timeline,segments]}, sort_keys=True, ensure_ascii=False, separators=(comma,colon)); all array order preserved.",
+  "semantic_prediction_sha256": {
+    "vZH6vd6SBrQ": "e128ce0837dfc6a126c5797bf088d385255b611656f1de6cd143ecd234d7e9e5",
+    "tM6GrevREyg": "77faf1fae0c4d3e5415e42a869d823e025d6d2f06a5a26c9e8e105d957d8c9b4",
+    "EFH6m9XeJeY": "f62a854debb620de5a18ded31935e8896e70d7f22035f7652647b258c91ef31a"
+  },
+  "asset_manifest": {
+    "reports/assets/final_failure_sequences.jpg": "769dda18326d6ef785afcaf6c4ab028eeeddca2cba5a3503946a5157d3275a42",
+    "reports/assets/final_failure_kick_quality_report.png": "d808786d2198e5ed29f619ec562e31a8bd63903795c40c48a5f91ad56998337d",
+    "reports/assets/final_failure_out_of_scope.png": "238336dc818a300fd810bf240a5cc09f2d2b9cfe6438bbe1483d32016a56ac6f",
+    "reports/assets/final_success_kick.jpg": "2e0b0eceb9aca07497084d6f287d3d67ba8e1e16e6138b2c76d08370779518b0",
+    "reports/assets/final_success_block.jpg": "87cc04fcc597cdae9bea0055bcc8af50eb92d1923c31235a1bb54bdc3906b1c6",
+    "reports/assets/final_failure_kick_quality_frame.jpg": "c04683f71602ba9a7550710cd894b5123a4ae566e267abd0b9aa3e3b09fd149c",
+    "reports/assets/final_success_background.jpg": "d759dde01bbabbd9cc4c126c8a05daa6606d017f094788e8cbe12ab7fba9149e",
+    "reports/assets/final_failure_classification.png": "030892e9a04b8f93a57b3273e5f4dca20bdad12d2d9fd2ac60f1d606d7a6c5c2",
+    "reports/assets/final_success_punch.jpg": "2fad6956a611f45ac8e340c3c19dfa84a67209a703f35672d3a1a0882ccf32e0",
+    "reports/assets/final_timeline_EFH6m9XeJeY.png": "2a252ad88c6a08fe74092a5cf0e9f55b151d9d3d0edd3a4561d5af8147e4605b",
+    "reports/assets/final_timeline_T2_report_zoom.png": "5f1cf3dfce2f3e59d11b73310228cd0bfd04ff115d85ee45d2476a34fb792083",
+    "reports/assets/final_failure_quality_frame.jpg": "dd92836153b67af5b28aedda0b299326f4db477355f507ac9519c651b6c5fe92",
+    "reports/assets/final_failure_quality_report.png": "0e2da66f5aed7b4ed3b7cf11ad48d08ce199abea54f96de64bad08ded74fe799",
+    "reports/assets/final_failure_search_false_positive.png": "d691cded76428eb35316c5e10ca569df11654862ee736d991254dad9f1a3003f",
+    "reports/assets/final_failure_quality.png": "0ae26e1bbb32c01fa17bfd844e1c5c8205de6a9c03a1363e35b3d702928c5ae5",
+    "reports/assets/final_timeline_vZH6vd6SBrQ.png": "3394d2782184f0380d6ad6effb21cc72864712593178675277278baa719ed10f",
+    "reports/assets/final_failure_search_false_positive_report.png": "c1b28c2d2778d472272a37ee30c25f21b444e89a58d7b337c1731fdab84fe71a",
+    "reports/assets/final_timeline_tM6GrevREyg.png": "62dac3a850ae66eb8b7f5ccc69ae14c6a3b4d4975e3e6645ee4bcc3ff6b89342",
+    "reports/assets/final_failure_out_of_scope_report.png": "43ff7456e3a2f01fba4911de71eb33169a89782c96132e3e15c8c55cfd00d5e6",
+    "reports/assets/final_failure_quality_overlay.jpg": "226c76ba50c6d603dd8e3963cad5e8cfecdf82b2299a91598076802798f9d4cf",
+    "reports/assets/final_failure_out_of_scope_overlay.jpg": "7f7bdaf32de5a0ca6f53453eb5fb20c794baeb699344456ea03539d63f30f4f7",
+    "reports/assets/final_failure_classification_report.png": "ab38eefc600cb89db96e8e04d7c958b869b340ca09f910623ea8eb88be99009d",
+    "reports/assets/final_failure_classification_overlay.jpg": "2727aaac6f4f40062652e278d2e6aa0cafee181f5bf98b2899e2f63cd5a7ea24",
+    "reports/assets/final_timeline_T2_report_full.png": "6db9cedb8f9b6f1d0a8322ab5460f565f628ec50b6a9d0bdcf19e9e4663369c1",
+    "reports/assets/final_failure_kick_quality.png": "5c70b796e63c68664ecb77852896be78ec06912ceda96e4a1a9051132c1ebb30",
+    "reports/assets/final_failure_out_of_scope_frame.jpg": "84dcf6ff9e03e909c5bb258a95f05508112309419d69b02933ab2f8e40d99cd2",
+    "reports/assets/final_failure_search_false_positive_overlay.jpg": "0b1786b2dee763d638eb35516f7a9046a9a038df1bb23ce8d06d92750aa1e196",
+    "reports/assets/final_failure_classification_frame.jpg": "e81b4dbb91bcab5a6890e9a980f5bce703121bc435b8d5648c3a8687a4bcff4c",
+    "reports/assets/final_failure_search_false_positive_frame.jpg": "92d30bd31e1cc0a7566c04ae77758235b38073189d12e2d372ff6e23659fc8df",
+    "reports/assets/final_failure_kick_quality_overlay.jpg": "81dd01215ed50c26e4d53d5b5c530b5646fd7091863e538f86e384dcbd0ab739",
+    "reports/assets/final/test_time_confusion.png": "fb024744a162b05983c2be08c9a47b47d1a13c2fd50b3b837dc0516faf9c39e4"
+  },
+  "evaluation_role": "existing_test_reevaluation",
+  "prior_test_already_inspected": true,
+  "new_untouched_test_available": false,
+  "selection_note": "R3 and representative seed 2026 selected on validation; checkpoint and operating settings frozen before existing-test reevaluation.",
+  "duration_metrics_summary": {
+    "scored_duration_sec": 258.00713333333334,
+    "accuracy": 0.4273137667769909,
+    "macro_f1": 0.43864458720734756,
+    "coverage": 0.8071482261343161,
+    "covered_accuracy": 0.5294117647058824,
+    "per_class": {
+      "block": {
+        "precision": 0.45,
+        "recall": 0.15254237288135594,
+        "f1": 0.22784810126582278,
+        "support_sec": 88.5,
+        "predicted_sec": 30.0
+      },
+      "kick": {
+        "precision": 0.45098039215686275,
+        "recall": 0.46938775510204084,
+        "f1": 0.46,
+        "support_sec": 24.5,
+        "predicted_sec": 25.5
+      },
+      "punch": {
+        "precision": 0.9512195121951219,
+        "recall": 0.2815884476534296,
+        "f1": 0.4345403899721449,
+        "support_sec": 69.25,
+        "predicted_sec": 20.5
+      },
+      "background": {
+        "precision": 0.497164461247637,
+        "recall": 0.8679050685656003,
+        "f1": 0.6321898575914223,
+        "support_sec": 75.75713333333334,
+        "predicted_sec": 132.25
+      }
+    },
+    "annotation_time_sha256": "110bbf99adc76e970a184ba7959871a1f43f8a744a220c778c4393daddd11106"
+  },
+  "event_metrics_summary": {
+    "overall": {
+      "true_positives": 22,
+      "false_positives": 21,
+      "false_negatives": 79,
+      "support": 101,
+      "precision": 0.5116279069767442,
+      "recall": 0.21782178217821782,
+      "f1": 0.3055555555555556,
+      "false_positives_per_minute": 4.883585912332121,
+      "mean_matched_iou": 0.7837842712842712,
+      "start_mae_sec": 0.2159090909090909,
+      "end_mae_sec": 0.17045454545454544
+    },
+    "per_class": {
+      "block": {
+        "true_positives": 1,
+        "false_positives": 14,
+        "false_negatives": 38,
+        "support": 39,
+        "precision": 0.06666666666666667,
+        "recall": 0.02564102564102564,
+        "f1": 0.037037037037037035,
+        "false_positives_per_minute": 3.2557239415547476,
+        "mean_matched_iou": 0.6666666666666666,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 1.0
+      },
+      "kick": {
+        "true_positives": 7,
+        "false_positives": 7,
+        "false_negatives": 14,
+        "support": 21,
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1": 0.4,
+        "false_positives_per_minute": 1.6278619707773738,
+        "mean_matched_iou": 0.7877551020408163,
+        "start_mae_sec": 0.17857142857142858,
+        "end_mae_sec": 0.14285714285714285
+      },
+      "punch": {
+        "true_positives": 14,
+        "false_positives": 0,
+        "false_negatives": 27,
+        "support": 41,
+        "precision": 1.0,
+        "recall": 0.34146341463414637,
+        "f1": 0.5090909090909091,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 0.7901643990929708,
+        "start_mae_sec": 0.25,
+        "end_mae_sec": 0.125
+      }
+    },
+    "macro_f1": 0.3153759820426487,
+    "iou_threshold": 0.5
+  },
+  "per_video_events_summary": [
+    {
+      "video_id": "vZH6vd6SBrQ",
+      "true_positives": 2,
+      "false_positives": 11,
+      "false_negatives": 38,
+      "support": 40,
+      "precision": 0.15384615384615385,
+      "recall": 0.05,
+      "f1": 0.07547169811320756,
+      "false_positives_per_minute": 6.486486486486487,
+      "mean_matched_iou": 0.6190476190476191,
+      "start_mae_sec": 0.5,
+      "end_mae_sec": 0.125,
+      "kick": {
+        "true_positives": 1,
+        "false_positives": 3,
+        "false_negatives": 3,
+        "support": 4,
+        "precision": 0.25,
+        "recall": 0.25,
+        "f1": 0.25,
+        "false_positives_per_minute": 1.769041769041769,
+        "mean_matched_iou": 0.6666666666666666,
+        "start_mae_sec": 0.25,
+        "end_mae_sec": 0.25
+      }
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "true_positives": 5,
+      "false_positives": 2,
+      "false_negatives": 12,
+      "support": 17,
+      "precision": 0.7142857142857143,
+      "recall": 0.29411764705882354,
+      "f1": 0.4166666666666667,
+      "false_positives_per_minute": 2.962441207576947,
+      "mean_matched_iou": 0.8533333333333333,
+      "start_mae_sec": 0.1,
+      "end_mae_sec": 0.2,
+      "kick": {
+        "true_positives": 1,
+        "false_positives": 1,
+        "false_negatives": 4,
+        "support": 5,
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1": 0.28571428571428575,
+        "false_positives_per_minute": 1.4812206037884734,
+        "mean_matched_iou": 1.0,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.0
+      }
+    },
+    {
+      "video_id": "EFH6m9XeJeY",
+      "true_positives": 15,
+      "false_positives": 8,
+      "false_negatives": 29,
+      "support": 44,
+      "precision": 0.6521739130434783,
+      "recall": 0.3409090909090909,
+      "f1": 0.44776119402985076,
+      "false_positives_per_minute": 4.146868250539957,
+      "mean_matched_iou": 0.7825661375661376,
+      "start_mae_sec": 0.21666666666666667,
+      "end_mae_sec": 0.16666666666666666,
+      "kick": {
+        "true_positives": 5,
+        "false_positives": 3,
+        "false_negatives": 7,
+        "support": 12,
+        "precision": 0.625,
+        "recall": 0.4166666666666667,
+        "f1": 0.5,
+        "false_positives_per_minute": 1.5550755939524838,
+        "mean_matched_iou": 0.7695238095238095,
+        "start_mae_sec": 0.2,
+        "end_mae_sec": 0.15
+      }
+    }
+  ],
+  "ui_sync_verification": {
+    "vZH6vd6SBrQ": {
+      "windows": true,
+      "timeline": true,
+      "segments": true
+    },
+    "tM6GrevREyg": {
+      "windows": true,
+      "timeline": true,
+      "segments": true
+    },
+    "EFH6m9XeJeY": {
+      "windows": true,
+      "timeline": true,
+      "segments": true
+    }
+  },
+  "confusion_asset": "reports/assets/final/test_time_confusion.png",
+  "confusion_unit": "seconds; R3 seed2026 frozen existing-test reevaluation; unknown column included"
+}

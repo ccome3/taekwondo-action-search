@@ -1,0 +1,12 @@
+{
+  "historical_records_unchanged": true,
+  "runtime_paths_are_project_relative": true,
+  "prefix_map": {
+    "/workspace/scratch/ea196d57e186/taekwondo_action_search": ".",
+    "/workspace/scratch/ea196d57e186/analysis/final/experiments": "experiments/final",
+    "/workspace/scratch/ea196d57e186/analysis/pilot": "experiments/pilot",
+    "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment": "experiments/revision",
+    "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207": "experiments/revision/audit"
+  },
+  "note": "Absolute paths in frozen records preserve provenance. Use project scripts for portable execution; do not rewrite historical hashes."
+}

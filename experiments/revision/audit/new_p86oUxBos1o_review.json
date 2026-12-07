@@ -1,0 +1,192 @@
+{
+  "video_id": "p86oUxBos1o",
+  "video_path": "/workspace/scratch/ea196d57e186/taekwondo_action_search/data/videos/p86oUxBos1o.mp4",
+  "source_sha256": "3dd080a3f292fe92fb805ea8161d4e77b3c1e12c20a247e9443030fbee294dfd",
+  "metadata_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_received/videos/p86oUxBos1o.info.json",
+  "title": "국가대표 급 앞차기!! #taekwondo #태권도 #tkd #exercise #kick #발차기 #국가대표",
+  "url": "https://www.youtube.com/watch?v=p86oUxBos1o",
+  "channel": "TEAM S TAEKWONDO",
+  "channel_id": "UC_2cseAsgXWrGXT0_hNwC_g",
+  "duration_sec": 6.233333333333333,
+  "fps": 30,
+  "frames": 187,
+  "resolution": [
+    360,
+    640
+  ],
+  "source_group_check": {
+    "recommended_group": "sourcegroup_UC_2cseAsgXWrGXT0_hNwC_g",
+    "manifest_rows_checked": 27,
+    "same_video_id": [],
+    "exact_channel_or_sourcegroup_matches": [],
+    "limitation": "No exact channel/source-group match in manifest. Older source_<video_id> groups are not verified person identities; uniqueness of the performer is not established."
+  },
+  "review_method": "Actual original MP4: full-image contact sheets at 0.1-second spacing; every native frame 0.4-6.2 seconds for action boundaries. No title-based label inference.",
+  "quality": {
+    "cuts_observed": false,
+    "foreground_performer": "Black jacket and blue trousers; closest and largest central performer.",
+    "front_kick_count": 2,
+    "cropping": "Head, full high-kick feet and supporting feet stay within original image at both kicks; text is below body. Punch 2 is close to left edge but fist stays visible.",
+    "background_people": "Other gym users and mirror reflections appear; they do not obstruct primary kicking leg in inspected kick frames. Check extraction target before accepting.",
+    "temporal_overlap": "Punching begins during kick landing; ambiguous mixed portions are uncertain.",
+    "unlabeled_intervals": "Ready/held poses outside rows are deliberately not assigned; do not automatically reinterpret as confirmed kick."
+  },
+  "rows": [
+    {
+      "start_sec": 0.533,
+      "end_sec": 1.167,
+      "label": "block",
+      "status": "confirmed",
+      "notes": "Low block 1: hand chamber and turn, then clear downward forearm sweep; exclude subsequent held pose."
+    },
+    {
+      "start_sec": 1.533,
+      "end_sec": 2.433,
+      "label": "kick",
+      "status": "confirmed",
+      "notes": "Front kick 1: knee chamber, explicit high forward foot extension around 1.8-2.2s and retraction; stop before punch/landing overlap."
+    },
+    {
+      "start_sec": 2.433,
+      "end_sec": 2.6,
+      "label": "kick",
+      "status": "uncertain",
+      "notes": "Kick-to-punch transition: retracted knee lowers while first punch begins; exclude from clean single-label training."
+    },
+    {
+      "start_sec": 2.6,
+      "end_sec": 3.0,
+      "label": "punch",
+      "status": "confirmed",
+      "notes": "Visible consecutive straight punches after kick: first settles and opposite arm extends around 2.77-2.87s; short interval, do not pad with static hold to fit a window."
+    },
+    {
+      "start_sec": 3.467,
+      "end_sec": 4.133,
+      "label": "block",
+      "status": "confirmed",
+      "notes": "Low block 2: turning chamber followed by downward forearm sweep around 3.97-4.07s; exclude subsequent held pose."
+    },
+    {
+      "start_sec": 4.467,
+      "end_sec": 5.4,
+      "label": "kick",
+      "status": "confirmed",
+      "notes": "Front kick 2: chamber, explicit high forward foot extension around 4.8-5.1s and retraction; stop before punch/landing overlap."
+    },
+    {
+      "start_sec": 5.4,
+      "end_sec": 5.6,
+      "label": "kick",
+      "status": "uncertain",
+      "notes": "Kick-to-punch transition with foot lowering and first punching arm moving; exclude from clean single-label training."
+    },
+    {
+      "start_sec": 5.6,
+      "end_sec": 5.967,
+      "label": "punch",
+      "status": "confirmed",
+      "notes": "Visible straight-punch sequence ending with opposite-arm extension around 5.73-5.83s; short interval, no label extension into long terminal hold."
+    }
+  ],
+  "confirmed_counts": {
+    "block": 2,
+    "kick": 2,
+    "punch": 2
+  },
+  "uncertain_count": 2,
+  "window_note": "The two confirmed punch intervals are 0.400s and 0.367s. They may not yield valid 0.5s majority windows; do not widen their boundaries merely to increase sample count.",
+  "evidence": {
+    "full_frame_sheets": [
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/sheet_0.jpg",
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/sheet_1.jpg",
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/sheet_2.jpg",
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/sheet_3.jpg"
+    ],
+    "dense_native_frame_sheets": [
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/dense_0_0.4_1.6.jpg",
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/dense_1_1.5_2.7.jpg",
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/dense_2_2.5_3.4.jpg",
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/dense_3_3.3_4.6.jpg",
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/dense_4_4.5_5.7.jpg",
+      "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/dense_5_5.5_6.2.jpg"
+    ],
+    "pose_overlay": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/pose_review_contactsheet.jpg",
+    "hip_continuity_plot": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/new_p86oUxBos1o/hip_continuity.png"
+  },
+  "pose_audit": {
+    "path": "/workspace/scratch/ea196d57e186/taekwondo_action_search/data/raw_keypoints_revision/p86oUxBos1o.npz",
+    "npz_sha256": "0d24b8759d3ac40627306d1b1597f6b0916558cbdc16ff69066dd7a76b2cbc11",
+    "detected_frames": 187,
+    "frame_count": 187,
+    "timestamp_range": [
+      0.0,
+      6.2
+    ],
+    "hip_center_xy_min": [
+      0.26323795318603516,
+      0.4596139192581177
+    ],
+    "hip_center_xy_max": [
+      0.6865983009338379,
+      0.5449687242507935
+    ],
+    "max_adjacent_hip_distance_normalized": 0.025565311312675476,
+    "largest_adjacent_steps": [
+      {
+        "from_sec": 3.433333333333333,
+        "to_sec": 3.466666666666667,
+        "distance": 0.025565311312675476
+      },
+      {
+        "from_sec": 4.833333333333333,
+        "to_sec": 4.866666666666666,
+        "distance": 0.02532283216714859
+      },
+      {
+        "from_sec": 3.5,
+        "to_sec": 3.533333333333333,
+        "distance": 0.023241862654685974
+      },
+      {
+        "from_sec": 2.6666666666666665,
+        "to_sec": 2.7,
+        "distance": 0.020193103700876236
+      },
+      {
+        "from_sec": 3.533333333333333,
+        "to_sec": 3.5666666666666664,
+        "distance": 0.017966823652386665
+      },
+      {
+        "from_sec": 5.566666666666666,
+        "to_sec": 5.6,
+        "distance": 0.017589082941412926
+      },
+      {
+        "from_sec": 1.5,
+        "to_sec": 1.5333333333333332,
+        "distance": 0.016820475459098816
+      },
+      {
+        "from_sec": 3.5666666666666664,
+        "to_sec": 3.6,
+        "distance": 0.01659834198653698
+      },
+      {
+        "from_sec": 5.666666666666667,
+        "to_sec": 5.7,
+        "distance": 0.01571338251233101
+      },
+      {
+        "from_sec": 4.466666666666667,
+        "to_sec": 4.5,
+        "distance": 0.01493040844798088
+      }
+    ],
+    "visual_verdict": "Inspected original-image overlays at 0.3, 0.9, 1.9, 2.9, 3.6, 4.9, 5.8 and 6.2s: skeleton stays on the black-jacket/blue-trousers foreground performer, including both high kicks; no observed switch to background people. Hip center over all 187 frames has no abrupt large jump (maximum normalized XY step 0.025565 per frame). This does not certify every occluded joint as accurate.",
+    "max_adjacent_hip_distance_pixels": 12.278680215615784,
+    "cut_flags": 1
+  },
+  "mutation_scope": "Only new audit evidence, candidate CSV, JSON and Markdown were written. No existing annotations, manifest, model, results, or pose coordinates changed by this audit."
+}

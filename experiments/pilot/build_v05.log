@@ -1,0 +1,30 @@
+{
+  "dataset": "../analysis/pilot/dataset_v05/dataset.npz",
+  "counts": {
+    "train": {
+      "windows": 334,
+      "per_class": {
+        "block": 42,
+        "kick": 23,
+        "punch": 77,
+        "background": 192
+      },
+      "source_videos": 10
+    },
+    "val": {
+      "windows": 50,
+      "per_class": {
+        "block": 7,
+        "kick": 6,
+        "punch": 32,
+        "background": 5
+      },
+      "source_videos": 5
+    }
+  },
+  "rejections": {
+    "unannotated_center": 298,
+    "ambiguous_label_boundary": 47,
+    "insufficient_pose": 782
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "validation_arrays_identical_to_F2": true,
+  "counts": {
+    "train": {
+      "windows": 735,
+      "per_class": {
+        "block": 101,
+        "kick": 108,
+        "punch": 181,
+        "background": 345
+      },
+      "source_videos": 19
+    },
+    "val": {
+      "windows": 213,
+      "per_class": {
+        "block": 66,
+        "kick": 26,
+        "punch": 60,
+        "background": 61
+      },
+      "source_videos": 7
+    }
+  },
+  "dataset_sha256": "c8191cb10de07fb6c39c50b676e2d1ce1756b7b02d2923423bfb1d95c4de24ef",
+  "test_arrays_built": false
+}

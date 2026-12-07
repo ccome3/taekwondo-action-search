@@ -1,0 +1,39 @@
+{
+  "block": {
+    "precision": 0.43617021276595747,
+    "recall": 0.9761904761904762,
+    "f1-score": 0.6029411764705882,
+    "support": 42.0
+  },
+  "kick": {
+    "precision": 0.9583333333333334,
+    "recall": 1.0,
+    "f1-score": 0.9787234042553191,
+    "support": 23.0
+  },
+  "punch": {
+    "precision": 0.8555555555555555,
+    "recall": 1.0,
+    "f1-score": 0.9221556886227545,
+    "support": 77.0
+  },
+  "background": {
+    "precision": 1.0,
+    "recall": 0.65625,
+    "f1-score": 0.7924528301886793,
+    "support": 192.0
+  },
+  "accuracy": 0.7994011976047904,
+  "macro avg": {
+    "precision": 0.8125147754137116,
+    "recall": 0.9081101190476191,
+    "f1-score": 0.8240682748843353,
+    "support": 334.0
+  },
+  "weighted avg": {
+    "precision": 0.8929299203012414,
+    "recall": 0.7994011976047904,
+    "f1-score": 0.8113505961970525,
+    "support": 334.0
+  }
+}

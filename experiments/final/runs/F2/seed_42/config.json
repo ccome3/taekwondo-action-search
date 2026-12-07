@@ -1,0 +1,76 @@
+{
+  "architecture": "mlp",
+  "epochs": 30,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "class_weight": "balanced",
+  "selection_metric": "val_macro_f1",
+  "patience": 0,
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "device": "cpu",
+  "num_threads": 2,
+  "seed": 42,
+  "model_config": {
+    "architecture": "mlp",
+    "input_features": 99,
+    "sequence_length": 15,
+    "num_classes": 4
+  },
+  "preprocessing": {
+    "target_fps": 30.0,
+    "window_frames": 15,
+    "stride_frames": 15,
+    "feature_mode": "normalized",
+    "min_visibility": 0.3,
+    "min_valid_ratio": 0.9,
+    "max_gap_sec": 0.15,
+    "smoothing": "none",
+    "smoothing_window_sec": 0.17,
+    "smoothing_polyorder": 2,
+    "label_purity": 0.8,
+    "required_joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "min_core_joint_fraction": 0.8333333333333334,
+    "anchor_joints": [
+      11,
+      12,
+      23,
+      24
+    ]
+  },
+  "labels": [
+    "block",
+    "kick",
+    "punch",
+    "background"
+  ],
+  "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
+  "dataset_sha256": "463140af077e48195a9056ab490f23818d93b001548ad05fc8ef2bd5b7ba1da3",
+  "dataset_kind": "final_frozen_real_video",
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "numpy": "1.26.4",
+    "device": "cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "parameter_count": 198724,
+  "notes": "Deterministic on the recorded environment; cross-version/device bitwise equality is not promised."
+}

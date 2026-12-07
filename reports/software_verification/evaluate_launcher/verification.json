@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "actual_environment": "Linux CPU; Windows CMD execution not performed",
+  "source_model_sha256": "8b949137ca48c68378a169d4c9df12cad9cdf3ad69051a2f8502fcf9d09c5bab",
+  "test_videos": 3,
+  "prediction_windows": 641,
+  "new_inference_matches_frozen_windows_timeline_segments": true,
+  "time_metrics_tolerance": 1e-12,
+  "time_accuracy": 0.4205310085741815,
+  "time_macro_f1": 0.41281250607545616,
+  "coverage": 0.8226516734550233,
+  "events": {
+    "true_positives": 19,
+    "false_positives": 13,
+    "false_negatives": 82,
+    "support": 101,
+    "precision": 0.59375,
+    "recall": 0.18811881188118812,
+    "f1": 0.28571428571428575,
+    "false_positives_per_minute": 3.023172231443694,
+    "mean_matched_iou": 0.77921888053467,
+    "start_mae_sec": 0.25,
+    "end_mae_sec": 0.17105263157894737
+  },
+  "existing_output_refused_and_unchanged": true,
+  "browser": {
+    "desktop_width": 1365,
+    "mobile_width": 390,
+    "horizontal_document_overflow": false,
+    "javascript_errors": [],
+    "four_tables_present": true
+  },
+  "entrypoint": "Evaluate_Model.cmd -> scripts.evaluate_model",
+  "mp4_required": false,
+  "output": "runs/evaluation_<UTC timestamp>/summary.html"
+}

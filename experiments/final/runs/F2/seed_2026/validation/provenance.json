@@ -1,0 +1,47 @@
+{
+  "checkpoint_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
+  "checkpoint_sha256": "5fc9ade523d1aefaf0f05f3dc631a6bc208fb7e2385ec0101234e8ce431cd2a9",
+  "predictions": [
+    {
+      "video_id": "SXJOaEgkvlQ",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation/predictions/SXJOaEgkvlQ.json",
+      "prediction_sha256": "ed0885c6680c247c76a9b590281bf65647ba636b5359c17249318a340c832d86"
+    },
+    {
+      "video_id": "oYFTJE9q79U",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation/predictions/oYFTJE9q79U.json",
+      "prediction_sha256": "e4789f16aaab31083a6e642053cb7f2d2d1c520802346a168a44d557cad87b38"
+    },
+    {
+      "video_id": "l8m06qzbQPo",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation/predictions/l8m06qzbQPo.json",
+      "prediction_sha256": "c34afe76c59ec7e324fc1f35f76d608267385daefc3e484ef11638f748b2314c"
+    },
+    {
+      "video_id": "pur4QMR9xmg",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation/predictions/pur4QMR9xmg.json",
+      "prediction_sha256": "04b4de2307215da84e134035f5bde54e7b5299293afa90562177745d0464ef87"
+    },
+    {
+      "video_id": "uaEgPwE10pM",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation/predictions/uaEgPwE10pM.json",
+      "prediction_sha256": "6dc162ecaf160d665bd57117f079a6523ff5948cf28c557ca5b9fd1d2ed79f0b"
+    },
+    {
+      "video_id": "hB5GQRfAvPQ",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation/predictions/hB5GQRfAvPQ.json",
+      "prediction_sha256": "5ebb75b214ad0d3db4f6028b6a5265bccad9a560b45b5ac0b8216915924f65ba"
+    },
+    {
+      "video_id": "Xu94CP3hqOg",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation/predictions/Xu94CP3hqOg.json",
+      "prediction_sha256": "ac9eb74ee883530ccc6d38de17f2ca4db73c809aafcfd4de7839552bc87d03b3"
+    }
+  ],
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.2,
+    "merge_gap_sec": 0.0
+  },
+  "test_evaluated": false
+}

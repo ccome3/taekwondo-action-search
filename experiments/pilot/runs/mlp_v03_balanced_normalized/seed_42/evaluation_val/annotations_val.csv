@@ -1,0 +1,47 @@
+video_id,start_sec,end_sec,label,status,notes
+SXJOaEgkvlQ,227,229.3,block,confirmed,"Counted low-block repetition 1: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,229.8,232.3,block,confirmed,"Counted low-block repetition 2: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,232.7,235.1,block,confirmed,"Counted low-block repetition 3: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,235.7,238.2,block,confirmed,"Counted low-block repetition 4: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,238.7,240.8,block,confirmed,"Counted low-block repetition 5: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,241.2,243.6,block,confirmed,"Counted low-block repetition 6: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,244,246.6,block,confirmed,"Counted low-block repetition 7: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,247.1,249.4,block,confirmed,"Counted low-block repetition 8: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,249.8,252.2,block,confirmed,"Counted low-block repetition 9: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,252.9,255.0,block,confirmed,"Counted low-block repetition 10: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+l8m06qzbQPo,198.0,199.3,background,uncertain,Title/shot boundary excluded from supervised labels.
+l8m06qzbQPo,199.4,201.4,background,confirmed,Standing guard before counted repetitions; no target action.
+l8m06qzbQPo,201.6,203.1,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,203.8,205.2,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,205.9,207.3,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,207.85,208.05,background,uncertain,Title/shot boundary excluded from supervised labels.
+l8m06qzbQPo,208.1,209.4,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,210.1,211.5,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,212.2,213.6,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,214.3,215.7,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,216.25,216.45,background,uncertain,Title/shot boundary excluded from supervised labels.
+l8m06qzbQPo,216.5,217.9,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,218.7,220.1,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,220.8,222.0,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+oYFTJE9q79U,306.8,309,block,confirmed,"Counted inner-forearm middle-block repetition 1: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,309.8,312,block,confirmed,"Counted inner-forearm middle-block repetition 2: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,312.8,315,block,confirmed,"Counted inner-forearm middle-block repetition 3: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,315.8,318.3,block,confirmed,"Counted inner-forearm middle-block repetition 4: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,319.4,321.5,block,confirmed,"Counted inner-forearm middle-block repetition 5: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,322.5,324.5,block,confirmed,"Counted inner-forearm middle-block repetition 6: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,325.6,327.5,block,confirmed,"Counted inner-forearm middle-block repetition 7: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,328.4,330.8,block,confirmed,"Counted inner-forearm middle-block repetition 8: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,331.8,334,block,confirmed,"Counted inner-forearm middle-block repetition 9: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,334.8,337.2,block,confirmed,"Counted inner-forearm middle-block repetition 10: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+pur4QMR9xmg,172.7,175.8,background,confirmed,Full body; returns to ready and explanation before title card.
+pur4QMR9xmg,179.2,195.3,punch,confirmed,Full-body frontal numbered sequence of ten sitting-stance middle punches.
+pur4QMR9xmg,195.5,196.5,background,confirmed,Returns to ready stance before fade.
+pur4QMR9xmg,198.8,205.0,punch,uncertain,Mostly held extension and explanation after the counted drill; excluded.
+uaEgPwE10pM,140.0,144.5,background,confirmed,Full body; walking-stance instruction and conversational gestures.
+uaEgPwE10pM,144.6,147.5,punch,confirmed,Full body side view; advancing walking-stance punch and recovery.
+uaEgPwE10pM,149.1,150.7,punch,confirmed,Full body side view; next advancing punch.
+uaEgPwE10pM,150.7,155.0,punch,uncertain,Held punch and explanatory turn toward camera; excluded.
+uaEgPwE10pM,155.0,162.1,background,confirmed,"Full body; explanation and reset in stance, no completed target action."
+uaEgPwE10pM,162.2,165.5,punch,confirmed,Slow full-body advancing punch with explicit chamber and extension.
+uaEgPwE10pM,165.5,171.2,punch,uncertain,Long static extended-arm hold while explaining; excluded.
+uaEgPwE10pM,171.2,174.3,punch,confirmed,Full-body repeated advancing punch; ends before upper-body close-up cut.

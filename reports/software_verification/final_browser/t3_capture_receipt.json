@@ -1,0 +1,20 @@
+{
+  "display_only_update": true,
+  "checkpoint_sha256": "8b949137ca48c68378a169d4c9df12cad9cdf3ad69051a2f8502fcf9d09c5bab",
+  "inference_run": false,
+  "captures": [
+    {
+      "video_id": "EFH6m9XeJeY",
+      "title": "태극 3장 — 정면·후면 시범",
+      "source_time_sec": 28.6,
+      "decoded_frame": {
+        "media_time": 28.595233,
+        "current_time": 28.6
+      },
+      "prediction": "kick",
+      "manual_label": "kick",
+      "screenshot": "search_real_EFH6m9XeJeY_kick.png"
+    }
+  ],
+  "javascript_errors": []
+}

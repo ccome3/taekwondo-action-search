@@ -1,0 +1,179 @@
+{
+  "accepted_windows_by_original": {
+    "R1": {
+      "4blW8fL7LQ0": {
+        "block": 7
+      },
+      "AL09XBAL4i8": {
+        "kick": 15,
+        "background": 4
+      },
+      "AkXVGkfzoWg": {
+        "background": 31,
+        "block": 31
+      },
+      "BSUPraGS_vo": {
+        "kick": 34,
+        "background": 47
+      },
+      "D01r29wCzwI": {
+        "background": 52,
+        "kick": 4
+      },
+      "DvumeUtIyUA": {
+        "punch": 3
+      },
+      "FSQrJ5iRZX8": {
+        "background": 29,
+        "punch": 22
+      },
+      "FggbmUaZlkA": {
+        "background": 31,
+        "kick": 13,
+        "punch": 6,
+        "block": 7
+      },
+      "Ga4lPtUsjx4": {
+        "background": 17,
+        "kick": 17
+      },
+      "MKWo4UBD02A": {
+        "background": 16,
+        "block": 4
+      },
+      "MUuaQQlZ6CE": {
+        "block": 27,
+        "punch": 31,
+        "background": 17
+      },
+      "OF-J9fF6Acs": {
+        "punch": 31
+      },
+      "SScEiYDPZPQ": {
+        "kick": 3,
+        "background": 35
+      },
+      "WvnQmtjBmo8": {
+        "background": 20,
+        "block": 13,
+        "punch": 12,
+        "kick": 4
+      },
+      "a3DOb25cQRA": {
+        "punch": 44
+      },
+      "u_-gfpYK5NQ": {
+        "background": 13,
+        "block": 10,
+        "punch": 2,
+        "kick": 6
+      },
+      "xsvcW0qtTto": {
+        "background": 32,
+        "punch": 29
+      }
+    },
+    "R2": {
+      "4blW8fL7LQ0": {
+        "block": 7
+      },
+      "AL09XBAL4i8": {
+        "kick": 15,
+        "background": 4
+      },
+      "AkXVGkfzoWg": {
+        "background": 31,
+        "block": 31
+      },
+      "BSUPraGS_vo": {
+        "kick": 34,
+        "background": 47
+      },
+      "D01r29wCzwI": {
+        "background": 52,
+        "kick": 11
+      },
+      "DvumeUtIyUA": {
+        "punch": 3
+      },
+      "FSQrJ5iRZX8": {
+        "background": 29,
+        "punch": 22
+      },
+      "FggbmUaZlkA": {
+        "background": 31,
+        "kick": 13,
+        "punch": 6,
+        "block": 7
+      },
+      "Ga4lPtUsjx4": {
+        "background": 17,
+        "kick": 17
+      },
+      "LY9pQ0VR2FM": {
+        "background": 1,
+        "kick": 2
+      },
+      "MKWo4UBD02A": {
+        "background": 16,
+        "block": 4
+      },
+      "MUuaQQlZ6CE": {
+        "block": 27,
+        "punch": 31,
+        "background": 17
+      },
+      "OF-J9fF6Acs": {
+        "punch": 31
+      },
+      "SScEiYDPZPQ": {
+        "kick": 3,
+        "background": 35
+      },
+      "WvnQmtjBmo8": {
+        "background": 20,
+        "block": 13,
+        "punch": 12,
+        "kick": 4
+      },
+      "a3DOb25cQRA": {
+        "punch": 44
+      },
+      "p86oUxBos1o": {
+        "block": 2,
+        "kick": 3,
+        "punch": 1
+      },
+      "u_-gfpYK5NQ": {
+        "background": 13,
+        "block": 10,
+        "punch": 2,
+        "kick": 6
+      },
+      "xsvcW0qtTto": {
+        "background": 32,
+        "punch": 29
+      }
+    }
+  },
+  "old_validation_arrays_identical": true,
+  "augmentation_enabled": false,
+  "resolved_training_config": {
+    "architecture": "mlp",
+    "epochs": 30,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "class_weight": "balanced",
+    "selection_metric": "val_macro_f1",
+    "patience": 0,
+    "seeds": [
+      42,
+      2026,
+      3407
+    ],
+    "device": "cpu",
+    "num_threads": 2
+  },
+  "training_py_sha256": "f89e14341084769bc608200a1403e5974184174cb16c4c3ebaf9a72fa178914e"
+}

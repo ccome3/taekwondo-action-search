@@ -1,0 +1,248 @@
+{
+  "scope": "Read-only API/media checks; separate headless-shell browser validation subsequently passed.",
+  "browser_status": {
+    "local_chromium": "Blocked at process startup: Unix socket() Operation not permitted.",
+    "cloud_browser": "Localhost connection refused; subsequent error-page access denied by browser URL security policy. No further browser attempt.",
+    "real_browser_playback_confirmed": true,
+    "headless_shell": "Successful actual browser validation via existing headless-shell binary. See final_browser_checks.json and smoke_report.json."
+  },
+  "checks": [
+    {
+      "name": "catalog 3 available local videos",
+      "passed": true
+    },
+    {
+      "name": "HTML and JS asset routes",
+      "passed": true
+    },
+    {
+      "name": "EFH6m9XeJeY results / media range / pose / thumbnail / OpenCV MP4 frame decode",
+      "passed": true
+    },
+    {
+      "name": "tM6GrevREyg results / media range / pose / thumbnail / OpenCV MP4 frame decode",
+      "passed": true
+    },
+    {
+      "name": "vZH6vd6SBrQ results / media range / pose / thumbnail / OpenCV MP4 frame decode",
+      "passed": true
+    },
+    {
+      "name": "R3 stored demonstration intervals and point labels match proposed demo",
+      "passed": true
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "EFH6m9XeJeY",
+      "title": "태극 3장 — 정면·후면 시범",
+      "segment_count": 23,
+      "frozen_predictions_identical": true,
+      "range_status": 206,
+      "range_content": "bytes 0-4095/24137810",
+      "pose_frames": 2267,
+      "pose_shape": [
+        2267,
+        33,
+        2
+      ],
+      "mp4_decoded_at_sec": 28.5,
+      "mp4_frame_shape": [
+        720,
+        1280,
+        3
+      ],
+      "fps": 59.94005994005994,
+      "frame_count": 9066.0,
+      "thumbnail": "api_thumbnail_EFH6m9XeJeY_28.5.jpg"
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "title": "태극 2장 — 연속 시범",
+      "segment_count": 7,
+      "frozen_predictions_identical": true,
+      "range_status": 206,
+      "range_content": "bytes 0-4095/6608555",
+      "pose_frames": 607,
+      "pose_shape": [
+        607,
+        33,
+        2
+      ],
+      "mp4_decoded_at_sec": 16.25,
+      "mp4_frame_shape": [
+        720,
+        1280,
+        3
+      ],
+      "fps": 29.97002997002997,
+      "frame_count": 1214.0,
+      "thumbnail": "api_thumbnail_tM6GrevREyg_16.25.jpg"
+    },
+    {
+      "video_id": "vZH6vd6SBrQ",
+      "title": "태극 1장 — 정면·후면 시범",
+      "segment_count": 13,
+      "frozen_predictions_identical": true,
+      "range_status": 206,
+      "range_content": "bytes 0-4095/23894818",
+      "pose_frames": 1939,
+      "pose_shape": [
+        1939,
+        33,
+        2
+      ],
+      "mp4_decoded_at_sec": 55.25,
+      "mp4_frame_shape": [
+        720,
+        1280,
+        3
+      ],
+      "fps": 59.94005994005994,
+      "frame_count": 7754.0,
+      "thumbnail": "api_thumbnail_vZH6vd6SBrQ_55.25.jpg"
+    }
+  ],
+  "t2_search_counts": {
+    "block": 2,
+    "kick": 2,
+    "punch": 3
+  },
+  "demo_stored_examples": [
+    {
+      "time_sec": 13.75,
+      "segment": {
+        "start_sec": 12.5,
+        "end_sec": 14.5,
+        "label": "block",
+        "confidence": 0.915741
+      },
+      "timeline_cell": {
+        "start_sec": 13.5,
+        "end_sec": 14.0,
+        "label": "block",
+        "confidence": 0.96661,
+        "probabilities": [
+          0.96661,
+          0.015049,
+          0.014777,
+          0.003564
+        ],
+        "valid": true,
+        "cut_before": false
+      },
+      "rounded_score_percent": 97
+    },
+    {
+      "time_sec": 16.25,
+      "segment": {
+        "start_sec": 15.5,
+        "end_sec": 16.5,
+        "label": "kick",
+        "confidence": 0.999999
+      },
+      "timeline_cell": {
+        "start_sec": 16.0,
+        "end_sec": 16.5,
+        "label": "kick",
+        "confidence": 0.999998,
+        "probabilities": [
+          0.0,
+          0.999998,
+          2e-06,
+          0.0
+        ],
+        "valid": true,
+        "cut_before": false
+      },
+      "rounded_score_percent": 100
+    },
+    {
+      "time_sec": 11.75,
+      "segment": {
+        "start_sec": 11.5,
+        "end_sec": 12.5,
+        "label": "punch",
+        "confidence": 0.980576
+      },
+      "timeline_cell": {
+        "start_sec": 11.5,
+        "end_sec": 12.0,
+        "label": "punch",
+        "confidence": 0.993939,
+        "probabilities": [
+          3.1e-05,
+          0.006029,
+          0.993939,
+          1e-06
+        ],
+        "valid": true,
+        "cut_before": false
+      },
+      "rounded_score_percent": 99
+    },
+    {
+      "time_sec": 24.75,
+      "timeline_cell": {
+        "start_sec": 24.5,
+        "end_sec": 25.0,
+        "label": "kick",
+        "confidence": 0.640208,
+        "probabilities": [
+          0.214193,
+          0.640208,
+          0.082999,
+          0.0626
+        ],
+        "valid": true,
+        "cut_before": false
+      },
+      "rounded_score_percent": 64
+    },
+    {
+      "time_sec": 39.25,
+      "timeline_cell": {
+        "start_sec": 39.0,
+        "end_sec": 39.5,
+        "label": "background",
+        "confidence": 0.999592,
+        "probabilities": [
+          0.0004,
+          6e-06,
+          2e-06,
+          0.999592
+        ],
+        "valid": true,
+        "cut_before": false
+      },
+      "rounded_score_percent": 100
+    }
+  ],
+  "t1_quality_example": {
+    "time_sec": 55.25,
+    "timeline_cell": {
+      "start_sec": 55.0,
+      "end_sec": 55.5,
+      "label": "unknown",
+      "confidence": 0.0,
+      "probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid": false,
+      "cut_before": false
+    }
+  },
+  "tracked_files_unchanged": true,
+  "hashes": {
+    "results/search/EFH6m9XeJeY.json": "2dc7899c992b2f1acdd1c863e415d2492787df39197b38344449c06f9857f560",
+    "results/search/tM6GrevREyg.json": "c5a5b3959d5e3b2afcccf06c4e67764f2f7923a735ee982a7d0ce5a2770032a9",
+    "results/search/vZH6vd6SBrQ.json": "149d15994315da456ae188c9157a8cf7dd33c209e6afa5845688eb4d73e95cb0",
+    "configs/final_model.json": "9e13a38e892cc960b83f5269cbf410126a2709cefa4869dd14558f2026049044",
+    "data/annotations/segments.csv": "3cac0c832a59d73c5ac0deb17d6b536178ccf003a8ecc747087e087127fb8fdb",
+    "data/manifest.csv": "7250a22e48e214db804524d3b6209742d8723564ea4982b4a2c6a046ae0d8192"
+  },
+  "api_checks_passed": true
+}

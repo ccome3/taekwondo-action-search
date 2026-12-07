@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>태권도 동작 검색</title><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<header><div class="mark" aria-hidden="true">T</div><div><span class="eyebrow">TAEKWONDO ACTION SEARCH</span><h1>긴 영상에서, 원하는 동작으로.</h1></div><span class="local-tag">로컬 영상 분석</span></header>
+<main>
+<section class="source-bar"><label for="source">분석한 영상</label><select id="source" disabled><option>영상을 불러오는 중…</option></select><span id="source-info"></span></section>
+<div id="notice" role="status" class="notice" hidden></div>
+<div class="layout">
+<section class="viewer">
+<div class="video-stage"><video id="video" controls preload="metadata" playsinline></video><canvas id="pose" aria-hidden="true"></canvas><div id="current-label" class="current-label" hidden><span class="dot"></span><span id="label-text">판정 보류</span><span id="label-score"></span></div><div id="video-empty" class="video-empty"><span class="play-icon">▷</span><p>분석한 영상을 선택하면<br>동작 구간을 찾아볼 수 있어요.</p></div></div>
+<div class="playback-options"><label><input type="checkbox" id="skeleton"> 관절 표시</label><label>재생 속도 <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label><span id="time">00:00 / 00:00</span></div>
+<div class="timeline-heading"><h2>영상 속 동작</h2><span>원하는 위치를 누르면 이동해요</span></div>
+<canvas id="timeline" height="104" aria-label="동작별 예측 점수와 재생 위치" tabindex="0"></canvas>
+<div class="legend"><span><i class="block"></i>막기</span><span><i class="kick"></i>차기</span><span><i class="punch"></i>지르기</span><span><i class="background"></i>기타</span><span><i class="unknown"></i>판정 보류</span></div>
+<p class="small-note">표시된 점수는 모델의 예측 점수이며, 실제 정답률을 뜻하지 않아요.</p>
+</section>
+<aside class="search-panel"><div class="search-heading"><span class="eyebrow">FIND A MOVEMENT</span><h2>어떤 동작을 찾을까요?</h2></div>
+<form id="search-form"><label class="sr-only" for="query">동작 이름</label><input id="query" type="search" placeholder="막기, 차기, 지르기 검색" autocomplete="off"><button type="submit">검색</button></form>
+<div id="filters" class="filters"><button data-label="all" class="active">전체</button><button data-label="block">막기</button><button data-label="kick">차기</button><button data-label="punch">지르기</button></div>
+<div class="results-heading"><span id="result-count">검색 결과 0개</span><label><input id="loop" type="checkbox"> 선택 구간 반복</label></div>
+<div id="hits" class="hits"><p class="empty">아직 분석 결과가 없어요.</p></div>
+</aside>
+</div>
+<footer><span>막기 · 차기 · 지르기 / 동작 구간 탐색</span><span><a href="/annotate" style="color:var(--accent);margin-right:18px">동작 구간 표시</a><span id="model-info"></span></span></footer>
+</main><script src="/assets/app.js"></script></body></html>

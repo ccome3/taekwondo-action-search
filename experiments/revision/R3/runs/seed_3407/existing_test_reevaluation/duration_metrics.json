@@ -1,0 +1,1042 @@
+{
+  "scored_duration_sec": 258.00713333333334,
+  "accepted_duration_sec": 201.75,
+  "accuracy": 0.4127792849138279,
+  "macro_f1": 0.4092674804493775,
+  "coverage": 0.781955124238167,
+  "covered_accuracy": 0.5278810408921933,
+  "confusion_matrix_seconds": [
+    [
+      7.0,
+      18.5,
+      0.75,
+      38.25,
+      24.0
+    ],
+    [
+      0.0,
+      13.25,
+      0.0,
+      1.75,
+      9.5
+    ],
+    [
+      4.25,
+      12.5,
+      20.75,
+      16.25,
+      15.5
+    ],
+    [
+      1.75,
+      1.25,
+      0.0,
+      65.5,
+      7.257133333333336
+    ]
+  ],
+  "confusion_rows": [
+    "block",
+    "kick",
+    "punch",
+    "background"
+  ],
+  "confusion_columns": [
+    "block",
+    "kick",
+    "punch",
+    "background",
+    "unknown"
+  ],
+  "per_class": {
+    "block": {
+      "precision": 0.5384615384615384,
+      "recall": 0.07909604519774012,
+      "f1": 0.13793103448275862,
+      "support_sec": 88.5,
+      "predicted_sec": 13.0
+    },
+    "kick": {
+      "precision": 0.29120879120879123,
+      "recall": 0.5408163265306123,
+      "f1": 0.37857142857142856,
+      "support_sec": 24.5,
+      "predicted_sec": 45.5
+    },
+    "punch": {
+      "precision": 0.9651162790697675,
+      "recall": 0.2996389891696751,
+      "f1": 0.4573002754820937,
+      "support_sec": 69.25,
+      "predicted_sec": 21.5
+    },
+    "background": {
+      "precision": 0.5379876796714579,
+      "recall": 0.8646050492934878,
+      "f1": 0.6632671832612291,
+      "support_sec": 75.75713333333334,
+      "predicted_sec": 121.75
+    }
+  },
+  "n_original_videos": 3,
+  "video_ids": [
+    "vZH6vd6SBrQ",
+    "tM6GrevREyg",
+    "EFH6m9XeJeY"
+  ],
+  "per_video": [
+    {
+      "video_id": "vZH6vd6SBrQ",
+      "scored_duration_sec": 101.75,
+      "accepted_duration_sec": 83.75,
+      "accuracy": 0.2727272727272727,
+      "macro_f1": 0.2453815413746209,
+      "coverage": 0.8230958230958231,
+      "covered_accuracy": 0.33134328358208953,
+      "confusion_matrix_seconds": [
+        [
+          1.25,
+          11.5,
+          0.25,
+          19.5,
+          8.5
+        ],
+        [
+          0.0,
+          3.75,
+          0.0,
+          0.25,
+          1.0
+        ],
+        [
+          2.0,
+          10.25,
+          2.25,
+          12.0,
+          8.0
+        ],
+        [
+          0.25,
+          0.0,
+          0.0,
+          20.5,
+          0.5
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 0.35714285714285715,
+          "recall": 0.03048780487804878,
+          "f1": 0.05617977528089888,
+          "support_sec": 41.0,
+          "predicted_sec": 3.5
+        },
+        "kick": {
+          "precision": 0.14705882352941177,
+          "recall": 0.75,
+          "f1": 0.2459016393442623,
+          "support_sec": 5.0,
+          "predicted_sec": 25.5
+        },
+        "punch": {
+          "precision": 0.9,
+          "recall": 0.06521739130434782,
+          "f1": 0.12162162162162163,
+          "support_sec": 34.5,
+          "predicted_sec": 2.5
+        },
+        "background": {
+          "precision": 0.3923444976076555,
+          "recall": 0.9647058823529412,
+          "f1": 0.5578231292517007,
+          "support_sec": 21.25,
+          "predicted_sec": 52.25
+        }
+      },
+      "annotation_time_sha256": "147e60b4df6ea36333d17137e7178192d533b42b4c6f752c1c08c0def3cf1213",
+      "confirmed_intervals": 44,
+      "zero_duration_cells_ignored": 0,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "vZH6vd6SBrQ",
+          17.5,
+          25.75,
+          "background"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          25.75,
+          28.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          28.25,
+          30.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          30.25,
+          32.75,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          32.75,
+          34.75,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          34.75,
+          37.0,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          37.0,
+          39.0,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          39.0,
+          41.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          41.25,
+          43.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          43.25,
+          45.75,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          45.75,
+          47.75,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          47.75,
+          49.75,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          49.75,
+          52.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          52.25,
+          54.75,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          54.75,
+          55.75,
+          "kick"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          55.75,
+          57.75,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          57.75,
+          60.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          60.25,
+          61.75,
+          "kick"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          61.75,
+          63.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          63.25,
+          65.75,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          65.75,
+          67.75,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          67.75,
+          73.5,
+          "background"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          75.5,
+          77.75,
+          "background"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          77.75,
+          80.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          80.25,
+          82.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          82.25,
+          84.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          84.25,
+          86.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          86.25,
+          88.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          88.25,
+          90.0,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          90.0,
+          92.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          92.25,
+          94.0,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          94.0,
+          96.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          96.25,
+          98.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          98.25,
+          100.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          100.25,
+          102.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          102.25,
+          104.25,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          104.25,
+          105.25,
+          "kick"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          105.25,
+          106.75,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          106.75,
+          108.75,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          108.75,
+          110.25,
+          "kick"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          110.25,
+          111.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          111.25,
+          113.75,
+          "block"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          113.75,
+          116.25,
+          "punch"
+        ],
+        [
+          "vZH6vd6SBrQ",
+          116.25,
+          121.25,
+          "background"
+        ]
+      ]
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "scored_duration_sec": 40.507133333333336,
+      "accepted_duration_sec": 29.5,
+      "accuracy": 0.6110034940347955,
+      "macro_f1": 0.5948738661970332,
+      "coverage": 0.7282667908697562,
+      "covered_accuracy": 0.8389830508474576,
+      "confusion_matrix_seconds": [
+        [
+          4.75,
+          1.5,
+          0.0,
+          2.25,
+          3.75
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.25,
+          3.25
+        ],
+        [
+          0.75,
+          0.0,
+          3.5,
+          0.0,
+          2.75
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          15.5,
+          1.2571333333333357
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 0.8636363636363636,
+          "recall": 0.3877551020408163,
+          "f1": 0.5352112676056339,
+          "support_sec": 12.25,
+          "predicted_sec": 5.5
+        },
+        "kick": {
+          "precision": 0.4,
+          "recall": 0.2222222222222222,
+          "f1": 0.2857142857142857,
+          "support_sec": 4.5,
+          "predicted_sec": 2.5
+        },
+        "punch": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support_sec": 7.0,
+          "predicted_sec": 3.5
+        },
+        "background": {
+          "precision": 0.8611111111111112,
+          "recall": 0.9249792128327438,
+          "f1": 0.8919032448015466,
+          "support_sec": 16.757133333333336,
+          "predicted_sec": 18.0
+        }
+      },
+      "annotation_time_sha256": "e776045d6e6c646879d063ad4dd0cdfc989429e4cf7d34e0b529518c70dbccdf",
+      "confirmed_intervals": 19,
+      "zero_duration_cells_ignored": 0,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "tM6GrevREyg",
+          0.0,
+          7.5,
+          "background"
+        ],
+        [
+          "tM6GrevREyg",
+          7.5,
+          8.75,
+          "block"
+        ],
+        [
+          "tM6GrevREyg",
+          8.75,
+          10.0,
+          "punch"
+        ],
+        [
+          "tM6GrevREyg",
+          10.0,
+          11.25,
+          "block"
+        ],
+        [
+          "tM6GrevREyg",
+          11.25,
+          12.5,
+          "punch"
+        ],
+        [
+          "tM6GrevREyg",
+          12.5,
+          15.5,
+          "block"
+        ],
+        [
+          "tM6GrevREyg",
+          15.5,
+          16.5,
+          "kick"
+        ],
+        [
+          "tM6GrevREyg",
+          16.5,
+          17.5,
+          "punch"
+        ],
+        [
+          "tM6GrevREyg",
+          17.5,
+          18.5,
+          "block"
+        ],
+        [
+          "tM6GrevREyg",
+          18.5,
+          19.5,
+          "kick"
+        ],
+        [
+          "tM6GrevREyg",
+          19.5,
+          20.5,
+          "punch"
+        ],
+        [
+          "tM6GrevREyg",
+          20.5,
+          26.25,
+          "block"
+        ],
+        [
+          "tM6GrevREyg",
+          26.25,
+          27.25,
+          "kick"
+        ],
+        [
+          "tM6GrevREyg",
+          27.25,
+          28.0,
+          "punch"
+        ],
+        [
+          "tM6GrevREyg",
+          28.0,
+          28.75,
+          "kick"
+        ],
+        [
+          "tM6GrevREyg",
+          28.75,
+          29.75,
+          "punch"
+        ],
+        [
+          "tM6GrevREyg",
+          29.75,
+          30.5,
+          "kick"
+        ],
+        [
+          "tM6GrevREyg",
+          30.5,
+          31.25,
+          "punch"
+        ],
+        [
+          "tM6GrevREyg",
+          31.25,
+          40.507133333333336,
+          "background"
+        ]
+      ]
+    },
+    {
+      "video_id": "EFH6m9XeJeY",
+      "scored_duration_sec": 115.75,
+      "accepted_duration_sec": 88.5,
+      "accuracy": 0.46652267818574517,
+      "macro_f1": 0.48218459533926994,
+      "coverage": 0.7645788336933045,
+      "covered_accuracy": 0.6101694915254238,
+      "confusion_matrix_seconds": [
+        [
+          1.0,
+          5.5,
+          0.5,
+          16.5,
+          11.75
+        ],
+        [
+          0.0,
+          8.5,
+          0.0,
+          1.25,
+          5.25
+        ],
+        [
+          1.5,
+          2.25,
+          15.0,
+          4.25,
+          4.75
+        ],
+        [
+          1.5,
+          1.25,
+          0.0,
+          29.5,
+          5.5
+        ]
+      ],
+      "confusion_rows": [
+        "block",
+        "kick",
+        "punch",
+        "background"
+      ],
+      "confusion_columns": [
+        "block",
+        "kick",
+        "punch",
+        "background",
+        "unknown"
+      ],
+      "per_class": {
+        "block": {
+          "precision": 0.25,
+          "recall": 0.028368794326241134,
+          "f1": 0.050955414012738856,
+          "support_sec": 35.25,
+          "predicted_sec": 4.0
+        },
+        "kick": {
+          "precision": 0.4857142857142857,
+          "recall": 0.5666666666666667,
+          "f1": 0.523076923076923,
+          "support_sec": 15.0,
+          "predicted_sec": 17.5
+        },
+        "punch": {
+          "precision": 0.967741935483871,
+          "recall": 0.5405405405405406,
+          "f1": 0.6936416184971099,
+          "support_sec": 27.75,
+          "predicted_sec": 15.5
+        },
+        "background": {
+          "precision": 0.5728155339805825,
+          "recall": 0.7814569536423841,
+          "f1": 0.6610644257703081,
+          "support_sec": 37.75,
+          "predicted_sec": 51.5
+        }
+      },
+      "annotation_time_sha256": "d6906452a1ffc7e6bd8ed04da822bf3987ea42b9db5a9562a3f58c9e75e84a20",
+      "confirmed_intervals": 50,
+      "zero_duration_cells_ignored": 0,
+      "definition": "Exact intersection duration in seconds; fixed confirmed time, no sampling grid. Unknown and uncovered time count as errors.",
+      "annotation_intervals": [
+        [
+          "EFH6m9XeJeY",
+          17.5,
+          26.25,
+          "background"
+        ],
+        [
+          "EFH6m9XeJeY",
+          26.25,
+          27.75,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          27.75,
+          29.25,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          29.25,
+          31.25,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          31.25,
+          33.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          33.25,
+          34.5,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          34.5,
+          36.25,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          36.25,
+          40.75,
+          "background"
+        ],
+        [
+          "EFH6m9XeJeY",
+          40.75,
+          43.0,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          43.0,
+          44.75,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          44.75,
+          47.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          47.25,
+          49.0,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          49.0,
+          55.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          55.25,
+          56.75,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          56.75,
+          58.25,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          58.25,
+          60.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          60.25,
+          61.75,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          61.75,
+          63.5,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          68.25,
+          69.0,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          71.0,
+          71.75,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          73.25,
+          79.25,
+          "background"
+        ],
+        [
+          "EFH6m9XeJeY",
+          80.5,
+          88.75,
+          "background"
+        ],
+        [
+          "EFH6m9XeJeY",
+          88.75,
+          90.75,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          90.75,
+          92.25,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          92.25,
+          93.75,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          93.75,
+          95.75,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          95.75,
+          97.25,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          97.25,
+          99.25,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          99.25,
+          103.5,
+          "background"
+        ],
+        [
+          "EFH6m9XeJeY",
+          103.5,
+          105.75,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          105.75,
+          107.75,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          107.75,
+          109.75,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          109.75,
+          111.75,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          111.75,
+          118.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          118.25,
+          119.25,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          119.25,
+          121.25,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          121.25,
+          123.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          123.25,
+          124.75,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          124.75,
+          126.5,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          126.5,
+          127.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          127.25,
+          128.5,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          128.5,
+          129.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          129.25,
+          131.0,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          131.0,
+          132.0,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          132.0,
+          132.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          132.25,
+          133.75,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          133.75,
+          135.0,
+          "kick"
+        ],
+        [
+          "EFH6m9XeJeY",
+          135.0,
+          135.25,
+          "block"
+        ],
+        [
+          "EFH6m9XeJeY",
+          135.25,
+          136.75,
+          "punch"
+        ],
+        [
+          "EFH6m9XeJeY",
+          136.75,
+          142.75,
+          "background"
+        ]
+      ]
+    }
+  ],
+  "annotation_time_sha256": "110bbf99adc76e970a184ba7959871a1f43f8a744a220c778c4393daddd11106",
+  "aggregation": "Pooled confirmed seconds; per-video metrics also retained. This is not independent-frame sample accuracy.",
+  "mean_video_accuracy": 0.4500844816492711,
+  "split": "test",
+  "evaluation_role": "existing_test_reevaluation",
+  "prior_test_already_inspected": true,
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  }
+}

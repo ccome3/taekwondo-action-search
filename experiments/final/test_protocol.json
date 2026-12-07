@@ -1,0 +1,23 @@
+{
+  "status": "frozen_before_test_results",
+  "frozen_at_utc": "2026-12-07T13:28:07.481806+00:00",
+  "selection_freeze_sha256": "26a4ab76d44155aee0e2d161b0af920460922d67094b70b3b2f585f009e25c37",
+  "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
+  "conditions": [
+    "F0",
+    "F2"
+  ],
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "search_settings_for_both_conditions": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "decision_note": "Global .75 duration chosen on validation and applied to both conditions for fair comparison; pre-test decision, no earlier test inference/evaluation occurred.",
+  "test_annotation_sha256": "79a2f91c38886c5b0afb6c5e003f3d8174d522d6d6c3773ab01707f635495b64",
+  "no_retraining_or_tuning_after_test": true
+}

@@ -1,0 +1,15 @@
+{
+  "torch": "2.15.0+cpu",
+  "mediapipe": "0.10.21",
+  "numpy": "1.26.4",
+  "scipy": "1.17.0",
+  "scikit-learn": "1.8.0",
+  "opencv-contrib-python": "4.11.0.86",
+  "matplotlib": "3.10.8",
+  "fastapi": "0.141.1",
+  "uvicorn": "0.52.1",
+  "yt-dlp": "2026.12.06",
+  "python-pptx": "1.0.2",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

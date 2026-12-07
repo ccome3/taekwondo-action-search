@@ -1,0 +1,255 @@
+{
+  "manifest_train_originals": 17,
+  "annotation_train_source_counts": {
+    "block": 7,
+    "kick": 8,
+    "punch": 9,
+    "background": 13
+  },
+  "experiments": {
+    "F0": {
+      "counts": {
+        "train": {
+          "windows": 353,
+          "per_class": {
+            "block": 46,
+            "kick": 6,
+            "punch": 78,
+            "background": 223
+          },
+          "source_videos": 13
+        },
+        "val": {
+          "windows": 74,
+          "per_class": {
+            "block": 7,
+            "kick": 6,
+            "punch": 37,
+            "background": 24
+          },
+          "source_videos": 6
+        }
+      },
+      "accepted_train_sources_per_class": {
+        "block": [
+          "AkXVGkfzoWg",
+          "MKWo4UBD02A",
+          "MUuaQQlZ6CE",
+          "WvnQmtjBmo8"
+        ],
+        "kick": [
+          "AL09XBAL4i8",
+          "BSUPraGS_vo",
+          "D01r29wCzwI",
+          "Ga4lPtUsjx4",
+          "u_-gfpYK5NQ"
+        ],
+        "punch": [
+          "FSQrJ5iRZX8",
+          "MUuaQQlZ6CE",
+          "WvnQmtjBmo8",
+          "a3DOb25cQRA",
+          "xsvcW0qtTto"
+        ],
+        "background": [
+          "AL09XBAL4i8",
+          "AkXVGkfzoWg",
+          "BSUPraGS_vo",
+          "D01r29wCzwI",
+          "FSQrJ5iRZX8",
+          "Ga4lPtUsjx4",
+          "MKWo4UBD02A",
+          "MUuaQQlZ6CE",
+          "SScEiYDPZPQ",
+          "WvnQmtjBmo8",
+          "u_-gfpYK5NQ",
+          "xsvcW0qtTto"
+        ]
+      },
+      "accepted_source_counts": {
+        "block": 4,
+        "kick": 5,
+        "punch": 5,
+        "background": 12
+      },
+      "all_train_val_classes_nonempty": true,
+      "source_minimums_for_selected_model": false,
+      "rejections": {
+        "unannotated_center": 933,
+        "ambiguous_label_boundary": 65,
+        "insufficient_pose": 1826,
+        "cut_or_time_gap": 8
+      }
+    },
+    "F1": {
+      "counts": {
+        "train": {
+          "windows": 643,
+          "per_class": {
+            "block": 77,
+            "kick": 95,
+            "punch": 156,
+            "background": 315
+          },
+          "source_videos": 17
+        },
+        "val": {
+          "windows": 176,
+          "per_class": {
+            "block": 51,
+            "kick": 18,
+            "punch": 56,
+            "background": 51
+          },
+          "source_videos": 7
+        }
+      },
+      "accepted_train_sources_per_class": {
+        "block": [
+          "4blW8fL7LQ0",
+          "AkXVGkfzoWg",
+          "FggbmUaZlkA",
+          "MKWo4UBD02A",
+          "MUuaQQlZ6CE",
+          "WvnQmtjBmo8",
+          "u_-gfpYK5NQ"
+        ],
+        "kick": [
+          "AL09XBAL4i8",
+          "BSUPraGS_vo",
+          "D01r29wCzwI",
+          "FggbmUaZlkA",
+          "Ga4lPtUsjx4",
+          "SScEiYDPZPQ",
+          "WvnQmtjBmo8",
+          "u_-gfpYK5NQ"
+        ],
+        "punch": [
+          "DvumeUtIyUA",
+          "FSQrJ5iRZX8",
+          "MUuaQQlZ6CE",
+          "OF-J9fF6Acs",
+          "WvnQmtjBmo8",
+          "a3DOb25cQRA",
+          "u_-gfpYK5NQ",
+          "xsvcW0qtTto"
+        ],
+        "background": [
+          "AL09XBAL4i8",
+          "AkXVGkfzoWg",
+          "BSUPraGS_vo",
+          "D01r29wCzwI",
+          "FSQrJ5iRZX8",
+          "FggbmUaZlkA",
+          "Ga4lPtUsjx4",
+          "MKWo4UBD02A",
+          "MUuaQQlZ6CE",
+          "SScEiYDPZPQ",
+          "WvnQmtjBmo8",
+          "u_-gfpYK5NQ",
+          "xsvcW0qtTto"
+        ]
+      },
+      "accepted_source_counts": {
+        "block": 7,
+        "kick": 8,
+        "punch": 8,
+        "background": 13
+      },
+      "all_train_val_classes_nonempty": true,
+      "source_minimums_for_selected_model": true,
+      "rejections": {
+        "unannotated_center": 1828,
+        "ambiguous_label_boundary": 226,
+        "insufficient_pose": 378,
+        "cut_or_time_gap": 8
+      }
+    },
+    "F2": {
+      "counts": {
+        "train": {
+          "windows": 753,
+          "per_class": {
+            "block": 99,
+            "kick": 130,
+            "punch": 180,
+            "background": 344
+          },
+          "source_videos": 17
+        },
+        "val": {
+          "windows": 213,
+          "per_class": {
+            "block": 66,
+            "kick": 26,
+            "punch": 60,
+            "background": 61
+          },
+          "source_videos": 7
+        }
+      },
+      "accepted_train_sources_per_class": {
+        "block": [
+          "4blW8fL7LQ0",
+          "AkXVGkfzoWg",
+          "FggbmUaZlkA",
+          "MKWo4UBD02A",
+          "MUuaQQlZ6CE",
+          "WvnQmtjBmo8",
+          "u_-gfpYK5NQ"
+        ],
+        "kick": [
+          "AL09XBAL4i8",
+          "BSUPraGS_vo",
+          "D01r29wCzwI",
+          "FggbmUaZlkA",
+          "Ga4lPtUsjx4",
+          "SScEiYDPZPQ",
+          "WvnQmtjBmo8",
+          "u_-gfpYK5NQ"
+        ],
+        "punch": [
+          "DvumeUtIyUA",
+          "FSQrJ5iRZX8",
+          "FggbmUaZlkA",
+          "MUuaQQlZ6CE",
+          "OF-J9fF6Acs",
+          "WvnQmtjBmo8",
+          "a3DOb25cQRA",
+          "u_-gfpYK5NQ",
+          "xsvcW0qtTto"
+        ],
+        "background": [
+          "AL09XBAL4i8",
+          "AkXVGkfzoWg",
+          "BSUPraGS_vo",
+          "D01r29wCzwI",
+          "FSQrJ5iRZX8",
+          "FggbmUaZlkA",
+          "Ga4lPtUsjx4",
+          "MKWo4UBD02A",
+          "MUuaQQlZ6CE",
+          "SScEiYDPZPQ",
+          "WvnQmtjBmo8",
+          "u_-gfpYK5NQ",
+          "xsvcW0qtTto"
+        ]
+      },
+      "accepted_source_counts": {
+        "block": 7,
+        "kick": 8,
+        "punch": 9,
+        "background": 13
+      },
+      "all_train_val_classes_nonempty": true,
+      "source_minimums_for_selected_model": true,
+      "rejections": {
+        "ambiguous_label_boundary": 112,
+        "unannotated_center": 1862,
+        "insufficient_pose": 338,
+        "cut_or_time_gap": 5
+      }
+    }
+  },
+  "test_arrays_built": false
+}

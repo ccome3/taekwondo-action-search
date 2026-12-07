@@ -1,0 +1,191 @@
+{
+  "seed": 42,
+  "best_epoch": 6,
+  "epochs_completed": 30,
+  "selection_metric": "val_macro_f1",
+  "selection_tiebreaker": "lower validation loss",
+  "model_config": {
+    "architecture": "mlp",
+    "input_features": 99,
+    "sequence_length": 30,
+    "num_classes": 4
+  },
+  "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
+  "parameter_count": 388804,
+  "dataset_kind": "pilot_real_video",
+  "train": {
+    "n_samples": 334,
+    "accuracy": 0.7994011976047904,
+    "macro_f1": 0.8240682748843353,
+    "weighted_f1": 0.8113505961970525,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "covered_accuracy": 0.7994011976047904,
+    "confusion_matrix": [
+      [
+        41,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        23,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        77,
+        0
+      ],
+      [
+        53,
+        1,
+        12,
+        126
+      ]
+    ],
+    "confusion_rows": [
+      "block",
+      "kick",
+      "punch",
+      "background"
+    ],
+    "confusion_columns": [
+      "block",
+      "kick",
+      "punch",
+      "background"
+    ],
+    "classification_report": {
+      "block": {
+        "precision": 0.43617021276595747,
+        "recall": 0.9761904761904762,
+        "f1-score": 0.6029411764705882,
+        "support": 42.0
+      },
+      "kick": {
+        "precision": 0.9583333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9787234042553191,
+        "support": 23.0
+      },
+      "punch": {
+        "precision": 0.8555555555555555,
+        "recall": 1.0,
+        "f1-score": 0.9221556886227545,
+        "support": 77.0
+      },
+      "background": {
+        "precision": 1.0,
+        "recall": 0.65625,
+        "f1-score": 0.7924528301886793,
+        "support": 192.0
+      },
+      "accuracy": 0.7994011976047904,
+      "macro avg": {
+        "precision": 0.8125147754137116,
+        "recall": 0.9081101190476191,
+        "f1-score": 0.8240682748843353,
+        "support": 334.0
+      },
+      "weighted avg": {
+        "precision": 0.8929299203012414,
+        "recall": 0.7994011976047904,
+        "f1-score": 0.8113505961970525,
+        "support": 334.0
+      }
+    },
+    "loss": 0.2555201916350205
+  },
+  "val": {
+    "n_samples": 50,
+    "accuracy": 0.88,
+    "macro_f1": 0.7752525252525253,
+    "weighted_f1": 0.8833477633477632,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "covered_accuracy": 0.88,
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        31,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        4
+      ]
+    ],
+    "confusion_rows": [
+      "block",
+      "kick",
+      "punch",
+      "background"
+    ],
+    "confusion_columns": [
+      "block",
+      "kick",
+      "punch",
+      "background"
+    ],
+    "classification_report": {
+      "block": {
+        "precision": 0.75,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.5454545454545454,
+        "support": 7.0
+      },
+      "kick": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "punch": {
+        "precision": 1.0,
+        "recall": 0.96875,
+        "f1-score": 0.9841269841269841,
+        "support": 32.0
+      },
+      "background": {
+        "precision": 0.4444444444444444,
+        "recall": 0.8,
+        "f1-score": 0.5714285714285714,
+        "support": 5.0
+      },
+      "accuracy": 0.88,
+      "macro avg": {
+        "precision": 0.7986111111111112,
+        "recall": 0.7993303571428572,
+        "f1-score": 0.7752525252525253,
+        "support": 50.0
+      },
+      "weighted avg": {
+        "precision": 0.9094444444444444,
+        "recall": 0.88,
+        "f1-score": 0.8833477633477632,
+        "support": 50.0
+      }
+    },
+    "loss": 0.5790820902752128
+  },
+  "test_evaluated": false
+}

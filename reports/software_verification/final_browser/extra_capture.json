@@ -1,0 +1,10 @@
+{
+  "video_id": "EFH6m9XeJeY",
+  "source_time_sec": 28.6,
+  "predicted_label": "kick",
+  "manual_annotation_label": "kick",
+  "screenshot": "search_real_EFH6m9XeJeY_kick.png",
+  "checkpoint_sha256": "8b949137ca48c68378a169d4c9df12cad9cdf3ad69051a2f8502fcf9d09c5bab",
+  "javascript_errors": [],
+  "inference_run": false
+}

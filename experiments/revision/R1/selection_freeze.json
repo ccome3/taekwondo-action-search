@@ -1,0 +1,19 @@
+{
+  "status": "frozen_from_validation_before_existing_test_reevaluation",
+  "frozen_at_utc": "2026-12-07T14:45:08.149754+00:00",
+  "experiment": "R1_label_correction",
+  "representative_seed": 3407,
+  "representative_checkpoint": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R1/runs/seed_3407/best.pt",
+  "checkpoint_sha256": {
+    "42": "29f397b6c4eca1ac41f657ad62505943c8d12daed281cb54f7dbbe15ceaae3ff",
+    "2026": "0c93de5202951fe07483a94241354d531504c474017da441988667ebc9f4ec83",
+    "3407": "3553891d8bd2eec52657ce5038a67203bd8f147a59a4a1622411a369658db9b0"
+  },
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "prior_test_already_inspected": true,
+  "scope": "The original test motivated audit; this is not an untouched final test."
+}

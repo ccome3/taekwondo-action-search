@@ -1,0 +1,205 @@
+{
+  "original_prefix_path": "/workspace/scratch/ea196d57e186/taekwondo_action_search/data/raw_keypoints_final/D01r29wCzwI.npz",
+  "original_prefix_sha256": "b7e503dbbdca31f227d7e33b627fb0dfc66aa45d19fe7050efc322476c76cdba",
+  "extension_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/D01_extension_323_420.npz",
+  "extension_sha256": "3ac647890268bacd2edb18277213eadd5b458b56061f4c6bd9920105079bb1e1",
+  "output_path": "/workspace/scratch/ea196d57e186/taekwondo_action_search/data/raw_keypoints_revision/D01r29wCzwI.npz",
+  "output_sha256": "1fe43d84b7cb2d71176d7d03bb816f6c0382e7e9fef401aeb314faf83562d96b",
+  "preserved_prefix_frames": 8782,
+  "appended_frames": 2907,
+  "total_frames": 11689,
+  "prefix_first_last_frames": [
+    899,
+    9680
+  ],
+  "extension_first_last_frames": [
+    9681,
+    12587
+  ],
+  "prefix_arrays_byte_identical": {
+    "positions": true,
+    "visibility": true,
+    "image_landmarks": true,
+    "timestamps": true,
+    "frame_ids": true,
+    "detected": true,
+    "cuts": true,
+    "cut_scores": true
+  },
+  "fps_byte_identical": true,
+  "original_file_hash_unchanged": true,
+  "frame_ids_contiguous": true,
+  "timestamps_strictly_increasing": true,
+  "join_gap_sec": 0.03336666666666588,
+  "source_video_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+  "new_tracker_processing_boundary_frame": 9681,
+  "changed_original_or_test_files": false,
+  "F2_windows_ending_by318_1s_byte_identical": true,
+  "F2_prefix_windows_checked": 576,
+  "added_candidate_windows": [
+    {
+      "candidate": {
+        "video_id": "D01r29wCzwI",
+        "start_sec": 354.0,
+        "end_sec": 355.05,
+        "label": "kick",
+        "status": "candidate_reviewed_not_applied",
+        "peak_extension_sec": 354.4,
+        "evidence": "정면 정상속도 앞차기. 354.1 무릎들기,354.4 신전,354.9–355.0 착지. 장시간hold없음.",
+        "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_extra_353.6_355.4.jpg",
+        "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+        "body_visible": true,
+        "camera_cut": false,
+        "frame_review_step_sec": 0.1,
+        "requires_keypoint_extraction": true,
+        "independent_new_video": false
+      },
+      "windows": [
+        {
+          "start_sec": 353.9966333333333,
+          "end_sec": 354.4966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        },
+        {
+          "start_sec": 354.4966333333333,
+          "end_sec": 354.9966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        },
+        {
+          "start_sec": 354.9966333333333,
+          "end_sec": 355.4966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "video_id": "D01r29wCzwI",
+        "start_sec": 373.8,
+        "end_sec": 374.95,
+        "label": "kick",
+        "status": "candidate_reviewed_not_applied",
+        "peak_extension_sec": 374.3,
+        "evidence": "정면 정상속도 앞차기.373.9 무릎들기,374.3 신전,374.8–374.9 착지. 장시간hold없음.",
+        "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_extra_373.5_375.2.jpg",
+        "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+        "body_visible": true,
+        "camera_cut": false,
+        "frame_review_step_sec": 0.1,
+        "requires_keypoint_extraction": true,
+        "independent_new_video": false
+      },
+      "windows": [
+        {
+          "start_sec": 373.4966333333333,
+          "end_sec": 373.9966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        },
+        {
+          "start_sec": 373.9966333333333,
+          "end_sec": 374.4966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        },
+        {
+          "start_sec": 374.4966333333333,
+          "end_sec": 374.9966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "video_id": "D01r29wCzwI",
+        "start_sec": 379.3,
+        "end_sec": 380.3,
+        "label": "kick",
+        "status": "candidate_reviewed_not_applied",
+        "peak_extension_sec": 379.8,
+        "evidence": "측면 정상속도 앞차기.379.5 준비,379.8 신전,380.2–380.3 착지. 장시간hold없음.",
+        "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_extra_379.1_380.5.jpg",
+        "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+        "body_visible": true,
+        "camera_cut": false,
+        "frame_review_step_sec": 0.1,
+        "requires_keypoint_extraction": true,
+        "independent_new_video": false
+      },
+      "windows": [
+        {
+          "start_sec": 378.9966333333333,
+          "end_sec": 379.4966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        },
+        {
+          "start_sec": 379.4966333333333,
+          "end_sec": 379.9966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        },
+        {
+          "start_sec": 379.9966333333333,
+          "end_sec": 380.4966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "video_id": "D01r29wCzwI",
+        "start_sec": 413.9,
+        "end_sec": 414.9,
+        "label": "kick",
+        "status": "candidate_reviewed_not_applied",
+        "peak_extension_sec": 414.3,
+        "evidence": "측면 정상속도 앞차기.414.1 무릎들기,414.3–414.4 신전,414.8–414.9 착지. 장시간hold없음.",
+        "sheet": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/tutorials_a_frames/D01r29wCzwI_extra_413.8_415.3.jpg",
+        "original_sha256": "ff079de6210316576543938e961abab9fb7adb3ab1303a34ca51fa85829893cc",
+        "body_visible": true,
+        "camera_cut": false,
+        "frame_review_step_sec": 0.1,
+        "requires_keypoint_extraction": true,
+        "independent_new_video": false
+      },
+      "windows": [
+        {
+          "start_sec": 413.4966333333333,
+          "end_sec": 413.9966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        },
+        {
+          "start_sec": 413.9966333333333,
+          "end_sec": 414.4966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        },
+        {
+          "start_sec": 414.4966333333333,
+          "end_sec": 414.9966333333333,
+          "quality": 1.0,
+          "valid": true,
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

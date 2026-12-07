@@ -1,0 +1,117 @@
+{
+  "experiment_id": "E7",
+  "kind": "search_postprocessing",
+  "split": "val",
+  "scope": "Pilot validation only; not final performance.",
+  "source_training_run": "mlp_v03_balanced_normalized_core10/seed_42",
+  "single_change": "min_duration_sec: 0.2 -> 0.75",
+  "source_search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.2,
+    "merge_gap_sec": 0.0
+  },
+  "replay_search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "window_label_purity": 0.8,
+  "iou_threshold": 0.5,
+  "allow_partial_annotations": true,
+  "training_performed": false,
+  "checkpoint_loaded": false,
+  "threshold_sweep_performed": false,
+  "test_data_accessed": false,
+  "manifest_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/frozen_inputs/manifest.csv",
+  "manifest_sha256": "d984eabf8031ec09e0c60c5512e51cae45169867944ac1ea5df8b2ca97a8f99e",
+  "annotations_sha256": "9985c1ad5df6b6c6d556c3c7a11eea193b503e5a1dfa5bd6eeaed3a0ce77f17e",
+  "script_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/search_E7_min_duration075/seed_42/replay_e7.py",
+  "script_sha256": "4d59bd599d70e2d3d04a3d87d982d1f8a66c6cba9c42f199f6cf52f9cfee2bc6",
+  "prediction_sources": [
+    {
+      "video_id": "SXJOaEgkvlQ",
+      "source_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/evaluation_val/predictions/SXJOaEgkvlQ.json",
+      "source_prediction_sha256": "0a66f2a82f3db0f393136f4daf0abc961521eb53699ff6102b8d4e7cc0a97f1b",
+      "replay_function": "taekwondo.predict.merge_segments",
+      "replay_settings": {
+        "confidence": 0.5,
+        "min_duration_sec": 0.75,
+        "merge_gap_sec": 0.0
+      },
+      "windows_sha256": "1eb32a815edd043cfb5b841b83f59a8dc677a06e791411978781d2236b442866",
+      "timeline_sha256": "08aa0f1842a45025ebfc595d15d9ad3636b127059bd31ff84971fadde1bad8c8",
+      "replay_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/search_E7_min_duration075/seed_42/evaluation_val/predictions/SXJOaEgkvlQ.json",
+      "replay_prediction_sha256": "ea31f871268cde46468efa51894de93fb210c2a8635c7b81b1c67a936d6ef4e4",
+      "source_segment_count": 5,
+      "replay_segment_count": 3
+    },
+    {
+      "video_id": "l8m06qzbQPo",
+      "source_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/evaluation_val/predictions/l8m06qzbQPo.json",
+      "source_prediction_sha256": "4f34fe06ae27b16c97c5ea2e022b0e61c9829b88bf93867f456597b1019e2a1b",
+      "replay_function": "taekwondo.predict.merge_segments",
+      "replay_settings": {
+        "confidence": 0.5,
+        "min_duration_sec": 0.75,
+        "merge_gap_sec": 0.0
+      },
+      "windows_sha256": "0f792ccd90c1725b8bbc57578fa716ae96fa237548ee2d5c6be226f136c2117a",
+      "timeline_sha256": "8c0eff5db96c77d8c81588745e23039badb09de271c1b06d0fa5758940bb1e2d",
+      "replay_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/search_E7_min_duration075/seed_42/evaluation_val/predictions/l8m06qzbQPo.json",
+      "replay_prediction_sha256": "5780d8c3015259175a28478e689797ce6caa0320ae4ad1e30ec51c2c75303d4c",
+      "source_segment_count": 13,
+      "replay_segment_count": 8
+    },
+    {
+      "video_id": "oYFTJE9q79U",
+      "source_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/evaluation_val/predictions/oYFTJE9q79U.json",
+      "source_prediction_sha256": "470ee8bb2fa5d1a4b75049394146d6e6b430d1e88d9cbb59b66a7a3bab79c1cd",
+      "replay_function": "taekwondo.predict.merge_segments",
+      "replay_settings": {
+        "confidence": 0.5,
+        "min_duration_sec": 0.75,
+        "merge_gap_sec": 0.0
+      },
+      "windows_sha256": "16df9a3c0ee35d12f96e0ffa0955c281dbe98f78948244741bf7bc906e54264b",
+      "timeline_sha256": "0f8faa892b15cf34e6829743c99929a2911aef6ad716c7a702f90a702cf1ad07",
+      "replay_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/search_E7_min_duration075/seed_42/evaluation_val/predictions/oYFTJE9q79U.json",
+      "replay_prediction_sha256": "0ee884e3595779fdeaf725ce899e78af0703a67e5e241bd6107c6e823e2cb696",
+      "source_segment_count": 6,
+      "replay_segment_count": 6
+    },
+    {
+      "video_id": "pur4QMR9xmg",
+      "source_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/evaluation_val/predictions/pur4QMR9xmg.json",
+      "source_prediction_sha256": "1c93c32ccd571781d89797fb198d4c4789cfbcb48c9cb44ad760d10caadaee35",
+      "replay_function": "taekwondo.predict.merge_segments",
+      "replay_settings": {
+        "confidence": 0.5,
+        "min_duration_sec": 0.75,
+        "merge_gap_sec": 0.0
+      },
+      "windows_sha256": "f4d3f87bb6d66a880445807aa7b172c0b846af7beecc3e1f197ebdcdb4964b68",
+      "timeline_sha256": "20accd54c1aa3d17d823807829ef4d16e4342b0660e3ab130334ab38eab8203e",
+      "replay_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/search_E7_min_duration075/seed_42/evaluation_val/predictions/pur4QMR9xmg.json",
+      "replay_prediction_sha256": "c7f7af556d9665ec869fba1325ac96e87ce53512c9f212cc72414f2eb2fc743d",
+      "source_segment_count": 5,
+      "replay_segment_count": 5
+    },
+    {
+      "video_id": "uaEgPwE10pM",
+      "source_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/evaluation_val/predictions/uaEgPwE10pM.json",
+      "source_prediction_sha256": "bc96cbce3243e0dcfc9fa69645093708eab762815a8018ba41879537dd499508",
+      "replay_function": "taekwondo.predict.merge_segments",
+      "replay_settings": {
+        "confidence": 0.5,
+        "min_duration_sec": 0.75,
+        "merge_gap_sec": 0.0
+      },
+      "windows_sha256": "55c933b285f9b5dbf8a4c3b7c9d141d7fea4250628c5ca53d763026f214fcc48",
+      "timeline_sha256": "7a869ea6f6f132852450cdcd22425b1800dfc131a189841d29c5a1789411b121",
+      "replay_prediction_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/search_E7_min_duration075/seed_42/evaluation_val/predictions/uaEgPwE10pM.json",
+      "replay_prediction_sha256": "b31b506ac43e682c4e18040a1cae04a1943f062cf33e92c77107b50725d5de84",
+      "source_segment_count": 6,
+      "replay_segment_count": 4
+    }
+  ]
+}

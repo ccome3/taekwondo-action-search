@@ -1,0 +1,17 @@
+{
+  "environment": "Linux CPU",
+  "model": "R3 seed2026",
+  "checkpoint_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
+  "original_project_and_analysis_reads_blocked": true,
+  "blocked_access_attempts": [],
+  "prediction_windows": 641,
+  "windows_timeline_segments_exact": true,
+  "duration_metrics_exact": true,
+  "public_revision_cli_verify_passed": [
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "source_mp4_included": false,
+  "windows_execution_tested": false
+}

@@ -1,0 +1,47 @@
+{
+  "checkpoint_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
+  "checkpoint_sha256": "b1fa46a93e34db86c9548b9ff94dc231990f05d03bbeb8e3b9587c56483662a4",
+  "predictions": [
+    {
+      "video_id": "SXJOaEgkvlQ",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75/predictions/SXJOaEgkvlQ.json",
+      "prediction_sha256": "62c6072e68177ec53e08813888d39858189e021bb34baaa66e86dcf83c46f8ab"
+    },
+    {
+      "video_id": "oYFTJE9q79U",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75/predictions/oYFTJE9q79U.json",
+      "prediction_sha256": "7c28d13ed925e2f5c1b53967398d456d30ab8258a7a81c197e201c92479e24a8"
+    },
+    {
+      "video_id": "l8m06qzbQPo",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75/predictions/l8m06qzbQPo.json",
+      "prediction_sha256": "d39c60e13638889f605184d87b86f13cb7ab08bcd1e08ea87e85e0c80df301f6"
+    },
+    {
+      "video_id": "pur4QMR9xmg",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75/predictions/pur4QMR9xmg.json",
+      "prediction_sha256": "2a04eb9de75def0daa094f27e63726a19afbae30ed668f85f5edf6377db68f4e"
+    },
+    {
+      "video_id": "uaEgPwE10pM",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75/predictions/uaEgPwE10pM.json",
+      "prediction_sha256": "99bb78a028a544de9b828de5f79cf9d62eed7683959af22c530dc23a379ab716"
+    },
+    {
+      "video_id": "hB5GQRfAvPQ",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75/predictions/hB5GQRfAvPQ.json",
+      "prediction_sha256": "2f0589bece2e50587b0497099dd3019224f2ce490b7bf115c1340ee68e317e4d"
+    },
+    {
+      "video_id": "Xu94CP3hqOg",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75/predictions/Xu94CP3hqOg.json",
+      "prediction_sha256": "6357ab37b58b5d0563eb76f5a84e93d06925cd16b4aec409117d0b9a076cab96"
+    }
+  ],
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0.0
+  },
+  "test_evaluated": false
+}

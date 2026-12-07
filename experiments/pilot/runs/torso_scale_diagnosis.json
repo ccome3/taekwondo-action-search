@@ -1,0 +1,62 @@
+{
+  "train": {
+    "block": {
+      "torso_median_m": 0.5069679021835327,
+      "torso_q10_m": 0.48243560194969176,
+      "torso_q90_m": 0.5226672470569611,
+      "windows": 42,
+      "source_videos": 2
+    },
+    "kick": {
+      "torso_median_m": 0.42418619990348816,
+      "torso_q10_m": 0.41290712654590606,
+      "torso_q90_m": 0.45044819414615633,
+      "windows": 23,
+      "source_videos": 4
+    },
+    "punch": {
+      "torso_median_m": 0.4971630871295929,
+      "torso_q10_m": 0.47887386977672575,
+      "torso_q90_m": 0.5233133196830749,
+      "windows": 77,
+      "source_videos": 4
+    },
+    "background": {
+      "torso_median_m": 0.48784807324409485,
+      "torso_q10_m": 0.46743571758270264,
+      "torso_q90_m": 0.5010329484939575,
+      "windows": 192,
+      "source_videos": 9
+    }
+  },
+  "val": {
+    "block": {
+      "torso_median_m": 0.48390477895736694,
+      "torso_q10_m": 0.4718072474002838,
+      "torso_q90_m": 0.5100930631160736,
+      "windows": 7,
+      "source_videos": 2
+    },
+    "kick": {
+      "torso_median_m": 0.4513949751853943,
+      "torso_q10_m": 0.42104843258857727,
+      "torso_q90_m": 0.483889976143837,
+      "windows": 6,
+      "source_videos": 1
+    },
+    "punch": {
+      "torso_median_m": 0.49501341581344604,
+      "torso_q10_m": 0.4765660762786865,
+      "torso_q90_m": 0.5079069137573242,
+      "windows": 32,
+      "source_videos": 2
+    },
+    "background": {
+      "torso_median_m": 0.4775739014148712,
+      "torso_q10_m": 0.46594098806381223,
+      "torso_q90_m": 0.4878071010112762,
+      "windows": 5,
+      "source_videos": 1
+    }
+  }
+}

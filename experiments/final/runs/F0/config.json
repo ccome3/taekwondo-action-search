@@ -1,0 +1,17 @@
+{
+  "architecture": "mlp",
+  "epochs": 30,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "class_weight": "none",
+  "selection_metric": "val_macro_f1",
+  "patience": 0,
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "device": "cpu",
+  "num_threads": 2
+}

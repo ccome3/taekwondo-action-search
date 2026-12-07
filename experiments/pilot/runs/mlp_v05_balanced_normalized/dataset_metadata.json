@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "preprocessing": {
+    "target_fps": 30,
+    "window_frames": 30,
+    "stride_frames": 15,
+    "feature_mode": "normalized",
+    "min_visibility": 0.5,
+    "min_valid_ratio": 0.9,
+    "max_gap_sec": 0.15,
+    "smoothing": "none",
+    "smoothing_window_sec": 0.17,
+    "smoothing_polyorder": 2,
+    "label_purity": 0.8,
+    "required_joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ]
+  },
+  "labels": [
+    "block",
+    "kick",
+    "punch",
+    "background"
+  ],
+  "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
+  "manifest_sha256": "d984eabf8031ec09e0c60c5512e51cae45169867944ac1ea5df8b2ca97a8f99e",
+  "annotations_sha256": "740dcc46566689bccd8fdaab4d553ebcb7c1ba5d6fe5de2fd49d428236e7cb18",
+  "manifest_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/frozen_inputs/manifest.csv",
+  "annotations_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/frozen_inputs/segments_trainval.csv",
+  "counts": {
+    "train": {
+      "windows": 334,
+      "per_class": {
+        "block": 42,
+        "kick": 23,
+        "punch": 77,
+        "background": 192
+      },
+      "source_videos": 10
+    },
+    "val": {
+      "windows": 50,
+      "per_class": {
+        "block": 7,
+        "kick": 6,
+        "punch": 32,
+        "background": 5
+      },
+      "source_videos": 5
+    }
+  },
+  "rejections": {
+    "unannotated_center": 298,
+    "ambiguous_label_boundary": 47,
+    "insufficient_pose": 782
+  },
+  "sources": [
+    {
+      "video_id": "AkXVGkfzoWg",
+      "split": "train",
+      "original_source_id": "AkXVGkfzoWg",
+      "performer_id": "source_AkXVGkfzoWg",
+      "keypoints_path": "data/raw_keypoints/AkXVGkfzoWg.npz",
+      "keypoints_sha256": "e19ba075e3da72a11dadae381a31fde473d8575c186acdefaee0ab3b79d475d6",
+      "windows": 177,
+      "counts": {
+        "background": 29,
+        "block": 22
+      },
+      "rejections": {
+        "unannotated_center": 99,
+        "ambiguous_label_boundary": 6,
+        "insufficient_pose": 21
+      }
+    },
+    {
+      "video_id": "D01r29wCzwI",
+      "split": "train",
+      "original_source_id": "D01r29wCzwI",
+      "performer_id": "source_D01r29wCzwI",
+      "keypoints_path": "data/raw_keypoints/D01r29wCzwI.npz",
+      "keypoints_sha256": "1b4e94089149143e031a0cb5024b8d9d4971e4368751ab0a2a294bf0d1792a6e",
+      "windows": 99,
+      "counts": {
+        "background": 14,
+        "kick": 20
+      },
+      "rejections": {
+        "unannotated_center": 14,
+        "ambiguous_label_boundary": 4,
+        "insufficient_pose": 47
+      }
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "split": "train",
+      "original_source_id": "SScEiYDPZPQ",
+      "performer_id": "source_SScEiYDPZPQ",
+      "keypoints_path": "data/raw_keypoints/SScEiYDPZPQ.npz",
+      "keypoints_sha256": "f3fd7003dbda366a24a805cca80a55b8873c0baeade555ea953ae915f0f6e332",
+      "windows": 109,
+      "counts": {
+        "background": 28
+      },
+      "rejections": {
+        "unannotated_center": 10,
+        "insufficient_pose": 71
+      }
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "split": "train",
+      "original_source_id": "BSUPraGS_vo",
+      "performer_id": "source_BSUPraGS_vo",
+      "keypoints_path": "data/raw_keypoints/BSUPraGS_vo.npz",
+      "keypoints_sha256": "0e7e239e4b62230981ad83744094d510e4873d8613acf1fa035880a5f81ce2d1",
+      "windows": 169,
+      "counts": {
+        "kick": 1,
+        "background": 44
+      },
+      "rejections": {
+        "unannotated_center": 45,
+        "insufficient_pose": 76,
+        "ambiguous_label_boundary": 3
+      }
+    },
+    {
+      "video_id": "Ga4lPtUsjx4",
+      "split": "train",
+      "original_source_id": "Ga4lPtUsjx4",
+      "performer_id": "source_Ga4lPtUsjx4",
+      "keypoints_path": "data/raw_keypoints/Ga4lPtUsjx4.npz",
+      "keypoints_sha256": "f5136877db39092a389ee1ea93e0263d0a4b42d8c0a12d8c39b17eeb20413614",
+      "windows": 135,
+      "counts": {
+        "background": 7,
+        "kick": 1
+      },
+      "rejections": {
+        "insufficient_pose": 112,
+        "unannotated_center": 13,
+        "ambiguous_label_boundary": 2
+      }
+    },
+    {
+      "video_id": "AL09XBAL4i8",
+      "split": "train",
+      "original_source_id": "AL09XBAL4i8",
+      "performer_id": "source_AL09XBAL4i8",
+      "keypoints_path": "data/raw_keypoints/AL09XBAL4i8.npz",
+      "keypoints_sha256": "4c0b5d255e709c33c609a751219b4a5466970fb1c7d1e1669b7bd8cb24371fee",
+      "windows": 67,
+      "counts": {
+        "kick": 1,
+        "background": 1
+      },
+      "rejections": {
+        "unannotated_center": 10,
+        "insufficient_pose": 46,
+        "ambiguous_label_boundary": 9
+      }
+    },
+    {
+      "video_id": "MUuaQQlZ6CE",
+      "split": "train",
+      "original_source_id": "MUuaQQlZ6CE",
+      "performer_id": "source_MUuaQQlZ6CE",
+      "keypoints_path": "data/raw_keypoints/MUuaQQlZ6CE.npz",
+      "keypoints_sha256": "2496a3ff391bb2d11033ceda012451a70ed4fe1226f4a2198e40af4bf8904a09",
+      "windows": 109,
+      "counts": {
+        "block": 20,
+        "punch": 11,
+        "background": 13
+      },
+      "rejections": {
+        "unannotated_center": 28,
+        "ambiguous_label_boundary": 3,
+        "insufficient_pose": 34
+      }
+    },
+    {
+      "video_id": "xsvcW0qtTto",
+      "split": "train",
+      "original_source_id": "xsvcW0qtTto",
+      "performer_id": "source_xsvcW0qtTto",
+      "keypoints_path": "data/raw_keypoints/xsvcW0qtTto.npz",
+      "keypoints_sha256": "b5028766ea40074a1635d8791193792b9debe2be30f0b435da16d732e1bd617d",
+      "windows": 161,
+      "counts": {
+        "background": 30,
+        "punch": 28
+      },
+      "rejections": {
+        "unannotated_center": 19,
+        "ambiguous_label_boundary": 2,
+        "insufficient_pose": 82
+      }
+    },
+    {
+      "video_id": "a3DOb25cQRA",
+      "split": "train",
+      "original_source_id": "a3DOb25cQRA",
+      "performer_id": "source_a3DOb25cQRA",
+      "keypoints_path": "data/raw_keypoints/a3DOb25cQRA.npz",
+      "keypoints_sha256": "13782dc961256c4b8a729ffed42ddd65fd266274c2098de45f6be0eec518f3e6",
+      "windows": 69,
+      "counts": {
+        "punch": 17
+      },
+      "rejections": {
+        "insufficient_pose": 47,
+        "unannotated_center": 4,
+        "ambiguous_label_boundary": 1
+      }
+    },
+    {
+      "video_id": "FSQrJ5iRZX8",
+      "split": "train",
+      "original_source_id": "FSQrJ5iRZX8",
+      "performer_id": "adrian_byrne",
+      "keypoints_path": "data/raw_keypoints/FSQrJ5iRZX8.npz",
+      "keypoints_sha256": "175d4067ba78bcd8286ab2e3cd02e10c931e76de3a81e3a089c9ec97a5348e5a",
+      "windows": 103,
+      "counts": {
+        "background": 26,
+        "punch": 21
+      },
+      "rejections": {
+        "ambiguous_label_boundary": 4,
+        "unannotated_center": 17,
+        "insufficient_pose": 35
+      }
+    },
+    {
+      "video_id": "SXJOaEgkvlQ",
+      "split": "val",
+      "original_source_id": "SXJOaEgkvlQ",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/SXJOaEgkvlQ.npz",
+      "keypoints_sha256": "db2040a9b7d71e0fcf67f86357071b165c098ab857f6be1ce3714888f5903cff",
+      "windows": 63,
+      "counts": {
+        "block": 4
+      },
+      "rejections": {
+        "insufficient_pose": 52,
+        "ambiguous_label_boundary": 4,
+        "unannotated_center": 3
+      }
+    },
+    {
+      "video_id": "oYFTJE9q79U",
+      "split": "val",
+      "original_source_id": "oYFTJE9q79U",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/oYFTJE9q79U.npz",
+      "keypoints_sha256": "1a6450660f093c3ae70197a146db99ebb578b05804036f7a918bf16cfc844c7b",
+      "windows": 63,
+      "counts": {
+        "block": 3
+      },
+      "rejections": {
+        "unannotated_center": 9,
+        "insufficient_pose": 48,
+        "ambiguous_label_boundary": 3
+      }
+    },
+    {
+      "video_id": "l8m06qzbQPo",
+      "split": "val",
+      "original_source_id": "l8m06qzbQPo",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/l8m06qzbQPo.npz",
+      "keypoints_sha256": "71c0f6c46021c6c12da774292f971c54f37b6c08fe40c48917237ab85b6a6e5a",
+      "windows": 47,
+      "counts": {
+        "kick": 6
+      },
+      "rejections": {
+        "insufficient_pose": 31,
+        "unannotated_center": 5,
+        "ambiguous_label_boundary": 5
+      }
+    },
+    {
+      "video_id": "pur4QMR9xmg",
+      "split": "val",
+      "original_source_id": "pur4QMR9xmg",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/pur4QMR9xmg.npz",
+      "keypoints_sha256": "12fbe996f0e6927d8e41867aae7df50173b419ec95a124fa650da109c9ebc768",
+      "windows": 69,
+      "counts": {
+        "background": 5,
+        "punch": 31
+      },
+      "rejections": {
+        "insufficient_pose": 14,
+        "unannotated_center": 18,
+        "ambiguous_label_boundary": 1
+      }
+    },
+    {
+      "video_id": "uaEgPwE10pM",
+      "split": "val",
+      "original_source_id": "uaEgPwE10pM",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/uaEgPwE10pM.npz",
+      "keypoints_sha256": "af856f0ecbc2317e1683c810dbc9af9b76d26dccda9d462e5eab698d9b19091f",
+      "windows": 71,
+      "counts": {
+        "punch": 1
+      },
+      "rejections": {
+        "insufficient_pose": 66,
+        "unannotated_center": 4
+      }
+    }
+  ],
+  "test_included": false,
+  "annotation_rule": "confirmed center label and minimum full-window time coverage",
+  "quality_rule": "fraction of frames with all required joints finite after bounded repair; long core-joint gaps rejected",
+  "missing_noncore_joints": "zero-filled after feature computation; no time compression",
+  "unknown_performers": [],
+  "dataset_kind": "pilot_real_video"
+}

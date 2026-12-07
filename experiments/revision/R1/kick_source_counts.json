@@ -1,0 +1,37 @@
+{
+  "kick_windows_per_source": {
+    "F2": {
+      "AL09XBAL4i8": 29,
+      "BSUPraGS_vo": 34,
+      "D01r29wCzwI": 4,
+      "FggbmUaZlkA": 13,
+      "Ga4lPtUsjx4": 17,
+      "SScEiYDPZPQ": 23,
+      "WvnQmtjBmo8": 4,
+      "u_-gfpYK5NQ": 6
+    },
+    "R1": {
+      "AL09XBAL4i8": 15,
+      "BSUPraGS_vo": 34,
+      "D01r29wCzwI": 4,
+      "FggbmUaZlkA": 13,
+      "Ga4lPtUsjx4": 17,
+      "SScEiYDPZPQ": 3,
+      "WvnQmtjBmo8": 4,
+      "u_-gfpYK5NQ": 6
+    }
+  },
+  "kick_windows_before": 130,
+  "kick_windows_after": 96,
+  "change": {
+    "AL09XBAL4i8": -14,
+    "BSUPraGS_vo": 0,
+    "D01r29wCzwI": 0,
+    "FggbmUaZlkA": 0,
+    "Ga4lPtUsjx4": 0,
+    "SScEiYDPZPQ": -20,
+    "WvnQmtjBmo8": 0,
+    "u_-gfpYK5NQ": 0
+  },
+  "accepted_kick_originals_after": 8
+}

@@ -1,0 +1,11 @@
+numpy==1.26.4
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+fastapi==0.141.1
+uvicorn==0.52.1
+# Install the CPU/CUDA build first as described in README.
+torch==2.15.0
+Pillow==13.0.0

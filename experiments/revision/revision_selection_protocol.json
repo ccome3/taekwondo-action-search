@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-12-07T14:59:57.627368+00:00",
+  "candidates": [
+    "R1_label_correction",
+    "R2_added_motion",
+    "R3_train_augmentation"
+  ],
+  "representative_seed_rule": "Highest validation fixed-time Macro-F1 within selected variant; event F1 tie-break",
+  "variant_rule": "Highest mean validation fixed-time Macro-F1 across seeds42,2026,3407 among corrected-data R1/R2/R3; mean event F1 tie-break",
+  "ineligible_runtime_baseline": "Original F2 uses identified erroneous training labels; retained only as historical comparator",
+  "R2_change": "R1 corrected labels + verified snippets of two new sources + four normal-speed kicks from existing D01; original extraction prefix preserved",
+  "R3_change": "Same R2 data/model/search with train-only 0.5 probability left-right mirroring and per-window yaw uniform[-15,+15]degrees. No val/test augmentation.",
+  "search_settings": {
+    "confidence": 0.5,
+    "min_duration_sec": 0.75,
+    "merge_gap_sec": 0
+  },
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "validation_source": "unchanged original7videos and213windows",
+  "old_test_role": "already used for failure diagnosis; existing test re-evaluation after model selection, not new untouched final holdout",
+  "new_untouched_test_available": false,
+  "no_test_tuning": true,
+  "manifest_sha256": "7250a22e48e214db804524d3b6209742d8723564ea4982b4a2c6a046ae0d8192",
+  "annotations_sha256": "3cac0c832a59d73c5ac0deb17d6b536178ccf003a8ecc747087e087127fb8fdb"
+}

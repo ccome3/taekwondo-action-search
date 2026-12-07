@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "AkXVGkfzoWg",
+    "time_sec": 64.5,
+    "name": "block"
+  },
+  {
+    "video_id": "D01r29wCzwI",
+    "time_sec": 298.0,
+    "name": "kick"
+  },
+  {
+    "video_id": "FSQrJ5iRZX8",
+    "time_sec": 134.0,
+    "name": "punch"
+  },
+  {
+    "video_id": "0Vaufwa_PRA",
+    "time_sec": 20,
+    "name": "excluded_crop"
+  },
+  {
+    "video_id": "9uO-sn0m09Y",
+    "time_sec": 35,
+    "name": "excluded_cg"
+  },
+  {
+    "video_id": "D01r29wCzwI",
+    "time_sec": 46.5,
+    "name": "held_pose"
+  },
+  {
+    "video_id": "D01r29wCzwI",
+    "time_sec": 55.3,
+    "name": "knee_only"
+  },
+  {
+    "video_id": "WvnQmtjBmo8",
+    "time_sec": 13,
+    "name": "form_example"
+  }
+]

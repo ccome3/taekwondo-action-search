@@ -1,0 +1,5179 @@
+{
+  "audit_type": "post-test descriptive diagnosis; no model, labels, split, threshold or selected seed changed",
+  "hashes": {
+    "manifest": "353dfcde39e08914dc527de6ac99e29da2b2db999894b60e2e5171a7bcf01e69",
+    "annotations": "79a2f91c38886c5b0afb6c5e003f3d8174d522d6d6c3773ab01707f635495b64",
+    "F2_dataset": "463140af077e48195a9056ab490f23818d93b001548ad05fc8ef2bd5b7ba1da3",
+    "selected_model": "8b949137ca48c68378a169d4c9df12cad9cdf3ad69051a2f8502fcf9d09c5bab"
+  },
+  "config": {
+    "target_fps": 30.0,
+    "window_frames": 15,
+    "stride_frames": 15,
+    "feature_mode": "normalized",
+    "min_visibility": 0.3,
+    "min_valid_ratio": 0.9,
+    "max_gap_sec": 0.15,
+    "smoothing": "none",
+    "smoothing_window_sec": 0.17,
+    "smoothing_polyorder": 2,
+    "label_purity": 0.8,
+    "required_joints": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "min_core_joint_fraction": 0.8333333333333334,
+    "anchor_joints": [
+      11,
+      12,
+      23,
+      24
+    ]
+  },
+  "sources": [
+    {
+      "video_id": "D01r29wCzwI",
+      "split": "train",
+      "title": "Taekwondo Front Snap Kick Tutorial | GNT How to",
+      "url": "https://www.youtube.com/watch?v=D01r29wCzwI",
+      "confirmed_kick_intervals": 2,
+      "confirmed_kick_sec": 2.5500000000000114,
+      "window_counts": {
+        "center_kick_windows": 5,
+        "accepted_kick_windows": 4,
+        "label_boundary_reject": 1
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 2.5500000000000114,
+        "pose_valid_sec": 2.5500000000000114
+      },
+      "resampled_kick_frames": 77,
+      "kick_frame_quality_rate": 1.0,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 5.07655930519104,
+      "accepted": [
+        {
+          "video_id": "D01r29wCzwI",
+          "split": "train",
+          "start_sec": 297.4966333333333,
+          "end_sec": 297.9966333333333,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.479716777801514,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "D01r29wCzwI",
+          "split": "train",
+          "start_sec": 297.9966333333333,
+          "end_sec": 298.4966333333333,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.717517375946045,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "D01r29wCzwI",
+          "split": "train",
+          "start_sec": 313.4966333333333,
+          "end_sec": 313.9966333333333,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.673401832580566,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "D01r29wCzwI",
+          "split": "train",
+          "start_sec": 313.9966333333333,
+          "end_sec": 314.4966333333333,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.1556618213653564,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [],
+      "annotation_intervals": [
+        {
+          "start_sec": 297.55,
+          "end_sec": 298.6,
+          "duration_sec": 1.0500000000000114,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 313.2,
+          "end_sec": 314.7,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        }
+      ]
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "split": "train",
+      "title": "기본 발차기 \" 앞차기 \" 교육!  이 영상 하나면 끝!!!  _ Basic kick \"front kick\" training! #앞차기 #기본발차기",
+      "url": "https://www.youtube.com/watch?v=SScEiYDPZPQ",
+      "confirmed_kick_intervals": 6,
+      "confirmed_kick_sec": 13.199999999999932,
+      "window_counts": {
+        "center_kick_windows": 27,
+        "accepted_kick_windows": 23,
+        "label_boundary_reject": 4
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 13.199999999999932,
+        "pose_valid_sec": 13.199999999999932
+      },
+      "resampled_kick_frames": 396,
+      "kick_frame_quality_rate": 1.0,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 4.2502522468566895,
+      "accepted": [
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 676.0,
+          "end_sec": 676.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 8.647133827209473,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 676.5,
+          "end_sec": 677.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 7.571293354034424,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 677.0,
+          "end_sec": 677.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.356502532958984,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 677.5,
+          "end_sec": 678.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.542802095413208,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 678.0,
+          "end_sec": 678.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.4969944953918457,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 680.0,
+          "end_sec": 680.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 9.62264347076416,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 680.5,
+          "end_sec": 681.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 0.551789402961731,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 681.0,
+          "end_sec": 681.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.32448148727417,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 681.5,
+          "end_sec": 682.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.0228211879730225,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 686.5,
+          "end_sec": 687.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 7.440705299377441,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 687.0,
+          "end_sec": 687.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.2502522468566895,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 687.5,
+          "end_sec": 688.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.7370991706848145,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 688.0,
+          "end_sec": 688.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.8506355285644531,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 690.0,
+          "end_sec": 690.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 12.965169906616211,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 690.5,
+          "end_sec": 691.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.6686427593231201,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 691.0,
+          "end_sec": 691.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.323073863983154,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 693.5,
+          "end_sec": 694.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.1475677490234375,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 694.0,
+          "end_sec": 694.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.2146661281585693,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 694.5,
+          "end_sec": 695.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.741660118103027,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 696.5,
+          "end_sec": 697.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 8.065079689025879,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 697.0,
+          "end_sec": 697.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.503347635269165,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 697.5,
+          "end_sec": 698.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.518935441970825,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "SScEiYDPZPQ",
+          "split": "train",
+          "start_sec": 698.0,
+          "end_sec": 698.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.0967118740081787,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [],
+      "annotation_intervals": [
+        {
+          "start_sec": 676.1,
+          "end_sec": 678.6,
+          "duration_sec": 2.5,
+          "accepted_overlapping_windows": 5
+        },
+        {
+          "start_sec": 679.8,
+          "end_sec": 682.0,
+          "duration_sec": 2.2000000000000455,
+          "accepted_overlapping_windows": 4
+        },
+        {
+          "start_sec": 686.2,
+          "end_sec": 688.6,
+          "duration_sec": 2.3999999999999773,
+          "accepted_overlapping_windows": 4
+        },
+        {
+          "start_sec": 689.8,
+          "end_sec": 691.8,
+          "duration_sec": 2.0,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 693.2,
+          "end_sec": 695.3,
+          "duration_sec": 2.099999999999909,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 696.5,
+          "end_sec": 698.5,
+          "duration_sec": 2.0,
+          "accepted_overlapping_windows": 4
+        }
+      ]
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "split": "train",
+      "title": "How to do a Front Kick Taekwondo Tutorial | 앞차기 (Ap Chagi)",
+      "url": "https://www.youtube.com/watch?v=BSUPraGS_vo",
+      "confirmed_kick_intervals": 13,
+      "confirmed_kick_sec": 20.500000000000114,
+      "window_counts": {
+        "center_kick_windows": 40,
+        "accepted_kick_windows": 34,
+        "label_eligible_but_pose_reject": 5,
+        "label_boundary_reject": 1
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 20.500000000000114,
+        "pose_valid_sec": 18.02550000000008,
+        "pose_invalid_sec": 2.4745000000000346
+      },
+      "resampled_kick_frames": 615,
+      "kick_frame_quality_rate": 0.9609756097560975,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 3.7937320470809937,
+      "accepted": [
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 492.97450000000003,
+          "end_sec": 493.47450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.021727561950684,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 493.47450000000003,
+          "end_sec": 493.97450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.809891700744629,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 493.97450000000003,
+          "end_sec": 494.47450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 0.6167172193527222,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 495.97450000000003,
+          "end_sec": 496.47450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.050107479095459,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 496.47450000000003,
+          "end_sec": 496.97450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 7.3150811195373535,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 496.97450000000003,
+          "end_sec": 497.47450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.7688658237457275,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 498.97450000000003,
+          "end_sec": 499.47450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.702181339263916,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 499.47450000000003,
+          "end_sec": 499.97450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.57637357711792,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 499.97450000000003,
+          "end_sec": 500.47450000000003,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.169358968734741,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 518.9745,
+          "end_sec": 519.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.211390018463135,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 519.4745,
+          "end_sec": 519.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.2236480712890625,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 519.9745,
+          "end_sec": 520.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.3570935726165771,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 521.9745,
+          "end_sec": 522.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.8671212196350098,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 522.4745,
+          "end_sec": 522.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.53052282333374,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 522.9745,
+          "end_sec": 523.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.1191043853759766,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 536.4745,
+          "end_sec": 536.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.292815685272217,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 536.9745,
+          "end_sec": 537.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.358854293823242,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 537.4745,
+          "end_sec": 537.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.6280369758605957,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 540.9745,
+          "end_sec": 541.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.063045024871826,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 541.4745,
+          "end_sec": 541.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.3563430309295654,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 544.4745,
+          "end_sec": 544.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.5430121421813965,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 545.4745,
+          "end_sec": 545.9745,
+          "quality": 0.9333333373069763,
+          "leg_speed_torso_units_per_sec": 1.042100191116333,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 547.4745,
+          "end_sec": 547.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.9046759605407715,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 547.9745,
+          "end_sec": 548.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.234773874282837,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 548.4745,
+          "end_sec": 548.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.2605769634246826,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 551.4745,
+          "end_sec": 551.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.033707618713379,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 551.9745,
+          "end_sec": 552.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.1973822116851807,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 552.4745,
+          "end_sec": 552.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 0.9891395568847656,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 554.4745,
+          "end_sec": 554.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.5208821296691895,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 554.9745,
+          "end_sec": 555.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.7203428745269775,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 555.4745,
+          "end_sec": 555.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 0.9700095057487488,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 557.4745,
+          "end_sec": 557.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.209434986114502,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 557.9745,
+          "end_sec": 558.4745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.4624247550964355,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "BSUPraGS_vo",
+          "split": "train",
+          "start_sec": 558.4745,
+          "end_sec": 558.9745,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.5224573612213135,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [
+        {
+          "start_sec": 527.9745,
+          "end_sec": 528.4745,
+          "quality": 0.800000011920929,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 528.4745,
+          "end_sec": 528.9745,
+          "quality": 0.800000011920929,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 528.9745,
+          "end_sec": 529.4745,
+          "quality": 0.6000000238418579,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 541.9745,
+          "end_sec": 542.4745,
+          "quality": 0.6666666865348816,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 544.9745,
+          "end_sec": 545.4745,
+          "quality": 0.6000000238418579,
+          "reason": "insufficient_pose"
+        }
+      ],
+      "annotation_intervals": [
+        {
+          "start_sec": 493.0,
+          "end_sec": 494.4,
+          "duration_sec": 1.3999999999999773,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 496.0,
+          "end_sec": 497.6,
+          "duration_sec": 1.6000000000000227,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 499.0,
+          "end_sec": 500.4,
+          "duration_sec": 1.3999999999999773,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 519.0,
+          "end_sec": 520.5,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 522.0,
+          "end_sec": 523.5,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 528.0,
+          "end_sec": 529.7,
+          "duration_sec": 1.7000000000000455,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 536.5,
+          "end_sec": 538.2,
+          "duration_sec": 1.7000000000000455,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 541.0,
+          "end_sec": 542.8,
+          "duration_sec": 1.7999999999999545,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 544.4,
+          "end_sec": 546.0,
+          "duration_sec": 1.6000000000000227,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 547.5,
+          "end_sec": 549.1,
+          "duration_sec": 1.6000000000000227,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 551.5,
+          "end_sec": 553.0,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 554.4,
+          "end_sec": 556.0,
+          "duration_sec": 1.6000000000000227,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 557.4,
+          "end_sec": 559.0,
+          "duration_sec": 1.6000000000000227,
+          "accepted_overlapping_windows": 3
+        }
+      ]
+    },
+    {
+      "video_id": "Ga4lPtUsjx4",
+      "split": "train",
+      "title": "Guia Completo do Chute FRONTAL (Ap Tchagui) | Método RTKD Tradicional ITF | Taekwon-do Raiz",
+      "url": "https://www.youtube.com/watch?v=Ga4lPtUsjx4",
+      "confirmed_kick_intervals": 7,
+      "confirmed_kick_sec": 12.200000000000045,
+      "window_counts": {
+        "center_kick_windows": 25,
+        "label_boundary_reject": 7,
+        "accepted_kick_windows": 17,
+        "label_eligible_but_pose_reject": 1
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 12.200000000000045,
+        "pose_valid_sec": 11.574625000000026,
+        "pose_invalid_sec": 0.6253750000000196
+      },
+      "resampled_kick_frames": 366,
+      "kick_frame_quality_rate": 0.994535519125683,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 3.620377779006958,
+      "accepted": [
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 369.474625,
+          "end_sec": 369.974625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.700195789337158,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 374.974625,
+          "end_sec": 375.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.369964122772217,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 375.474625,
+          "end_sec": 375.974625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.620377779006958,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 375.974625,
+          "end_sec": 376.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.617948293685913,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 380.974625,
+          "end_sec": 381.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.2948224544525146,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 381.474625,
+          "end_sec": 381.974625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.4562366008758545,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 383.974625,
+          "end_sec": 384.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.130884885787964,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 384.474625,
+          "end_sec": 384.974625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.1521265506744385,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 399.474625,
+          "end_sec": 399.974625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.07745885848999,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 399.974625,
+          "end_sec": 400.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.520993232727051,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 400.474625,
+          "end_sec": 400.974625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.385657787322998,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 405.974625,
+          "end_sec": 406.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.727997303009033,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 406.474625,
+          "end_sec": 406.974625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.577382802963257,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 406.974625,
+          "end_sec": 407.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.165515422821045,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 412.974625,
+          "end_sec": 413.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.476783752441406,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 413.474625,
+          "end_sec": 413.974625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.7230398654937744,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Ga4lPtUsjx4",
+          "split": "train",
+          "start_sec": 413.974625,
+          "end_sec": 414.474625,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.963634729385376,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [
+        {
+          "start_sec": 369.974625,
+          "end_sec": 370.474625,
+          "quality": 0.8666666746139526,
+          "reason": "insufficient_pose"
+        }
+      ],
+      "annotation_intervals": [
+        {
+          "start_sec": 369.1,
+          "end_sec": 370.8,
+          "duration_sec": 1.6999999999999886,
+          "accepted_overlapping_windows": 1
+        },
+        {
+          "start_sec": 374.8,
+          "end_sec": 376.5,
+          "duration_sec": 1.6999999999999886,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 380.7,
+          "end_sec": 382.1,
+          "duration_sec": 1.400000000000034,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 383.7,
+          "end_sec": 385.1,
+          "duration_sec": 1.400000000000034,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 399.4,
+          "end_sec": 401.3,
+          "duration_sec": 1.900000000000034,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 405.7,
+          "end_sec": 407.7,
+          "duration_sec": 2.0,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 412.6,
+          "end_sec": 414.7,
+          "duration_sec": 2.099999999999966,
+          "accepted_overlapping_windows": 3
+        }
+      ]
+    },
+    {
+      "video_id": "AL09XBAL4i8",
+      "split": "train",
+      "title": "Taekwondo Front Kick Tutorial (taekwonwoo) 태권도 앞차기",
+      "url": "https://www.youtube.com/watch?v=AL09XBAL4i8",
+      "confirmed_kick_intervals": 13,
+      "confirmed_kick_sec": 18.30000000000001,
+      "window_counts": {
+        "center_kick_windows": 37,
+        "label_boundary_reject": 8,
+        "accepted_kick_windows": 29
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 18.30000000000001,
+        "pose_valid_sec": 17.997360772391687,
+        "pose_invalid_sec": 0.3026392276083243
+      },
+      "resampled_kick_frames": 549,
+      "kick_frame_quality_rate": 0.9836065573770492,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 4.443570613861084,
+      "accepted": [
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 164.4973607723917,
+          "end_sec": 164.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 8.959428787231445,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 164.9973607723917,
+          "end_sec": 165.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.284550189971924,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 167.4973607723917,
+          "end_sec": 167.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.842066764831543,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 167.9973607723917,
+          "end_sec": 168.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.8001720905303955,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 168.4973607723917,
+          "end_sec": 168.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.9711601734161377,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 169.9973607723917,
+          "end_sec": 170.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.61748743057251,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 171.4973607723917,
+          "end_sec": 171.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.2387280464172363,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 171.9973607723917,
+          "end_sec": 172.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.8858211040496826,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 173.9973607723917,
+          "end_sec": 174.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 9.14926815032959,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 174.4973607723917,
+          "end_sec": 174.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.464435577392578,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 175.9973607723917,
+          "end_sec": 176.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.0746049880981445,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 176.4973607723917,
+          "end_sec": 176.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.103466510772705,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 176.9973607723917,
+          "end_sec": 177.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.2428228855133057,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 178.4973607723917,
+          "end_sec": 178.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 8.428861618041992,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 178.9973607723917,
+          "end_sec": 179.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.476651191711426,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 180.9973607723917,
+          "end_sec": 181.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.556593894958496,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 181.4973607723917,
+          "end_sec": 181.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.1538039445877075,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 181.9973607723917,
+          "end_sec": 182.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.9468395709991455,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 183.9973607723917,
+          "end_sec": 184.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.3691294193267822,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 184.4973607723917,
+          "end_sec": 184.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.8825843334198,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 185.9973607723917,
+          "end_sec": 186.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.518744468688965,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 186.4973607723917,
+          "end_sec": 186.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.2093777656555176,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 186.9973607723917,
+          "end_sec": 187.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.13769268989563,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 188.4973607723917,
+          "end_sec": 188.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 7.193607807159424,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 188.9973607723917,
+          "end_sec": 189.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.443570613861084,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 189.4973607723917,
+          "end_sec": 189.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.563271999359131,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 190.9973607723917,
+          "end_sec": 191.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 11.530290603637695,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 191.4973607723917,
+          "end_sec": 191.9973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.170884132385254,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "AL09XBAL4i8",
+          "split": "train",
+          "start_sec": 193.9973607723917,
+          "end_sec": 194.4973607723917,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 7.1646599769592285,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [],
+      "annotation_intervals": [
+        {
+          "start_sec": 164.2,
+          "end_sec": 165.7,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 167.4,
+          "end_sec": 169.0,
+          "duration_sec": 1.5999999999999943,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 169.9,
+          "end_sec": 170.8,
+          "duration_sec": 0.9000000000000057,
+          "accepted_overlapping_windows": 1
+        },
+        {
+          "start_sec": 171.5,
+          "end_sec": 172.8,
+          "duration_sec": 1.3000000000000114,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 173.7,
+          "end_sec": 175.1,
+          "duration_sec": 1.4000000000000057,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 176.0,
+          "end_sec": 177.5,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 178.2,
+          "end_sec": 179.6,
+          "duration_sec": 1.4000000000000057,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 181.0,
+          "end_sec": 182.8,
+          "duration_sec": 1.8000000000000114,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 183.6,
+          "end_sec": 185.1,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 186.0,
+          "end_sec": 187.5,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 188.4,
+          "end_sec": 189.9,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 190.8,
+          "end_sec": 192.2,
+          "duration_sec": 1.3999999999999773,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 193.8,
+          "end_sec": 194.8,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 1
+        }
+      ]
+    },
+    {
+      "video_id": "l8m06qzbQPo",
+      "split": "val",
+      "title": "Front Snap Kick - Taekwon-Do Lesson #2",
+      "url": "https://www.youtube.com/watch?v=l8m06qzbQPo",
+      "confirmed_kick_intervals": 10,
+      "confirmed_kick_sec": 13.799999999999983,
+      "window_counts": {
+        "center_kick_windows": 27,
+        "label_boundary_reject": 6,
+        "accepted_kick_windows": 20,
+        "label_eligible_but_pose_reject": 1
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 13.797799999999995,
+        "pose_valid_sec": 13.297799999999995,
+        "pose_invalid_sec": 0.5
+      },
+      "resampled_kick_frames": 413,
+      "kick_frame_quality_rate": 0.9830508474576272,
+      "kick_frame_all_six_leg_joints_rate": 0.9830508474576272,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 4.457482576370239,
+      "accepted": [
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 201.9978,
+          "end_sec": 202.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.300051212310791,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 202.4978,
+          "end_sec": 202.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.206612586975098,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 203.9978,
+          "end_sec": 204.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.445308208465576,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 204.4978,
+          "end_sec": 204.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.389261484146118,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 205.9978,
+          "end_sec": 206.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.374229907989502,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 206.4978,
+          "end_sec": 206.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.4266750812530518,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 208.4978,
+          "end_sec": 208.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.639850616455078,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 208.9978,
+          "end_sec": 209.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.9391192197799683,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 210.4978,
+          "end_sec": 210.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.91199254989624,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 210.9978,
+          "end_sec": 211.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.8391746282577515,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 212.4978,
+          "end_sec": 212.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.245497226715088,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 212.9978,
+          "end_sec": 213.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.940758466720581,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 214.4978,
+          "end_sec": 214.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.080748558044434,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 214.9978,
+          "end_sec": 215.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.6187260150909424,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 216.4978,
+          "end_sec": 216.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.720493316650391,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 216.9978,
+          "end_sec": 217.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.7015573978424072,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 217.4978,
+          "end_sec": 217.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.6720924377441406,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 218.9978,
+          "end_sec": 219.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.708352565765381,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 219.4978,
+          "end_sec": 219.9978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.43369722366333,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "l8m06qzbQPo",
+          "split": "val",
+          "start_sec": 220.9978,
+          "end_sec": 221.4978,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.257811069488525,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [
+        {
+          "start_sec": 221.4978,
+          "end_sec": 221.9978,
+          "quality": 0.5333333611488342,
+          "reason": "insufficient_pose"
+        }
+      ],
+      "annotation_intervals": [
+        {
+          "start_sec": 201.6,
+          "end_sec": 203.1,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 203.8,
+          "end_sec": 205.2,
+          "duration_sec": 1.3999999999999773,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 205.9,
+          "end_sec": 207.3,
+          "duration_sec": 1.4000000000000057,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 208.1,
+          "end_sec": 209.4,
+          "duration_sec": 1.3000000000000114,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 210.1,
+          "end_sec": 211.5,
+          "duration_sec": 1.4000000000000057,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 212.2,
+          "end_sec": 213.6,
+          "duration_sec": 1.4000000000000057,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 214.3,
+          "end_sec": 215.7,
+          "duration_sec": 1.3999999999999773,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 216.5,
+          "end_sec": 217.9,
+          "duration_sec": 1.4000000000000057,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 218.7,
+          "end_sec": 220.1,
+          "duration_sec": 1.4000000000000057,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 220.8,
+          "end_sec": 222.0,
+          "duration_sec": 1.1999999999999886,
+          "accepted_overlapping_windows": 1
+        }
+      ]
+    },
+    {
+      "video_id": "vZH6vd6SBrQ",
+      "split": "test",
+      "title": "Poomsae Taeguek 1 Jang Front & Rear View",
+      "url": "https://www.youtube.com/watch?v=vZH6vd6SBrQ",
+      "confirmed_kick_intervals": 4,
+      "confirmed_kick_sec": 5.0,
+      "window_counts": {
+        "center_kick_windows": 10,
+        "label_boundary_reject": 4,
+        "label_eligible_but_pose_reject": 2,
+        "accepted_kick_windows": 4
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 5.0,
+        "pose_valid_sec": 4.0,
+        "pose_invalid_sec": 1.0
+      },
+      "resampled_kick_frames": 150,
+      "kick_frame_quality_rate": 0.9266666666666666,
+      "kick_frame_all_six_leg_joints_rate": 0.92,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 5.883742332458496,
+      "accepted": [
+        {
+          "video_id": "vZH6vd6SBrQ",
+          "split": "test",
+          "start_sec": 60.5,
+          "end_sec": 61.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.881335258483887,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "vZH6vd6SBrQ",
+          "split": "test",
+          "start_sec": 61.0,
+          "end_sec": 61.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.850776672363281,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "vZH6vd6SBrQ",
+          "split": "test",
+          "start_sec": 104.5,
+          "end_sec": 105.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.774678707122803,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "vZH6vd6SBrQ",
+          "split": "test",
+          "start_sec": 109.0,
+          "end_sec": 109.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.9928059577941895,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [
+        {
+          "start_sec": 55.0,
+          "end_sec": 55.5,
+          "quality": 0.6666666865348816,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 109.5,
+          "end_sec": 110.0,
+          "quality": 0.6000000238418579,
+          "reason": "insufficient_pose"
+        }
+      ],
+      "annotation_intervals": [
+        {
+          "start_sec": 54.75,
+          "end_sec": 55.75,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 60.25,
+          "end_sec": 61.75,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 104.25,
+          "end_sec": 105.25,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 1
+        },
+        {
+          "start_sec": 108.75,
+          "end_sec": 110.25,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 1
+        }
+      ],
+      "invalid_kick_frame_missing_joints": {
+        "LShoulder": 0,
+        "RShoulder": 0,
+        "LElbow": 11,
+        "RElbow": 0,
+        "LWrist": 11,
+        "RWrist": 0,
+        "LHip": 0,
+        "RHip": 0,
+        "LKnee": 11,
+        "RKnee": 0,
+        "LAnkle": 0,
+        "RAnkle": 0
+      },
+      "invalid_kick_frames": 11,
+      "invalid_kick_frame_anchor_failure": 0,
+      "invalid_kick_frame_core_count_failure": 11
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "split": "test",
+      "title": "TKS Martial Arts Taegeuk 2",
+      "url": "https://www.youtube.com/watch?v=tM6GrevREyg",
+      "confirmed_kick_intervals": 5,
+      "confirmed_kick_sec": 4.5,
+      "window_counts": {
+        "center_kick_windows": 9,
+        "accepted_kick_windows": 2,
+        "label_eligible_but_pose_reject": 5,
+        "label_boundary_reject": 2
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 4.5,
+        "pose_valid_sec": 1.25,
+        "pose_invalid_sec": 3.25
+      },
+      "resampled_kick_frames": 135,
+      "kick_frame_quality_rate": 0.5333333333333333,
+      "kick_frame_all_six_leg_joints_rate": 0.6962962962962963,
+      "kick_frame_both_ankles_rate": 0.7037037037037037,
+      "accepted_kick_mean_leg_speed_median": 3.9526108503341675,
+      "accepted": [
+        {
+          "video_id": "tM6GrevREyg",
+          "split": "test",
+          "start_sec": 15.5,
+          "end_sec": 16.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.678254127502441,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "tM6GrevREyg",
+          "split": "test",
+          "start_sec": 16.0,
+          "end_sec": 16.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.2269675731658936,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [
+        {
+          "start_sec": 18.5,
+          "end_sec": 19.0,
+          "quality": 0.7333333492279053,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 19.0,
+          "end_sec": 19.5,
+          "quality": 0.8666666746139526,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 26.5,
+          "end_sec": 27.0,
+          "quality": 0.0,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 28.0,
+          "end_sec": 28.5,
+          "quality": 0.06666667014360428,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 30.5,
+          "quality": 0.0,
+          "reason": "insufficient_pose"
+        }
+      ],
+      "annotation_intervals": [
+        {
+          "start_sec": 15.5,
+          "end_sec": 16.5,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 18.5,
+          "end_sec": 19.5,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 26.25,
+          "end_sec": 27.25,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 28.0,
+          "end_sec": 28.75,
+          "duration_sec": 0.75,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 29.75,
+          "end_sec": 30.5,
+          "duration_sec": 0.75,
+          "accepted_overlapping_windows": 0
+        }
+      ],
+      "invalid_kick_frame_missing_joints": {
+        "LShoulder": 0,
+        "RShoulder": 0,
+        "LElbow": 21,
+        "RElbow": 41,
+        "LWrist": 62,
+        "RWrist": 63,
+        "LHip": 0,
+        "RHip": 0,
+        "LKnee": 17,
+        "RKnee": 22,
+        "LAnkle": 16,
+        "RAnkle": 24
+      },
+      "invalid_kick_frames": 63,
+      "invalid_kick_frame_anchor_failure": 0,
+      "invalid_kick_frame_core_count_failure": 63
+    },
+    {
+      "video_id": "EFH6m9XeJeY",
+      "split": "test",
+      "title": "Taeguek 3 Jang Front & Rear View",
+      "url": "https://www.youtube.com/watch?v=EFH6m9XeJeY",
+      "confirmed_kick_intervals": 12,
+      "confirmed_kick_sec": 15.0,
+      "window_counts": {
+        "center_kick_windows": 31,
+        "label_boundary_reject": 10,
+        "label_eligible_but_pose_reject": 7,
+        "accepted_kick_windows": 14
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 15.0,
+        "pose_valid_sec": 10.5,
+        "pose_invalid_sec": 4.5
+      },
+      "resampled_kick_frames": 449,
+      "kick_frame_quality_rate": 0.8930957683741648,
+      "kick_frame_all_six_leg_joints_rate": 0.9532293986636972,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 7.530008792877197,
+      "accepted": [
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 28.5,
+          "end_sec": 29.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 21.786935806274414,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 33.5,
+          "end_sec": 34.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.996441841125488,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 34.0,
+          "end_sec": 34.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.011321067810059,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 55.5,
+          "end_sec": 56.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 12.484780311584473,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 56.0,
+          "end_sec": 56.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 10.728814125061035,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 60.5,
+          "end_sec": 61.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.9307796955108643,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 61.0,
+          "end_sec": 61.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 15.603865623474121,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 91.0,
+          "end_sec": 91.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 8.477757453918457,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 91.5,
+          "end_sec": 92.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.223587989807129,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 96.5,
+          "end_sec": 97.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.6245903968811035,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 131.0,
+          "end_sec": 131.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 8.063575744628906,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 131.5,
+          "end_sec": 132.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.5666327476501465,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 134.0,
+          "end_sec": 134.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 8.294053077697754,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "EFH6m9XeJeY",
+          "split": "test",
+          "start_sec": 134.5,
+          "end_sec": 135.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.208599090576172,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [
+        {
+          "start_sec": 28.0,
+          "end_sec": 28.5,
+          "quality": 0.46666666865348816,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 68.5,
+          "end_sec": 69.0,
+          "quality": 0.4000000059604645,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 71.0,
+          "end_sec": 71.5,
+          "quality": 0.6666666865348816,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 96.0,
+          "end_sec": 96.5,
+          "quality": 0.8666666746139526,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 118.5,
+          "end_sec": 119.0,
+          "quality": 0.6666666865348816,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 123.5,
+          "end_sec": 124.0,
+          "quality": 0.8666666746139526,
+          "reason": "insufficient_pose"
+        },
+        {
+          "start_sec": 124.0,
+          "end_sec": 124.5,
+          "quality": 0.6666666865348816,
+          "reason": "insufficient_pose"
+        }
+      ],
+      "annotation_intervals": [
+        {
+          "start_sec": 27.75,
+          "end_sec": 29.25,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 1
+        },
+        {
+          "start_sec": 33.25,
+          "end_sec": 34.5,
+          "duration_sec": 1.25,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 55.25,
+          "end_sec": 56.75,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 60.25,
+          "end_sec": 61.75,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 68.25,
+          "end_sec": 69.0,
+          "duration_sec": 0.75,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 71.0,
+          "end_sec": 71.75,
+          "duration_sec": 0.75,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 90.75,
+          "end_sec": 92.25,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 95.75,
+          "end_sec": 97.25,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 1
+        },
+        {
+          "start_sec": 118.25,
+          "end_sec": 119.25,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 123.25,
+          "end_sec": 124.75,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 0
+        },
+        {
+          "start_sec": 131.0,
+          "end_sec": 132.0,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 133.75,
+          "end_sec": 135.0,
+          "duration_sec": 1.25,
+          "accepted_overlapping_windows": 2
+        }
+      ],
+      "invalid_kick_frame_missing_joints": {
+        "LShoulder": 0,
+        "RShoulder": 0,
+        "LElbow": 29,
+        "RElbow": 21,
+        "LWrist": 44,
+        "RWrist": 30,
+        "LHip": 0,
+        "RHip": 0,
+        "LKnee": 17,
+        "RKnee": 4,
+        "LAnkle": 0,
+        "RAnkle": 0
+      },
+      "invalid_kick_frames": 48,
+      "invalid_kick_frame_anchor_failure": 0,
+      "invalid_kick_frame_core_count_failure": 48
+    },
+    {
+      "video_id": "Xu94CP3hqOg",
+      "split": "val",
+      "title": "태권도 앞차기 연습 방법 #태권도 #앞차기",
+      "url": "https://www.youtube.com/watch?v=Xu94CP3hqOg",
+      "confirmed_kick_intervals": 3,
+      "confirmed_kick_sec": 3.700000000000003,
+      "window_counts": {
+        "center_kick_windows": 7,
+        "accepted_kick_windows": 6,
+        "label_boundary_reject": 1
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 3.700000000000003,
+        "pose_valid_sec": 3.700000000000003
+      },
+      "resampled_kick_frames": 111,
+      "kick_frame_quality_rate": 1.0,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 4.368286371231079,
+      "accepted": [
+        {
+          "video_id": "Xu94CP3hqOg",
+          "split": "val",
+          "start_sec": 39.5,
+          "end_sec": 40.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.032423973083496,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Xu94CP3hqOg",
+          "split": "val",
+          "start_sec": 40.0,
+          "end_sec": 40.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.838599443435669,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Xu94CP3hqOg",
+          "split": "val",
+          "start_sec": 42.0,
+          "end_sec": 42.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.753726005554199,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Xu94CP3hqOg",
+          "split": "val",
+          "start_sec": 42.5,
+          "end_sec": 43.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.3622779846191406,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Xu94CP3hqOg",
+          "split": "val",
+          "start_sec": 44.0,
+          "end_sec": 44.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.196242809295654,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "Xu94CP3hqOg",
+          "split": "val",
+          "start_sec": 44.5,
+          "end_sec": 45.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.982846736907959,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [],
+      "annotation_intervals": [
+        {
+          "start_sec": 39.6,
+          "end_sec": 40.8,
+          "duration_sec": 1.1999999999999957,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 41.8,
+          "end_sec": 43.0,
+          "duration_sec": 1.2000000000000028,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 43.9,
+          "end_sec": 45.2,
+          "duration_sec": 1.3000000000000043,
+          "accepted_overlapping_windows": 2
+        }
+      ]
+    },
+    {
+      "video_id": "WvnQmtjBmo8",
+      "split": "train",
+      "title": "Taegeuk 1 -  Taegeuk Il Jang",
+      "url": "https://www.youtube.com/watch?v=WvnQmtjBmo8",
+      "confirmed_kick_intervals": 2,
+      "confirmed_kick_sec": 2.0999999999999943,
+      "window_counts": {
+        "center_kick_windows": 4,
+        "accepted_kick_windows": 4
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 2.0999999999999943,
+        "pose_valid_sec": 2.0999999999999943
+      },
+      "resampled_kick_frames": 63,
+      "kick_frame_quality_rate": 1.0,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 4.2186115980148315,
+      "accepted": [
+        {
+          "video_id": "WvnQmtjBmo8",
+          "split": "train",
+          "start_sec": 73.0,
+          "end_sec": 73.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.3455593585968018,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "WvnQmtjBmo8",
+          "split": "train",
+          "start_sec": 73.5,
+          "end_sec": 74.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.424300193786621,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "WvnQmtjBmo8",
+          "split": "train",
+          "start_sec": 86.0,
+          "end_sec": 86.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.198289155960083,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "WvnQmtjBmo8",
+          "split": "train",
+          "start_sec": 86.5,
+          "end_sec": 87.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.23893404006958,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [],
+      "annotation_intervals": [
+        {
+          "start_sec": 73.0,
+          "end_sec": 74.1,
+          "duration_sec": 1.0999999999999943,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 86.0,
+          "end_sec": 87.0,
+          "duration_sec": 1.0,
+          "accepted_overlapping_windows": 2
+        }
+      ]
+    },
+    {
+      "video_id": "u_-gfpYK5NQ",
+      "split": "train",
+      "title": "Taegeuk 2   Taegeuk Ee Jang",
+      "url": "https://www.youtube.com/watch?v=u_-gfpYK5NQ",
+      "confirmed_kick_intervals": 5,
+      "confirmed_kick_sec": 4.950000000000017,
+      "window_counts": {
+        "center_kick_windows": 10,
+        "label_boundary_reject": 4,
+        "accepted_kick_windows": 6
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 4.950000000000017,
+        "pose_valid_sec": 4.950000000000017
+      },
+      "resampled_kick_frames": 148,
+      "kick_frame_quality_rate": 1.0,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 5.055961847305298,
+      "accepted": [
+        {
+          "video_id": "u_-gfpYK5NQ",
+          "split": "train",
+          "start_sec": 48.5,
+          "end_sec": 49.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.623727321624756,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "u_-gfpYK5NQ",
+          "split": "train",
+          "start_sec": 61.5,
+          "end_sec": 62.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 6.191473960876465,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "u_-gfpYK5NQ",
+          "split": "train",
+          "start_sec": 98.5,
+          "end_sec": 99.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 1.3814657926559448,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "u_-gfpYK5NQ",
+          "split": "train",
+          "start_sec": 99.0,
+          "end_sec": 99.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 7.123100757598877,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "u_-gfpYK5NQ",
+          "split": "train",
+          "start_sec": 105.5,
+          "end_sec": 106.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.48819637298584,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "u_-gfpYK5NQ",
+          "split": "train",
+          "start_sec": 112.0,
+          "end_sec": 112.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.2674970626831055,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [],
+      "annotation_intervals": [
+        {
+          "start_sec": 48.15,
+          "end_sec": 49.1,
+          "duration_sec": 0.9500000000000028,
+          "accepted_overlapping_windows": 1
+        },
+        {
+          "start_sec": 61.15,
+          "end_sec": 62.1,
+          "duration_sec": 0.9500000000000028,
+          "accepted_overlapping_windows": 1
+        },
+        {
+          "start_sec": 98.6,
+          "end_sec": 99.65,
+          "duration_sec": 1.0500000000000114,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 105.35,
+          "end_sec": 106.3,
+          "duration_sec": 0.9500000000000028,
+          "accepted_overlapping_windows": 1
+        },
+        {
+          "start_sec": 111.8,
+          "end_sec": 112.85,
+          "duration_sec": 1.0499999999999972,
+          "accepted_overlapping_windows": 1
+        }
+      ]
+    },
+    {
+      "video_id": "FggbmUaZlkA",
+      "split": "train",
+      "title": "Taegeuk 3   Taegeuk Sam Jang",
+      "url": "https://www.youtube.com/watch?v=FggbmUaZlkA",
+      "confirmed_kick_intervals": 6,
+      "confirmed_kick_sec": 7.400000000000011,
+      "window_counts": {
+        "center_kick_windows": 15,
+        "accepted_kick_windows": 13,
+        "label_boundary_reject": 2
+      },
+      "kick_overlap_seconds": {
+        "covered_by_window_sec": 7.400000000000011,
+        "pose_valid_sec": 7.400000000000011
+      },
+      "resampled_kick_frames": 222,
+      "kick_frame_quality_rate": 1.0,
+      "kick_frame_all_six_leg_joints_rate": 1.0,
+      "kick_frame_both_ankles_rate": 1.0,
+      "accepted_kick_mean_leg_speed_median": 4.763529300689697,
+      "accepted": [
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 11.0,
+          "end_sec": 11.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.22774600982666,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 11.5,
+          "end_sec": 12.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.6019437313079834,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 23.5,
+          "end_sec": 24.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.707554340362549,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 24.0,
+          "end_sec": 24.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.763529300689697,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 81.5,
+          "end_sec": 82.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.156563758850098,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 82.0,
+          "end_sec": 82.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.224058628082275,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 82.5,
+          "end_sec": 83.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.5237536430358887,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 94.5,
+          "end_sec": 95.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 5.061566352844238,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 95.0,
+          "end_sec": 95.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 9.575841903686523,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 113.5,
+          "end_sec": 114.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 2.7564830780029297,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 114.0,
+          "end_sec": 114.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.949153423309326,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 120.0,
+          "end_sec": 120.5,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 3.343524217605591,
+          "both_ankles_finite_fraction": 1.0
+        },
+        {
+          "video_id": "FggbmUaZlkA",
+          "split": "train",
+          "start_sec": 120.5,
+          "end_sec": 121.0,
+          "quality": 1.0,
+          "leg_speed_torso_units_per_sec": 4.575947284698486,
+          "both_ankles_finite_fraction": 1.0
+        }
+      ],
+      "rejected_label_eligible": [],
+      "annotation_intervals": [
+        {
+          "start_sec": 10.85,
+          "end_sec": 12.2,
+          "duration_sec": 1.3499999999999996,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 23.15,
+          "end_sec": 24.65,
+          "duration_sec": 1.5,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 81.5,
+          "end_sec": 82.95,
+          "duration_sec": 1.4500000000000028,
+          "accepted_overlapping_windows": 3
+        },
+        {
+          "start_sec": 94.4,
+          "end_sec": 95.8,
+          "duration_sec": 1.3999999999999915,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 113.55,
+          "end_sec": 114.4,
+          "duration_sec": 0.8500000000000085,
+          "accepted_overlapping_windows": 2
+        },
+        {
+          "start_sec": 120.1,
+          "end_sec": 120.95,
+          "duration_sec": 0.8500000000000085,
+          "accepted_overlapping_windows": 2
+        }
+      ]
+    }
+  ],
+  "classification": {
+    "train_seed_42": {
+      "AL09XBAL4i8": {
+        "n": 29,
+        "predicted_counts": {
+          "kick": 29
+        },
+        "kick_recall": 1.0
+      },
+      "BSUPraGS_vo": {
+        "n": 34,
+        "predicted_counts": {
+          "kick": 34
+        },
+        "kick_recall": 1.0
+      },
+      "D01r29wCzwI": {
+        "n": 4,
+        "predicted_counts": {
+          "kick": 4
+        },
+        "kick_recall": 1.0
+      },
+      "FggbmUaZlkA": {
+        "n": 13,
+        "predicted_counts": {
+          "kick": 13
+        },
+        "kick_recall": 1.0
+      },
+      "Ga4lPtUsjx4": {
+        "n": 17,
+        "predicted_counts": {
+          "kick": 17
+        },
+        "kick_recall": 1.0
+      },
+      "SScEiYDPZPQ": {
+        "n": 23,
+        "predicted_counts": {
+          "kick": 23
+        },
+        "kick_recall": 1.0
+      },
+      "WvnQmtjBmo8": {
+        "n": 4,
+        "predicted_counts": {
+          "kick": 4
+        },
+        "kick_recall": 1.0
+      },
+      "u_-gfpYK5NQ": {
+        "n": 6,
+        "predicted_counts": {
+          "kick": 5,
+          "background": 1
+        },
+        "kick_recall": 0.8333333333333334
+      }
+    },
+    "val_seed_42": {
+      "Xu94CP3hqOg": {
+        "n": 6,
+        "predicted_counts": {
+          "kick": 6
+        },
+        "kick_recall": 1.0
+      },
+      "l8m06qzbQPo": {
+        "n": 20,
+        "predicted_counts": {
+          "kick": 15,
+          "block": 4,
+          "background": 1
+        },
+        "kick_recall": 0.75
+      }
+    },
+    "train_seed_2026": {
+      "AL09XBAL4i8": {
+        "n": 29,
+        "predicted_counts": {
+          "kick": 29
+        },
+        "kick_recall": 1.0
+      },
+      "BSUPraGS_vo": {
+        "n": 34,
+        "predicted_counts": {
+          "kick": 33,
+          "background": 1
+        },
+        "kick_recall": 0.9705882352941176
+      },
+      "D01r29wCzwI": {
+        "n": 4,
+        "predicted_counts": {
+          "kick": 4
+        },
+        "kick_recall": 1.0
+      },
+      "FggbmUaZlkA": {
+        "n": 13,
+        "predicted_counts": {
+          "kick": 13
+        },
+        "kick_recall": 1.0
+      },
+      "Ga4lPtUsjx4": {
+        "n": 17,
+        "predicted_counts": {
+          "kick": 17
+        },
+        "kick_recall": 1.0
+      },
+      "SScEiYDPZPQ": {
+        "n": 23,
+        "predicted_counts": {
+          "kick": 23
+        },
+        "kick_recall": 1.0
+      },
+      "WvnQmtjBmo8": {
+        "n": 4,
+        "predicted_counts": {
+          "kick": 4
+        },
+        "kick_recall": 1.0
+      },
+      "u_-gfpYK5NQ": {
+        "n": 6,
+        "predicted_counts": {
+          "kick": 5,
+          "background": 1
+        },
+        "kick_recall": 0.8333333333333334
+      }
+    },
+    "val_seed_2026": {
+      "Xu94CP3hqOg": {
+        "n": 6,
+        "predicted_counts": {
+          "kick": 6
+        },
+        "kick_recall": 1.0
+      },
+      "l8m06qzbQPo": {
+        "n": 20,
+        "predicted_counts": {
+          "kick": 14,
+          "block": 4,
+          "background": 2
+        },
+        "kick_recall": 0.7
+      }
+    },
+    "train_seed_3407": {
+      "AL09XBAL4i8": {
+        "n": 29,
+        "predicted_counts": {
+          "kick": 29
+        },
+        "kick_recall": 1.0
+      },
+      "BSUPraGS_vo": {
+        "n": 34,
+        "predicted_counts": {
+          "kick": 34
+        },
+        "kick_recall": 1.0
+      },
+      "D01r29wCzwI": {
+        "n": 4,
+        "predicted_counts": {
+          "kick": 4
+        },
+        "kick_recall": 1.0
+      },
+      "FggbmUaZlkA": {
+        "n": 13,
+        "predicted_counts": {
+          "kick": 13
+        },
+        "kick_recall": 1.0
+      },
+      "Ga4lPtUsjx4": {
+        "n": 17,
+        "predicted_counts": {
+          "kick": 17
+        },
+        "kick_recall": 1.0
+      },
+      "SScEiYDPZPQ": {
+        "n": 23,
+        "predicted_counts": {
+          "kick": 22,
+          "background": 1
+        },
+        "kick_recall": 0.9565217391304348
+      },
+      "WvnQmtjBmo8": {
+        "n": 4,
+        "predicted_counts": {
+          "kick": 4
+        },
+        "kick_recall": 1.0
+      },
+      "u_-gfpYK5NQ": {
+        "n": 6,
+        "predicted_counts": {
+          "kick": 5,
+          "background": 1
+        },
+        "kick_recall": 0.8333333333333334
+      }
+    },
+    "val_seed_3407": {
+      "Xu94CP3hqOg": {
+        "n": 6,
+        "predicted_counts": {
+          "kick": 6
+        },
+        "kick_recall": 1.0
+      },
+      "l8m06qzbQPo": {
+        "n": 20,
+        "predicted_counts": {
+          "kick": 15,
+          "block": 4,
+          "background": 1
+        },
+        "kick_recall": 0.75
+      }
+    }
+  },
+  "search_diagnosis": [
+    {
+      "seed": 42,
+      "split": "val",
+      "video_id": "SXJOaEgkvlQ",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 2,
+      "retained_kick_runs": 0,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 231.491433,
+          "end_sec": 231.991433,
+          "label": "kick",
+          "confidence": 0.617664
+        },
+        {
+          "start_sec": 232.991433,
+          "end_sec": 233.491433,
+          "label": "kick",
+          "confidence": 0.715936
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 2,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 5.08474576271186,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "video_id": "Xu94CP3hqOg",
+      "confirmed_kick_events": 3,
+      "confirmed_kick_sec": 3.700000000000003,
+      "kick_duration_by_operating_prediction": {
+        "kick": 3.700000000000003
+      },
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 5,
+      "retained_kick_runs": 5,
+      "removed_short_kick_runs": [],
+      "official_kick_events": {
+        "true_positives": 2,
+        "false_positives": 1,
+        "false_negatives": 1,
+        "support": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "false_positives_per_minute": 8.333333333333321,
+        "mean_matched_iou": 0.6676829268292668,
+        "start_mae_sec": 0.5,
+        "end_mae_sec": 0.12500000000000355
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 2,
+        "false_positives": 1,
+        "false_negatives": 1,
+        "support": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "false_positives_per_minute": 8.333333333333321,
+        "mean_matched_iou": 0.6676829268292668,
+        "start_mae_sec": 0.5,
+        "end_mae_sec": 0.12500000000000355
+      }
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "video_id": "hB5GQRfAvPQ",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 2,
+      "retained_kick_runs": 1,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 7.0,
+          "end_sec": 7.5,
+          "label": "kick",
+          "confidence": 0.85762
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 2.8213166144200628,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 2,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 5.6426332288401255,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "video_id": "l8m06qzbQPo",
+      "confirmed_kick_events": 10,
+      "confirmed_kick_sec": 13.799999999999983,
+      "kick_duration_by_operating_prediction": {
+        "kick": 8.493400000000065,
+        "block": 3.102199999999982,
+        "background": 1.202199999999948,
+        "unknown": 1.0
+      },
+      "unknown_reasons_sec": {
+        "low_confidence": 0.5,
+        "pose_quality": 0.5
+      },
+      "raw_kick_runs": 11,
+      "retained_kick_runs": 6,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 199.9978,
+          "end_sec": 200.4978,
+          "label": "kick",
+          "confidence": 0.763933
+        },
+        {
+          "start_sec": 210.4978,
+          "end_sec": 210.9978,
+          "label": "kick",
+          "confidence": 0.985079
+        },
+        {
+          "start_sec": 212.4978,
+          "end_sec": 212.9978,
+          "label": "kick",
+          "confidence": 0.999676
+        },
+        {
+          "start_sec": 214.4978,
+          "end_sec": 214.9978,
+          "label": "kick",
+          "confidence": 0.999883
+        },
+        {
+          "start_sec": 220.9978,
+          "end_sec": 221.4978,
+          "label": "kick",
+          "confidence": 1.0
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 6,
+        "false_positives": 0,
+        "false_negatives": 4,
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.7499999999999999,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 0.7741200244200312,
+        "start_mae_sec": 0.0492666666666679,
+        "end_mae_sec": 0.26849999999998886
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 6,
+        "false_positives": 5,
+        "false_negatives": 4,
+        "support": 10,
+        "precision": 0.5454545454545454,
+        "recall": 0.6,
+        "f1": 0.5714285714285713,
+        "false_positives_per_minute": 18.987341772151918,
+        "mean_matched_iou": 0.7741200244200312,
+        "start_mae_sec": 0.0492666666666679,
+        "end_mae_sec": 0.26849999999998886
+      }
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "video_id": "oYFTJE9q79U",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 2,
+      "retained_kick_runs": 1,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 316.972333,
+          "end_sec": 317.472333,
+          "label": "kick",
+          "confidence": 0.785952
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 2.7149321266968367,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 2,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 5.429864253393673,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 42,
+      "split": "val",
+      "video_id": "uaEgPwE10pM",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 8,
+      "retained_kick_runs": 1,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 140.473167,
+          "end_sec": 140.973167,
+          "label": "kick",
+          "confidence": 0.708012
+        },
+        {
+          "start_sec": 146.473167,
+          "end_sec": 146.973167,
+          "label": "kick",
+          "confidence": 0.961255
+        },
+        {
+          "start_sec": 150.473167,
+          "end_sec": 150.973167,
+          "label": "kick",
+          "confidence": 0.51233
+        },
+        {
+          "start_sec": 156.473167,
+          "end_sec": 156.973167,
+          "label": "kick",
+          "confidence": 0.845556
+        },
+        {
+          "start_sec": 161.473167,
+          "end_sec": 161.973167,
+          "label": "kick",
+          "confidence": 0.944706
+        },
+        {
+          "start_sec": 164.473167,
+          "end_sec": 164.973167,
+          "label": "kick",
+          "confidence": 0.692392
+        },
+        {
+          "start_sec": 170.973167,
+          "end_sec": 171.473167,
+          "label": "kick",
+          "confidence": 0.757676
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 2.6666666666666634,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 8,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 21.333333333333307,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 42,
+      "split": "test",
+      "video_id": "EFH6m9XeJeY",
+      "confirmed_kick_events": 12,
+      "confirmed_kick_sec": 15.0,
+      "kick_duration_by_operating_prediction": {
+        "background": 0.75,
+        "unknown": 6.0,
+        "kick": 7.0,
+        "block": 1.25
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 4.5,
+        "low_confidence": 1.5
+      },
+      "raw_kick_runs": 24,
+      "retained_kick_runs": 10,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 26.5,
+          "end_sec": 27.0,
+          "label": "kick",
+          "confidence": 0.779929
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 31.5,
+          "label": "kick",
+          "confidence": 0.991234
+        },
+        {
+          "start_sec": 39.0,
+          "end_sec": 39.5,
+          "label": "kick",
+          "confidence": 0.542986
+        },
+        {
+          "start_sec": 45.0,
+          "end_sec": 45.5,
+          "label": "kick",
+          "confidence": 0.71348
+        },
+        {
+          "start_sec": 49.0,
+          "end_sec": 49.5,
+          "label": "kick",
+          "confidence": 0.938709
+        },
+        {
+          "start_sec": 55.5,
+          "end_sec": 56.0,
+          "label": "kick",
+          "confidence": 0.998836
+        },
+        {
+          "start_sec": 63.5,
+          "end_sec": 64.0,
+          "label": "kick",
+          "confidence": 0.599883
+        },
+        {
+          "start_sec": 66.0,
+          "end_sec": 66.5,
+          "label": "kick",
+          "confidence": 0.985102
+        },
+        {
+          "start_sec": 91.0,
+          "end_sec": 91.5,
+          "label": "kick",
+          "confidence": 0.991623
+        },
+        {
+          "start_sec": 99.0,
+          "end_sec": 99.5,
+          "label": "kick",
+          "confidence": 0.996193
+        },
+        {
+          "start_sec": 112.0,
+          "end_sec": 112.5,
+          "label": "kick",
+          "confidence": 0.915331
+        },
+        {
+          "start_sec": 116.5,
+          "end_sec": 117.0,
+          "label": "kick",
+          "confidence": 0.860169
+        },
+        {
+          "start_sec": 119.0,
+          "end_sec": 119.5,
+          "label": "kick",
+          "confidence": 0.999569
+        },
+        {
+          "start_sec": 126.5,
+          "end_sec": 127.0,
+          "label": "kick",
+          "confidence": 0.948389
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 4,
+        "false_positives": 6,
+        "false_negatives": 8,
+        "support": 12,
+        "precision": 0.4,
+        "recall": 0.3333333333333333,
+        "f1": 0.3636363636363636,
+        "false_positives_per_minute": 3.1101511879049677,
+        "mean_matched_iou": 0.8285714285714285,
+        "start_mae_sec": 0.1875,
+        "end_mae_sec": 0.0625
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 4,
+        "false_positives": 18,
+        "false_negatives": 8,
+        "support": 12,
+        "precision": 0.18181818181818182,
+        "recall": 0.3333333333333333,
+        "f1": 0.23529411764705885,
+        "false_positives_per_minute": 9.330453563714903,
+        "mean_matched_iou": 0.8285714285714285,
+        "start_mae_sec": 0.1875,
+        "end_mae_sec": 0.0625
+      }
+    },
+    {
+      "seed": 42,
+      "split": "test",
+      "video_id": "tM6GrevREyg",
+      "confirmed_kick_events": 5,
+      "confirmed_kick_sec": 4.5,
+      "kick_duration_by_operating_prediction": {
+        "kick": 1.0,
+        "unknown": 3.25,
+        "background": 0.25
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 3.25
+      },
+      "raw_kick_runs": 6,
+      "retained_kick_runs": 2,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 10.0,
+          "end_sec": 10.5,
+          "label": "kick",
+          "confidence": 0.58336
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 15.0,
+          "label": "kick",
+          "confidence": 0.52971
+        },
+        {
+          "start_sec": 22.5,
+          "end_sec": 23.0,
+          "label": "kick",
+          "confidence": 0.564859
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 25.0,
+          "label": "kick",
+          "confidence": 0.900091
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 1,
+        "false_positives": 1,
+        "false_negatives": 4,
+        "support": 5,
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1": 0.28571428571428575,
+        "false_positives_per_minute": 1.4812206037884734,
+        "mean_matched_iou": 1.0,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.0
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 1,
+        "false_positives": 5,
+        "false_negatives": 4,
+        "support": 5,
+        "precision": 0.16666666666666666,
+        "recall": 0.2,
+        "f1": 0.1818181818181818,
+        "false_positives_per_minute": 7.406103018942367,
+        "mean_matched_iou": 1.0,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.0
+      }
+    },
+    {
+      "seed": 42,
+      "split": "test",
+      "video_id": "vZH6vd6SBrQ",
+      "confirmed_kick_events": 4,
+      "confirmed_kick_sec": 5.0,
+      "kick_duration_by_operating_prediction": {
+        "kick": 3.75,
+        "unknown": 1.0,
+        "background": 0.25
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 1.0
+      },
+      "raw_kick_runs": 23,
+      "retained_kick_runs": 11,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 26.0,
+          "end_sec": 26.5,
+          "label": "kick",
+          "confidence": 0.778269
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 30.5,
+          "label": "kick",
+          "confidence": 0.769149
+        },
+        {
+          "start_sec": 32.5,
+          "end_sec": 33.0,
+          "label": "kick",
+          "confidence": 0.787462
+        },
+        {
+          "start_sec": 35.0,
+          "end_sec": 35.5,
+          "label": "kick",
+          "confidence": 0.707612
+        },
+        {
+          "start_sec": 39.0,
+          "end_sec": 39.5,
+          "label": "kick",
+          "confidence": 0.862364
+        },
+        {
+          "start_sec": 45.5,
+          "end_sec": 46.0,
+          "label": "kick",
+          "confidence": 0.936728
+        },
+        {
+          "start_sec": 47.5,
+          "end_sec": 48.0,
+          "label": "kick",
+          "confidence": 0.73392
+        },
+        {
+          "start_sec": 68.5,
+          "end_sec": 69.0,
+          "label": "kick",
+          "confidence": 0.734326
+        },
+        {
+          "start_sec": 84.5,
+          "end_sec": 85.0,
+          "label": "kick",
+          "confidence": 0.731736
+        },
+        {
+          "start_sec": 90.5,
+          "end_sec": 91.0,
+          "label": "kick",
+          "confidence": 0.948997
+        },
+        {
+          "start_sec": 110.0,
+          "end_sec": 110.5,
+          "label": "kick",
+          "confidence": 0.58842
+        },
+        {
+          "start_sec": 114.0,
+          "end_sec": 114.5,
+          "label": "kick",
+          "confidence": 0.928878
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 11,
+        "false_negatives": 4,
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 6.486486486486487,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 23,
+        "false_negatives": 4,
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 13.562653562653562,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "video_id": "Xu94CP3hqOg",
+      "confirmed_kick_events": 3,
+      "confirmed_kick_sec": 3.700000000000003,
+      "kick_duration_by_operating_prediction": {
+        "kick": 3.700000000000003
+      },
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 4,
+      "retained_kick_runs": 4,
+      "removed_short_kick_runs": [],
+      "official_kick_events": {
+        "true_positives": 2,
+        "false_positives": 1,
+        "false_negatives": 1,
+        "support": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "false_positives_per_minute": 8.333333333333321,
+        "mean_matched_iou": 0.7499999999999989,
+        "start_mae_sec": 0.2749999999999986,
+        "end_mae_sec": 0.12500000000000355
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 2,
+        "false_positives": 1,
+        "false_negatives": 1,
+        "support": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "false_positives_per_minute": 8.333333333333321,
+        "mean_matched_iou": 0.7499999999999989,
+        "start_mae_sec": 0.2749999999999986,
+        "end_mae_sec": 0.12500000000000355
+      }
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "video_id": "hB5GQRfAvPQ",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 1,
+      "retained_kick_runs": 0,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 2.0,
+          "end_sec": 2.5,
+          "label": "kick",
+          "confidence": 0.999002
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 2.8213166144200628,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "video_id": "l8m06qzbQPo",
+      "confirmed_kick_events": 10,
+      "confirmed_kick_sec": 13.799999999999983,
+      "kick_duration_by_operating_prediction": {
+        "kick": 8.391200000000083,
+        "unknown": 1.0,
+        "background": 1.7087999999999397,
+        "punch": 0.4934000000000083,
+        "block": 2.204399999999964
+      },
+      "unknown_reasons_sec": {
+        "low_confidence": 0.5,
+        "pose_quality": 0.5
+      },
+      "raw_kick_runs": 10,
+      "retained_kick_runs": 6,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 207.9978,
+          "end_sec": 208.4978,
+          "label": "kick",
+          "confidence": 0.951146
+        },
+        {
+          "start_sec": 212.4978,
+          "end_sec": 212.9978,
+          "label": "kick",
+          "confidence": 0.998652
+        },
+        {
+          "start_sec": 214.4978,
+          "end_sec": 214.9978,
+          "label": "kick",
+          "confidence": 0.998052
+        },
+        {
+          "start_sec": 220.9978,
+          "end_sec": 221.4978,
+          "label": "kick",
+          "confidence": 1.0
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 6,
+        "false_positives": 0,
+        "false_negatives": 4,
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.7499999999999999,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 0.76589841269842,
+        "start_mae_sec": 0.0492666666666679,
+        "end_mae_sec": 0.2851666666666546
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 6,
+        "false_positives": 4,
+        "false_negatives": 4,
+        "support": 10,
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "false_positives_per_minute": 15.189873417721536,
+        "mean_matched_iou": 0.76589841269842,
+        "start_mae_sec": 0.0492666666666679,
+        "end_mae_sec": 0.2851666666666546
+      }
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "video_id": "oYFTJE9q79U",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 2,
+      "retained_kick_runs": 0,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 319.472333,
+          "end_sec": 319.972333,
+          "label": "kick",
+          "confidence": 0.882611
+        },
+        {
+          "start_sec": 326.472333,
+          "end_sec": 326.972333,
+          "label": "kick",
+          "confidence": 0.729498
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 2,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 5.429864253393673,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 2026,
+      "split": "val",
+      "video_id": "uaEgPwE10pM",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 2,
+      "retained_kick_runs": 0,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 159.473167,
+          "end_sec": 159.973167,
+          "label": "kick",
+          "confidence": 0.845219
+        },
+        {
+          "start_sec": 161.473167,
+          "end_sec": 161.973167,
+          "label": "kick",
+          "confidence": 0.934841
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 2,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 5.333333333333327,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 2026,
+      "split": "test",
+      "video_id": "EFH6m9XeJeY",
+      "confirmed_kick_events": 12,
+      "confirmed_kick_sec": 15.0,
+      "kick_duration_by_operating_prediction": {
+        "background": 1.5,
+        "unknown": 5.0,
+        "kick": 7.25,
+        "block": 1.25
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 4.5,
+        "low_confidence": 0.5
+      },
+      "raw_kick_runs": 18,
+      "retained_kick_runs": 10,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 41.0,
+          "end_sec": 41.5,
+          "label": "kick",
+          "confidence": 0.964924
+        },
+        {
+          "start_sec": 49.0,
+          "end_sec": 49.5,
+          "label": "kick",
+          "confidence": 0.58767
+        },
+        {
+          "start_sec": 66.0,
+          "end_sec": 66.5,
+          "label": "kick",
+          "confidence": 0.998104
+        },
+        {
+          "start_sec": 99.0,
+          "end_sec": 99.5,
+          "label": "kick",
+          "confidence": 0.967189
+        },
+        {
+          "start_sec": 112.0,
+          "end_sec": 112.5,
+          "label": "kick",
+          "confidence": 0.597112
+        },
+        {
+          "start_sec": 119.0,
+          "end_sec": 119.5,
+          "label": "kick",
+          "confidence": 0.999681
+        },
+        {
+          "start_sec": 126.5,
+          "end_sec": 127.0,
+          "label": "kick",
+          "confidence": 0.912388
+        },
+        {
+          "start_sec": 134.0,
+          "end_sec": 134.5,
+          "label": "kick",
+          "confidence": 0.999361
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 4,
+        "false_positives": 6,
+        "false_negatives": 8,
+        "support": 12,
+        "precision": 0.4,
+        "recall": 0.3333333333333333,
+        "f1": 0.3636363636363636,
+        "false_positives_per_minute": 3.1101511879049677,
+        "mean_matched_iou": 0.7619047619047619,
+        "start_mae_sec": 0.1875,
+        "end_mae_sec": 0.1875
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 4,
+        "false_positives": 13,
+        "false_negatives": 8,
+        "support": 12,
+        "precision": 0.23529411764705882,
+        "recall": 0.3333333333333333,
+        "f1": 0.27586206896551724,
+        "false_positives_per_minute": 6.7386609071274295,
+        "mean_matched_iou": 0.7619047619047619,
+        "start_mae_sec": 0.1875,
+        "end_mae_sec": 0.1875
+      }
+    },
+    {
+      "seed": 2026,
+      "split": "test",
+      "video_id": "tM6GrevREyg",
+      "confirmed_kick_events": 5,
+      "confirmed_kick_sec": 4.5,
+      "kick_duration_by_operating_prediction": {
+        "kick": 1.0,
+        "unknown": 3.25,
+        "background": 0.25
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 3.25
+      },
+      "raw_kick_runs": 2,
+      "retained_kick_runs": 1,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 22.5,
+          "end_sec": 23.0,
+          "label": "kick",
+          "confidence": 0.698439
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 4,
+        "support": 5,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 1.0,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.0
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 1,
+        "false_positives": 1,
+        "false_negatives": 4,
+        "support": 5,
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1": 0.28571428571428575,
+        "false_positives_per_minute": 1.4812206037884734,
+        "mean_matched_iou": 1.0,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.0
+      }
+    },
+    {
+      "seed": 2026,
+      "split": "test",
+      "video_id": "vZH6vd6SBrQ",
+      "confirmed_kick_events": 4,
+      "confirmed_kick_sec": 5.0,
+      "kick_duration_by_operating_prediction": {
+        "kick": 3.25,
+        "unknown": 1.25,
+        "background": 0.25,
+        "punch": 0.25
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 1.0,
+        "low_confidence": 0.25
+      },
+      "raw_kick_runs": 19,
+      "retained_kick_runs": 9,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 26.0,
+          "end_sec": 26.5,
+          "label": "kick",
+          "confidence": 0.758254
+        },
+        {
+          "start_sec": 28.5,
+          "end_sec": 29.0,
+          "label": "kick",
+          "confidence": 0.545019
+        },
+        {
+          "start_sec": 32.5,
+          "end_sec": 33.0,
+          "label": "kick",
+          "confidence": 0.994353
+        },
+        {
+          "start_sec": 35.0,
+          "end_sec": 35.5,
+          "label": "kick",
+          "confidence": 0.918319
+        },
+        {
+          "start_sec": 55.5,
+          "end_sec": 56.0,
+          "label": "kick",
+          "confidence": 0.999997
+        },
+        {
+          "start_sec": 68.5,
+          "end_sec": 69.0,
+          "label": "kick",
+          "confidence": 0.992866
+        },
+        {
+          "start_sec": 92.5,
+          "end_sec": 93.0,
+          "label": "kick",
+          "confidence": 0.709371
+        },
+        {
+          "start_sec": 94.5,
+          "end_sec": 95.0,
+          "label": "kick",
+          "confidence": 0.994462
+        },
+        {
+          "start_sec": 109.0,
+          "end_sec": 109.5,
+          "label": "kick",
+          "confidence": 0.997478
+        },
+        {
+          "start_sec": 114.0,
+          "end_sec": 114.5,
+          "label": "kick",
+          "confidence": 0.819512
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 9,
+        "false_negatives": 4,
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 5.3071253071253075,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 19,
+        "false_negatives": 4,
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 11.203931203931203,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "val",
+      "video_id": "SXJOaEgkvlQ",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 2,
+      "retained_kick_runs": 0,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 232.991433,
+          "end_sec": 233.491433,
+          "label": "kick",
+          "confidence": 0.682685
+        },
+        {
+          "start_sec": 239.991433,
+          "end_sec": 240.491433,
+          "label": "kick",
+          "confidence": 0.675275
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 2,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 5.08474576271186,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "val",
+      "video_id": "Xu94CP3hqOg",
+      "confirmed_kick_events": 3,
+      "confirmed_kick_sec": 3.700000000000003,
+      "kick_duration_by_operating_prediction": {
+        "kick": 3.700000000000003
+      },
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 4,
+      "retained_kick_runs": 4,
+      "removed_short_kick_runs": [],
+      "official_kick_events": {
+        "true_positives": 3,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 0.6969696969696967,
+        "start_mae_sec": 0.38333333333333286,
+        "end_mae_sec": 0.18333333333333476
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 3,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 0.6969696969696967,
+        "start_mae_sec": 0.38333333333333286,
+        "end_mae_sec": 0.18333333333333476
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "val",
+      "video_id": "hB5GQRfAvPQ",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 1,
+      "retained_kick_runs": 1,
+      "removed_short_kick_runs": [],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 2.8213166144200628,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 2.8213166144200628,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "val",
+      "video_id": "l8m06qzbQPo",
+      "confirmed_kick_events": 10,
+      "confirmed_kick_sec": 13.799999999999983,
+      "kick_duration_by_operating_prediction": {
+        "kick": 8.493400000000065,
+        "block": 2.2087999999999397,
+        "background": 0.702199999999948,
+        "punch": 0.8934000000000424,
+        "unknown": 1.5
+      },
+      "unknown_reasons_sec": {
+        "low_confidence": 1.0,
+        "pose_quality": 0.5
+      },
+      "raw_kick_runs": 10,
+      "retained_kick_runs": 6,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 210.4978,
+          "end_sec": 210.9978,
+          "label": "kick",
+          "confidence": 0.845217
+        },
+        {
+          "start_sec": 212.4978,
+          "end_sec": 212.9978,
+          "label": "kick",
+          "confidence": 0.999417
+        },
+        {
+          "start_sec": 214.4978,
+          "end_sec": 214.9978,
+          "label": "kick",
+          "confidence": 0.999672
+        },
+        {
+          "start_sec": 220.9978,
+          "end_sec": 221.4978,
+          "label": "kick",
+          "confidence": 1.0
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 6,
+        "false_positives": 0,
+        "false_negatives": 4,
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.7499999999999999,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 0.7741200244200312,
+        "start_mae_sec": 0.0492666666666679,
+        "end_mae_sec": 0.26849999999998886
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 6,
+        "false_positives": 4,
+        "false_negatives": 4,
+        "support": 10,
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "false_positives_per_minute": 15.189873417721536,
+        "mean_matched_iou": 0.7741200244200312,
+        "start_mae_sec": 0.0492666666666679,
+        "end_mae_sec": 0.26849999999998886
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "val",
+      "video_id": "oYFTJE9q79U",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 5,
+      "retained_kick_runs": 1,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 307.972333,
+          "end_sec": 308.472333,
+          "label": "kick",
+          "confidence": 0.637145
+        },
+        {
+          "start_sec": 313.972333,
+          "end_sec": 314.472333,
+          "label": "kick",
+          "confidence": 0.890518
+        },
+        {
+          "start_sec": 319.472333,
+          "end_sec": 319.972333,
+          "label": "kick",
+          "confidence": 0.953729
+        },
+        {
+          "start_sec": 332.972333,
+          "end_sec": 333.472333,
+          "label": "kick",
+          "confidence": 0.595679
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 2.7149321266968367,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 5,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 13.574660633484184,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "val",
+      "video_id": "uaEgPwE10pM",
+      "confirmed_kick_events": 0,
+      "confirmed_kick_sec": 0,
+      "kick_duration_by_operating_prediction": {},
+      "unknown_reasons_sec": {},
+      "raw_kick_runs": 3,
+      "retained_kick_runs": 0,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 159.473167,
+          "end_sec": 159.973167,
+          "label": "kick",
+          "confidence": 0.995382
+        },
+        {
+          "start_sec": 161.473167,
+          "end_sec": 161.973167,
+          "label": "kick",
+          "confidence": 0.946577
+        },
+        {
+          "start_sec": 164.473167,
+          "end_sec": 164.973167,
+          "label": "kick",
+          "confidence": 0.945545
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 0,
+        "false_positives": 3,
+        "false_negatives": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positives_per_minute": 7.99999999999999,
+        "mean_matched_iou": null,
+        "start_mae_sec": null,
+        "end_mae_sec": null
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "test",
+      "video_id": "EFH6m9XeJeY",
+      "confirmed_kick_events": 12,
+      "confirmed_kick_sec": 15.0,
+      "kick_duration_by_operating_prediction": {
+        "background": 1.75,
+        "unknown": 6.0,
+        "kick": 6.5,
+        "block": 0.75
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 4.5,
+        "low_confidence": 1.5
+      },
+      "raw_kick_runs": 21,
+      "retained_kick_runs": 8,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 26.0,
+          "end_sec": 26.5,
+          "label": "kick",
+          "confidence": 0.535178
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 31.5,
+          "label": "kick",
+          "confidence": 0.985796
+        },
+        {
+          "start_sec": 32.5,
+          "end_sec": 33.0,
+          "label": "kick",
+          "confidence": 0.664412
+        },
+        {
+          "start_sec": 42.5,
+          "end_sec": 43.0,
+          "label": "kick",
+          "confidence": 0.560668
+        },
+        {
+          "start_sec": 50.5,
+          "end_sec": 51.0,
+          "label": "kick",
+          "confidence": 0.502194
+        },
+        {
+          "start_sec": 55.5,
+          "end_sec": 56.0,
+          "label": "kick",
+          "confidence": 0.987169
+        },
+        {
+          "start_sec": 66.0,
+          "end_sec": 66.5,
+          "label": "kick",
+          "confidence": 0.995918
+        },
+        {
+          "start_sec": 91.0,
+          "end_sec": 91.5,
+          "label": "kick",
+          "confidence": 0.994336
+        },
+        {
+          "start_sec": 99.0,
+          "end_sec": 99.5,
+          "label": "kick",
+          "confidence": 0.975675
+        },
+        {
+          "start_sec": 112.0,
+          "end_sec": 112.5,
+          "label": "kick",
+          "confidence": 0.929736
+        },
+        {
+          "start_sec": 119.0,
+          "end_sec": 119.5,
+          "label": "kick",
+          "confidence": 0.999967
+        },
+        {
+          "start_sec": 121.0,
+          "end_sec": 121.5,
+          "label": "kick",
+          "confidence": 0.962445
+        },
+        {
+          "start_sec": 134.0,
+          "end_sec": 134.5,
+          "label": "kick",
+          "confidence": 0.9999
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 3,
+        "false_positives": 5,
+        "false_negatives": 9,
+        "support": 12,
+        "precision": 0.375,
+        "recall": 0.25,
+        "f1": 0.3,
+        "false_positives_per_minute": 2.591792656587473,
+        "mean_matched_iou": 0.8380952380952381,
+        "start_mae_sec": 0.16666666666666666,
+        "end_mae_sec": 0.08333333333333333
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 3,
+        "false_positives": 17,
+        "false_negatives": 9,
+        "support": 12,
+        "precision": 0.15,
+        "recall": 0.25,
+        "f1": 0.18749999999999997,
+        "false_positives_per_minute": 8.812095032397409,
+        "mean_matched_iou": 0.8380952380952381,
+        "start_mae_sec": 0.16666666666666666,
+        "end_mae_sec": 0.08333333333333333
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "test",
+      "video_id": "tM6GrevREyg",
+      "confirmed_kick_events": 5,
+      "confirmed_kick_sec": 4.5,
+      "kick_duration_by_operating_prediction": {
+        "kick": 1.0,
+        "unknown": 3.25,
+        "background": 0.25
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 3.25
+      },
+      "raw_kick_runs": 2,
+      "retained_kick_runs": 1,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 24.5,
+          "end_sec": 25.0,
+          "label": "kick",
+          "confidence": 0.915321
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "false_negatives": 4,
+        "support": 5,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "false_positives_per_minute": 0.0,
+        "mean_matched_iou": 1.0,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.0
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 1,
+        "false_positives": 1,
+        "false_negatives": 4,
+        "support": 5,
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1": 0.28571428571428575,
+        "false_positives_per_minute": 1.4812206037884734,
+        "mean_matched_iou": 1.0,
+        "start_mae_sec": 0.0,
+        "end_mae_sec": 0.0
+      }
+    },
+    {
+      "seed": 3407,
+      "split": "test",
+      "video_id": "vZH6vd6SBrQ",
+      "confirmed_kick_events": 4,
+      "confirmed_kick_sec": 5.0,
+      "kick_duration_by_operating_prediction": {
+        "kick": 3.25,
+        "unknown": 1.25,
+        "background": 0.5
+      },
+      "unknown_reasons_sec": {
+        "pose_quality": 1.0,
+        "low_confidence": 0.25
+      },
+      "raw_kick_runs": 20,
+      "retained_kick_runs": 5,
+      "removed_short_kick_runs": [
+        {
+          "start_sec": 26.0,
+          "end_sec": 26.5,
+          "label": "kick",
+          "confidence": 0.505673
+        },
+        {
+          "start_sec": 31.5,
+          "end_sec": 32.0,
+          "label": "kick",
+          "confidence": 0.530582
+        },
+        {
+          "start_sec": 32.5,
+          "end_sec": 33.0,
+          "label": "kick",
+          "confidence": 0.724326
+        },
+        {
+          "start_sec": 39.0,
+          "end_sec": 39.5,
+          "label": "kick",
+          "confidence": 0.967536
+        },
+        {
+          "start_sec": 41.5,
+          "end_sec": 42.0,
+          "label": "kick",
+          "confidence": 0.955852
+        },
+        {
+          "start_sec": 44.5,
+          "end_sec": 45.0,
+          "label": "kick",
+          "confidence": 0.63059
+        },
+        {
+          "start_sec": 47.5,
+          "end_sec": 48.0,
+          "label": "kick",
+          "confidence": 0.627597
+        },
+        {
+          "start_sec": 55.5,
+          "end_sec": 56.0,
+          "label": "kick",
+          "confidence": 0.999946
+        },
+        {
+          "start_sec": 58.5,
+          "end_sec": 59.0,
+          "label": "kick",
+          "confidence": 0.843343
+        },
+        {
+          "start_sec": 68.5,
+          "end_sec": 69.0,
+          "label": "kick",
+          "confidence": 0.920272
+        },
+        {
+          "start_sec": 80.5,
+          "end_sec": 81.0,
+          "label": "kick",
+          "confidence": 0.639556
+        },
+        {
+          "start_sec": 90.5,
+          "end_sec": 91.0,
+          "label": "kick",
+          "confidence": 0.968617
+        },
+        {
+          "start_sec": 91.5,
+          "end_sec": 92.0,
+          "label": "kick",
+          "confidence": 0.679712
+        },
+        {
+          "start_sec": 109.0,
+          "end_sec": 109.5,
+          "label": "kick",
+          "confidence": 0.972368
+        },
+        {
+          "start_sec": 111.0,
+          "end_sec": 111.5,
+          "label": "kick",
+          "confidence": 0.601368
+        }
+      ],
+      "official_kick_events": {
+        "true_positives": 1,
+        "false_positives": 4,
+        "false_negatives": 3,
+        "support": 4,
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.22222222222222224,
+        "false_positives_per_minute": 2.3587223587223587,
+        "mean_matched_iou": 0.7142857142857143,
+        "start_mae_sec": 0.25,
+        "end_mae_sec": 0.25
+      },
+      "no_duration_filter_kick_events": {
+        "true_positives": 1,
+        "false_positives": 19,
+        "false_negatives": 3,
+        "support": 4,
+        "precision": 0.05,
+        "recall": 0.25,
+        "f1": 0.08333333333333334,
+        "false_positives_per_minute": 11.203931203931203,
+        "mean_matched_iou": 0.7142857142857143,
+        "start_mae_sec": 0.25,
+        "end_mae_sec": 0.25
+      }
+    }
+  ],
+  "limitations": [
+    "Leg speed is a pose-derived descriptive proxy, not proof of a visual kick or stationary pose. Original-video review determines label validity.",
+    "Source counts are not unique performer counts. Camera view cannot be inferred reliably from 3D landmark geometry alone.",
+    "Minimum-duration counterfactual is diagnosis of the already used fixed setting, not new threshold selection or held-out performance claim."
+  ],
+  "visual_hold_crosscheck": {
+    "source": "kick_visual_tutorials_a actual 0.1s-grid review; approximate conservative stable-hold boundaries, not automatic pose-speed inference",
+    "video_id": "SScEiYDPZPQ",
+    "hold_ranges": [
+      [
+        676.6,
+        677.8
+      ],
+      [
+        680.3,
+        681.3
+      ],
+      [
+        686.7,
+        687.7
+      ],
+      [
+        690.3,
+        691.2
+      ],
+      [
+        693.6,
+        694.5
+      ],
+      [
+        697.1,
+        698.0
+      ]
+    ],
+    "windows_fully_inside_hold": [
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 677.0,
+        "end_sec": 677.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 4.356502532958984,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 680.5,
+        "end_sec": 681.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 0.551789402961731,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 687.0,
+        "end_sec": 687.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 4.2502522468566895,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 690.5,
+        "end_sec": 691.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 1.6686427593231201,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 694.0,
+        "end_sec": 694.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 1.2146661281585693,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 697.5,
+        "end_sec": 698.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 3.518935441970825,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      }
+    ],
+    "windows_at_least_80pct_hold": [
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 676.5,
+        "end_sec": 677.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 7.571293354034424,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.39999999999997726,
+        "hold_fraction": 0.7999999999999545
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 677.0,
+        "end_sec": 677.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 4.356502532958984,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 680.5,
+        "end_sec": 681.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 0.551789402961731,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 687.0,
+        "end_sec": 687.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 4.2502522468566895,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 690.5,
+        "end_sec": 691.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 1.6686427593231201,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 693.5,
+        "end_sec": 694.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 6.1475677490234375,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.39999999999997726,
+        "hold_fraction": 0.7999999999999545
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 694.0,
+        "end_sec": 694.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 1.2146661281585693,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 697.0,
+        "end_sec": 697.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 3.503347635269165,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.39999999999997726,
+        "hold_fraction": 0.7999999999999545
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 697.5,
+        "end_sec": 698.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 3.518935441970825,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      }
+    ],
+    "overlapping_windows": [
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 676.5,
+        "end_sec": 677.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 7.571293354034424,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.39999999999997726,
+        "hold_fraction": 0.7999999999999545
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 677.0,
+        "end_sec": 677.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 4.356502532958984,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 677.5,
+        "end_sec": 678.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 3.542802095413208,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.2999999999999545,
+        "hold_fraction": 0.599999999999909
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 680.0,
+        "end_sec": 680.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 9.62264347076416,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.20000000000004547,
+        "hold_fraction": 0.40000000000009095
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 680.5,
+        "end_sec": 681.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 0.551789402961731,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 681.0,
+        "end_sec": 681.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 2.32448148727417,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.2999999999999545,
+        "hold_fraction": 0.599999999999909
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 686.5,
+        "end_sec": 687.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 7.440705299377441,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.2999999999999545,
+        "hold_fraction": 0.599999999999909
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 687.0,
+        "end_sec": 687.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 4.2502522468566895,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 687.5,
+        "end_sec": 688.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 6.7370991706848145,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.20000000000004547,
+        "hold_fraction": 0.40000000000009095
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 690.0,
+        "end_sec": 690.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 12.965169906616211,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.20000000000004547,
+        "hold_fraction": 0.40000000000009095
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 690.5,
+        "end_sec": 691.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 1.6686427593231201,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 691.0,
+        "end_sec": 691.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 6.323073863983154,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.20000000000004547,
+        "hold_fraction": 0.40000000000009095
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 693.5,
+        "end_sec": 694.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 6.1475677490234375,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.39999999999997726,
+        "hold_fraction": 0.7999999999999545
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 694.0,
+        "end_sec": 694.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 1.2146661281585693,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 697.0,
+        "end_sec": 697.5,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 3.503347635269165,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.39999999999997726,
+        "hold_fraction": 0.7999999999999545
+      },
+      {
+        "video_id": "SScEiYDPZPQ",
+        "split": "train",
+        "start_sec": 697.5,
+        "end_sec": 698.0,
+        "quality": 1.0,
+        "leg_speed_torso_units_per_sec": 3.518935441970825,
+        "both_ankles_finite_fraction": 1.0,
+        "visually_identified_hold_overlap_sec": 0.5,
+        "hold_fraction": 1.0
+      }
+    ]
+  },
+  "test_pure_window_diagnosis": {
+    "42": {
+      "pure_kick_windows": 34,
+      "pose_valid_windows": 20,
+      "model_predictions_on_pose_valid": {
+        "kick": 18,
+        "punch": 2
+      },
+      "operating_predictions_all_pure": {
+        "unknown": 16,
+        "kick": 18
+      }
+    },
+    "2026": {
+      "pure_kick_windows": 34,
+      "pose_valid_windows": 20,
+      "model_predictions_on_pose_valid": {
+        "kick": 18,
+        "background": 2
+      },
+      "operating_predictions_all_pure": {
+        "unknown": 14,
+        "kick": 18,
+        "background": 2
+      }
+    },
+    "3407": {
+      "pure_kick_windows": 34,
+      "pose_valid_windows": 20,
+      "model_predictions_on_pose_valid": {
+        "kick": 17,
+        "block": 2,
+        "background": 1
+      },
+      "operating_predictions_all_pure": {
+        "unknown": 16,
+        "kick": 17,
+        "background": 1
+      }
+    }
+  },
+  "single_next_candidate_not_executed": {
+    "change": "min_core_joint_fraction 10/12 to 9/12, globally for all classes",
+    "unchanged": [
+      "four torso anchors",
+      "min_visibility .3",
+      "max_gap_sec .15",
+      "min_valid_ratio .9",
+      "labels",
+      "split",
+      "model architecture",
+      "search settings"
+    ],
+    "selection": "only train/validation; compare fixed-time macro-F1, coverage, false positives, all three seeds",
+    "caveat": "Current val kick has only 0.5sec pose rejection. Add independent validation sources with oblique/back views and natural occlusion before selecting a robust quality rule. Existing test has been inspected; no new independent-test claim."
+  }
+}

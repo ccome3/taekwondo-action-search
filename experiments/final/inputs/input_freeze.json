@@ -1,0 +1,250 @@
+{
+  "status": "frozen_before_final_training",
+  "local_date": "2026-12-07",
+  "manifest_sha256": "353dfcde39e08914dc527de6ac99e29da2b2db999894b60e2e5171a7bcf01e69",
+  "annotations_sha256": "79a2f91c38886c5b0afb6c5e003f3d8174d522d6d6c3773ab01707f635495b64",
+  "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
+  "counts": {
+    "train": 17,
+    "val": 7,
+    "test": 3
+  },
+  "annotation_rows": 499,
+  "sources": [
+    {
+      "video_id": "AkXVGkfzoWg",
+      "split": "train",
+      "original_source_id": "AkXVGkfzoWg",
+      "performer_id": "source_AkXVGkfzoWg",
+      "keypoints_path": "data/raw_keypoints/AkXVGkfzoWg.npz",
+      "keypoints_sha256": "e19ba075e3da72a11dadae381a31fde473d8575c186acdefaee0ab3b79d475d6"
+    },
+    {
+      "video_id": "D01r29wCzwI",
+      "split": "train",
+      "original_source_id": "D01r29wCzwI",
+      "performer_id": "source_D01r29wCzwI",
+      "keypoints_path": "data/raw_keypoints_final/D01r29wCzwI.npz",
+      "keypoints_sha256": "b7e503dbbdca31f227d7e33b627fb0dfc66aa45d19fe7050efc322476c76cdba"
+    },
+    {
+      "video_id": "SScEiYDPZPQ",
+      "split": "train",
+      "original_source_id": "SScEiYDPZPQ",
+      "performer_id": "source_SScEiYDPZPQ",
+      "keypoints_path": "data/raw_keypoints/SScEiYDPZPQ.npz",
+      "keypoints_sha256": "f3fd7003dbda366a24a805cca80a55b8873c0baeade555ea953ae915f0f6e332"
+    },
+    {
+      "video_id": "BSUPraGS_vo",
+      "split": "train",
+      "original_source_id": "BSUPraGS_vo",
+      "performer_id": "source_BSUPraGS_vo",
+      "keypoints_path": "data/raw_keypoints/BSUPraGS_vo.npz",
+      "keypoints_sha256": "0e7e239e4b62230981ad83744094d510e4873d8613acf1fa035880a5f81ce2d1"
+    },
+    {
+      "video_id": "Ga4lPtUsjx4",
+      "split": "train",
+      "original_source_id": "Ga4lPtUsjx4",
+      "performer_id": "source_Ga4lPtUsjx4",
+      "keypoints_path": "data/raw_keypoints/Ga4lPtUsjx4.npz",
+      "keypoints_sha256": "f5136877db39092a389ee1ea93e0263d0a4b42d8c0a12d8c39b17eeb20413614"
+    },
+    {
+      "video_id": "AL09XBAL4i8",
+      "split": "train",
+      "original_source_id": "AL09XBAL4i8",
+      "performer_id": "source_AL09XBAL4i8",
+      "keypoints_path": "data/raw_keypoints/AL09XBAL4i8.npz",
+      "keypoints_sha256": "4c0b5d255e709c33c609a751219b4a5466970fb1c7d1e1669b7bd8cb24371fee"
+    },
+    {
+      "video_id": "MUuaQQlZ6CE",
+      "split": "train",
+      "original_source_id": "MUuaQQlZ6CE",
+      "performer_id": "source_MUuaQQlZ6CE",
+      "keypoints_path": "data/raw_keypoints/MUuaQQlZ6CE.npz",
+      "keypoints_sha256": "2496a3ff391bb2d11033ceda012451a70ed4fe1226f4a2198e40af4bf8904a09"
+    },
+    {
+      "video_id": "xsvcW0qtTto",
+      "split": "train",
+      "original_source_id": "xsvcW0qtTto",
+      "performer_id": "source_xsvcW0qtTto",
+      "keypoints_path": "data/raw_keypoints/xsvcW0qtTto.npz",
+      "keypoints_sha256": "b5028766ea40074a1635d8791193792b9debe2be30f0b435da16d732e1bd617d"
+    },
+    {
+      "video_id": "a3DOb25cQRA",
+      "split": "train",
+      "original_source_id": "a3DOb25cQRA",
+      "performer_id": "source_a3DOb25cQRA",
+      "keypoints_path": "data/raw_keypoints/a3DOb25cQRA.npz",
+      "keypoints_sha256": "13782dc961256c4b8a729ffed42ddd65fd266274c2098de45f6be0eec518f3e6"
+    },
+    {
+      "video_id": "FSQrJ5iRZX8",
+      "split": "train",
+      "original_source_id": "FSQrJ5iRZX8",
+      "performer_id": "adrian_byrne",
+      "keypoints_path": "data/raw_keypoints/FSQrJ5iRZX8.npz",
+      "keypoints_sha256": "175d4067ba78bcd8286ab2e3cd02e10c931e76de3a81e3a089c9ec97a5348e5a"
+    },
+    {
+      "video_id": "SXJOaEgkvlQ",
+      "split": "val",
+      "original_source_id": "SXJOaEgkvlQ",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/SXJOaEgkvlQ.npz",
+      "keypoints_sha256": "db2040a9b7d71e0fcf67f86357071b165c098ab857f6be1ce3714888f5903cff"
+    },
+    {
+      "video_id": "oYFTJE9q79U",
+      "split": "val",
+      "original_source_id": "oYFTJE9q79U",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/oYFTJE9q79U.npz",
+      "keypoints_sha256": "1a6450660f093c3ae70197a146db99ebb578b05804036f7a918bf16cfc844c7b"
+    },
+    {
+      "video_id": "l8m06qzbQPo",
+      "split": "val",
+      "original_source_id": "l8m06qzbQPo",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/l8m06qzbQPo.npz",
+      "keypoints_sha256": "71c0f6c46021c6c12da774292f971c54f37b6c08fe40c48917237ab85b6a6e5a"
+    },
+    {
+      "video_id": "pur4QMR9xmg",
+      "split": "val",
+      "original_source_id": "pur4QMR9xmg",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/pur4QMR9xmg.npz",
+      "keypoints_sha256": "12fbe996f0e6927d8e41867aae7df50173b419ec95a124fa650da109c9ebc768"
+    },
+    {
+      "video_id": "uaEgPwE10pM",
+      "split": "val",
+      "original_source_id": "uaEgPwE10pM",
+      "performer_id": "donato_nardizzi",
+      "keypoints_path": "data/raw_keypoints/uaEgPwE10pM.npz",
+      "keypoints_sha256": "af856f0ecbc2317e1683c810dbc9af9b76d26dccda9d462e5eab698d9b19091f"
+    },
+    {
+      "video_id": "vZH6vd6SBrQ",
+      "split": "test",
+      "original_source_id": "vZH6vd6SBrQ",
+      "performer_id": "tks_source_group",
+      "keypoints_path": "data/raw_keypoints/vZH6vd6SBrQ.npz",
+      "keypoints_sha256": "0c45efd43a6386ac29ec2b409fc856e8063b042ad6bbb3f559dda90d1c68b313"
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "split": "test",
+      "original_source_id": "tM6GrevREyg",
+      "performer_id": "tks_source_group",
+      "keypoints_path": "data/raw_keypoints/tM6GrevREyg.npz",
+      "keypoints_sha256": "b84b2ae0f7ee05c4c54b11589a16fd2b991df2210f1d31077824950c7f5c0a20"
+    },
+    {
+      "video_id": "EFH6m9XeJeY",
+      "split": "test",
+      "original_source_id": "EFH6m9XeJeY",
+      "performer_id": "tks_source_group",
+      "keypoints_path": "data/raw_keypoints/EFH6m9XeJeY.npz",
+      "keypoints_sha256": "4c32b129ec2d92bd7ae22c436e99f81378bf27c90c3548d39f4b8edeb99df248"
+    },
+    {
+      "video_id": "MKWo4UBD02A",
+      "split": "train",
+      "original_source_id": "MKWo4UBD02A",
+      "performer_id": "sourcegroup_UC4KgiaUdw_hRmUMRaaDgdoA",
+      "keypoints_path": "data/raw_keypoints/MKWo4UBD02A.npz",
+      "keypoints_sha256": "526c4ad841908c3054e3e374cad6250c189af664a5804496f29f31bb47a8d938"
+    },
+    {
+      "video_id": "4blW8fL7LQ0",
+      "split": "train",
+      "original_source_id": "4blW8fL7LQ0",
+      "performer_id": "sourcegroup_UCcfY0FJmJwrxxnZvgVTZQXA",
+      "keypoints_path": "data/raw_keypoints/4blW8fL7LQ0.npz",
+      "keypoints_sha256": "dcd35bef1519b5755bd035149cce8d36ff98f8c8f130eca2c1f44811a6c77877"
+    },
+    {
+      "video_id": "DvumeUtIyUA",
+      "split": "train",
+      "original_source_id": "DvumeUtIyUA",
+      "performer_id": "sourcegroup_UCX-L4HrfTkNYJFtw4jfwkfQ",
+      "keypoints_path": "data/raw_keypoints/DvumeUtIyUA.npz",
+      "keypoints_sha256": "989fcb988ad1a480f57eab133175c2a67d225529f5407b8f90bd27afb59e2cd3"
+    },
+    {
+      "video_id": "OF-J9fF6Acs",
+      "split": "train",
+      "original_source_id": "OF-J9fF6Acs",
+      "performer_id": "sourcegroup_UCKUztsY0h0cT5SBVhxiRopw",
+      "keypoints_path": "data/raw_keypoints/OF-J9fF6Acs.npz",
+      "keypoints_sha256": "676c54e76f3529d1c7a68d97d91685dea29f93c99b04c06e7566ccacd066fd17"
+    },
+    {
+      "video_id": "hB5GQRfAvPQ",
+      "split": "val",
+      "original_source_id": "hB5GQRfAvPQ",
+      "performer_id": "sourcegroup_UC-W3xn1GHscMJOyvHEMCpqA",
+      "keypoints_path": "data/raw_keypoints/hB5GQRfAvPQ.npz",
+      "keypoints_sha256": "73fb9a3dbc6450866347eaa919f5324b8b30f18593b5474a8a1019543627cd20"
+    },
+    {
+      "video_id": "Xu94CP3hqOg",
+      "split": "val",
+      "original_source_id": "Xu94CP3hqOg",
+      "performer_id": "sourcegroup_UCYmSl8EhUMNK4Ds-kk2QCWQ",
+      "keypoints_path": "data/raw_keypoints/Xu94CP3hqOg.npz",
+      "keypoints_sha256": "53818d8547eb45af4388391feeed7955be8fd08632d99e835911367203f66843"
+    },
+    {
+      "video_id": "WvnQmtjBmo8",
+      "split": "train",
+      "original_source_id": "WvnQmtjBmo8",
+      "performer_id": "budokai_academy_series_2017",
+      "keypoints_path": "data/raw_keypoints/WvnQmtjBmo8.npz",
+      "keypoints_sha256": "9cd19dddcf3e418ad0dbd47aa153aef0cfac17240d042bce304d65afb9690290"
+    },
+    {
+      "video_id": "u_-gfpYK5NQ",
+      "split": "train",
+      "original_source_id": "u_-gfpYK5NQ",
+      "performer_id": "budokai_academy_series_2017",
+      "keypoints_path": "data/raw_keypoints/u_-gfpYK5NQ.npz",
+      "keypoints_sha256": "f1ab7272d16b6c2507960e40fd9d0cd61823d2eb8c2f929cb8b201702f285979"
+    },
+    {
+      "video_id": "FggbmUaZlkA",
+      "split": "train",
+      "original_source_id": "FggbmUaZlkA",
+      "performer_id": "budokai_academy_series_2017",
+      "keypoints_path": "data/raw_keypoints/FggbmUaZlkA.npz",
+      "keypoints_sha256": "c6807f023c6993a0a11df33fc9fb1ba05079b059542139d3afc4d14a425c8c77"
+    }
+  ],
+  "excluded_additional": {
+    "0Vaufwa_PRA": "Foreground foot/toes cross lower frame border. Retained as reviewed quality example, excluded from core full-body data.",
+    "Psnh8ok9oMc": "Most clip is staged chamber/hold; only partial final extension, cropped recovery and no landing. Excluded from full-action core."
+  },
+  "label_revision": "D01 long paused demonstration/knee-lift labels replaced by two actual complete normal-speed front kicks. 4bl last two wide-stance/cropped-foot repetitions marked uncertain. Pilot original labels/runs unchanged.",
+  "test_labels_unchanged": true,
+  "source_annotation_sha256": {
+    "block_segments.csv": "4a9c0accb1333cc85fd8403d44237177cbc75ab105a3ee7f72f488710fb80002",
+    "kick_segments.csv": "082b82bd2f2c4bc2903bb77c389a458fa67c81abf1c51440568573fdd915959e",
+    "punch_segments.csv": "d7b7d23a2a14b74b1e3d044c294c828daadc0a042c3b75386f9e749523808754",
+    "additional_blocks_segments.csv": "6185d597aba5263d82937374a345d76ea3e898968be666d93d6a0d77edd364d7",
+    "additional_punch_kick_segments.csv": "cbd0fad563b7dfb654163c4e7a86f4124f393fd7ba01d0ef8d08fdf1482812c6",
+    "additional_form1_segments.csv": "c43100b6a92a6cc23c3a90191f229bc4a97bb6585bb6a31506d9f09d9086c0b1",
+    "additional_form2_segments.csv": "905049c8b31c3545db1cb83a6a7c12af7899a424164d69530700b70b804165c3",
+    "additional_form3_segments.csv": "2abf0546c5970d2fea46d82adf10d8fb173aea6eb46b57378c2d504c8dd3c907",
+    "test_segments.csv": "73268580da6e1d462796230e6301b8392e58f313f295e223f753b7939ec3c7a0",
+    "kick_hold_revised.csv": "0735c0f29c0770c43f3febf13a69ce4d0c4ad91c20814c242712422468c36318"
+  },
+  "test_evaluated": false
+}

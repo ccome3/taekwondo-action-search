@@ -1,0 +1,378 @@
+video_id,start_sec,end_sec,label,status,notes
+4blW8fL7LQ0,0,0.4,block,uncertain,Video begins in held ending posture; previous execution is outside the file.
+4blW8fL7LQ0,0.45,1.65,block,confirmed,"Low-block repetition 1: visible stepping/turning preparation and downward arm action, then immediate settle; 0.25s review. Foreground primary performer remains unobstructed; background students present."
+4blW8fL7LQ0,2.4,3.5,block,confirmed,"Low-block repetition 2: visible stepping/turning preparation and downward arm action, then immediate settle; 0.25s review. Foreground primary performer remains unobstructed; background students present."
+4blW8fL7LQ0,4.15,5.1,block,confirmed,"Low-block repetition 3: visible stepping/turning preparation and downward arm action, then immediate settle; 0.25s review. Foreground primary performer remains unobstructed; background students present."
+4blW8fL7LQ0,5.9,6.9,block,confirmed,"Low-block repetition 4: visible stepping/turning preparation and downward arm action, then immediate settle; 0.25s review. Foreground primary performer remains unobstructed; background students present."
+4blW8fL7LQ0,7.45,8.5,block,uncertain,"Low-block repetition 5: visible stepping/turning preparation and downward arm action, then immediate settle; 0.25s review. Foreground primary performer remains unobstructed; background students present. Root full-resolution pose QC: later wide stance brings outer foot/toes to right edge; retain first four complete repetitions only for core."
+4blW8fL7LQ0,9.15,10.25,block,uncertain,"Low-block repetition 6: visible stepping/turning preparation and downward arm action, then immediate settle; 0.25s review. Foreground primary performer remains unobstructed; background students present. Root full-resolution pose QC: later wide stance brings outer foot/toes to right edge; retain first four complete repetitions only for core."
+AL09XBAL4i8,164.2,165.7,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,165.9,167.2,background,confirmed,Stationary guard between kicks.
+AL09XBAL4i8,167.4,169.0,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,169.9,170.8,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,170.9,171.4,background,uncertain,Visual transition or cropped closing explanation; excluded from supervised labels.
+AL09XBAL4i8,171.5,172.8,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,173.7,175.1,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,176.0,177.5,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,178.2,179.6,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,179.8,180.8,background,uncertain,Visual transition or cropped closing explanation; excluded from supervised labels.
+AL09XBAL4i8,181.0,182.8,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,183.6,185.1,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,185.2,185.8,background,confirmed,Stationary guard between kicks.
+AL09XBAL4i8,186.0,187.5,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,188.4,189.9,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,190.8,192.2,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,192.3,193.6,background,confirmed,Stationary guard between kicks.
+AL09XBAL4i8,193.8,194.8,kick,confirmed,Front-kick repetition; frontal/three-quarter/profile view; transitions excluded. A fixed training dummy is partly visible at the edge in the first shot.
+AL09XBAL4i8,194.9,197.0,background,uncertain,Visual transition or cropped closing explanation; excluded from supervised labels.
+AkXVGkfzoWg,10,22.8,background,confirmed,Single full-body speaker; neutral stance and small explanatory hand gestures; inspected overview and 2s grid.
+AkXVGkfzoWg,23.3,35,block,uncertain,Long static preparatory arm position during explanation; not included as active execution.
+AkXVGkfzoWg,35,44.5,block,uncertain,Open-hand partial mechanics and long holds; unclear complete execution boundaries.
+AkXVGkfzoWg,46,49.5,block,confirmed,Slow inward-block arm-path demonstration; other arm held as reference; 0.5s visual review.
+AkXVGkfzoWg,49.5,53.5,block,uncertain,Held demonstration pose during explanation.
+AkXVGkfzoWg,53.5,58.5,block,uncertain,"Reorientation while holding a block; little distinct execution, excluded from training."
+AkXVGkfzoWg,59,61,background,confirmed,Returns to neutral and speaks; no target action.
+AkXVGkfzoWg,61.5,67.5,block,confirmed,"Slow inward-block setup, inward forearm action and immediate settle; full body, changing facing direction."
+AkXVGkfzoWg,68,69.2,background,confirmed,Neutral reset between demonstrations.
+AkXVGkfzoWg,69.5,71.5,block,confirmed,Visible outward preparation followed by inward forearm block.
+AkXVGkfzoWg,71.5,82,block,uncertain,Static end position and explanation; not a repeated active block.
+AkXVGkfzoWg,82.5,88,block,uncertain,Turns sideways while explaining hand position; action boundary ambiguous.
+AkXVGkfzoWg,88.5,92.5,block,confirmed,Cross-arm preparation followed by inward-block position; full-body frontal demonstration.
+AkXVGkfzoWg,92.5,99,block,uncertain,Long static block pose during explanation.
+BSUPraGS_vo,493.0,494.4,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,496.0,497.6,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,499.0,500.4,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,501.0,518.6,background,confirmed,Standing explanation and gestures between kicks; inspected at 0.5 s spacing.
+BSUPraGS_vo,519.0,520.5,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,522.0,523.5,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,528.0,529.7,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,530.0,536.2,background,confirmed,Standing explanation and gestures between kicks; inspected at 0.5 s spacing.
+BSUPraGS_vo,536.5,538.2,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,541.0,542.8,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,544.4,546.0,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,547.5,549.1,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,551.5,553.0,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,554.4,556.0,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+BSUPraGS_vo,557.4,559.0,kick,confirmed,Individual front-kick repetition with brief preparation and recovery; full body; frontal or side view.
+D01r29wCzwI,32,38.8,background,confirmed,Standing explanation/guard without a demonstrated target action.
+D01r29wCzwI,39.2,51.5,kick,uncertain,"Policy audit: staged front-kick explanation with prolonged chamber (approximately 39.8-45.4), extension hold (46.0-48.7), and re-chamber hold (49.0-50.8). Excluded as a continuous active kick; 0.25s actual-frame review."
+D01r29wCzwI,54.3,56.4,kick,uncertain,Policy audit: knee chamber and lowering only; no foot extension visible even at 0.1s review from 54.6 to 55.7. Original confirmed kick label withdrawn.
+D01r29wCzwI,57,64.9,background,confirmed,Standing explanation/guard without a demonstrated target action.
+D01r29wCzwI,65.3,74.5,kick,uncertain,"Policy audit: staged side-view front kick with prolonged chamber (about 65.8-67.8), extended-leg hold (68.5-71.2), re-chamber hold (71.6-73.8). Excluded as continuous active kick; 0.25s review."
+D01r29wCzwI,75.7,77.3,kick,uncertain,"Policy audit confirms knee chamber and lowering, without visible forward extension at 0.1s sampling from 75.6 to 77.3; excluded."
+D01r29wCzwI,77.4,79.0,background,confirmed,Standing explanation/guard without a demonstrated target action.
+D01r29wCzwI,79.2,80,background,uncertain,Camera cut to two people with a target pad; excluded from single-person core.
+D01r29wCzwI,296,297.5,background,confirmed,Full-body stance/guard and explanatory transition; reviewed at 0.25s.
+D01r29wCzwI,297.55,298.6,kick,confirmed,"Normal-speed complete front snap kick: chamber, clear forward/upward extension at 298.0s and return to floor; full-body frontal view; 0.1s manual review, approximate boundary precision +/-0.1s."
+D01r29wCzwI,298.7,303.8,background,confirmed,"Full-body guard, reset and explanation after kick; no further target action in 0.25s review."
+D01r29wCzwI,312.0,313.1,background,confirmed,Single full-body side-view guard before kick; 0.25s review.
+D01r29wCzwI,313.2,314.7,kick,confirmed,"Normal-speed complete front snap kick: knee chamber, clear forward extension at 313.6s, re-chamber and lowering; side view; 0.1s manual review, approximate boundary precision +/-0.1s."
+D01r29wCzwI,314.8,318.1,background,confirmed,"Returns to guard, turns and explains; reviewed at 0.25s."
+D01r29wCzwI,318.2,322.0,kick,uncertain,Additional slow teaching example holds chamber and extended position with explanation; excluded under the same held-pose policy.
+DvumeUtIyUA,0.0,0.8,punch,uncertain,Clip begins in held punch end pose; no visible initiating execution before0.8s.
+DvumeUtIyUA,0.8,2.7,punch,confirmed,Single full-body performer; two alternating body punches including immediate preparation and brief inter-repetition end pose; actual0.1s frames verified.
+DvumeUtIyUA,2.7,5.0,punch,uncertain,Prolonged unchanged punch end pose; excluded from active-motion training. User scope stops at opening5s; no later phase adopted.
+FSQrJ5iRZX8,90.0,97.9,background,confirmed,Standing explanation and stepping into sitting stance; before punching.
+FSQrJ5iRZX8,97.9,99.2,punch,confirmed,Front full body; initial forward punch; stops before prolonged held pose.
+FSQrJ5iRZX8,99.2,107.2,punch,uncertain,Prolonged static punch end pose during instruction; excluded.
+FSQrJ5iRZX8,107.2,108.8,punch,confirmed,Front full body; opposite punch and recovery before turning.
+FSQrJ5iRZX8,125.8,130.6,background,confirmed,Front full body; explaining and resetting stance.
+FSQrJ5iRZX8,130.6,139.9,punch,confirmed,Front full body; repeated alternating middle punches.
+FSQrJ5iRZX8,140.0,142.0,background,confirmed,Returns to narrow ready stance.
+FggbmUaZlkA,0,0.25,background,uncertain,Opening black/fade/title boundary not admitted.
+FggbmUaZlkA,0.25,5.35,background,confirmed,Single full-body performer; ready stance before first action.
+FggbmUaZlkA,5.35,6.25,block,confirmed,Turn left low block; rear-to-side view. Long final-pose hold excluded.
+FggbmUaZlkA,6.25,10.85,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,10.85,12.2,kick,confirmed,"Side view front kick; clear knee chamber, high extension at11.5s and recovery."
+FggbmUaZlkA,12.2,12.95,punch,confirmed,Two successive forward punches while finishing step after front kick. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,12.95,17.35,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,17.35,18.55,block,confirmed,Turn right low block; side view. Long final-pose hold excluded.
+FggbmUaZlkA,18.55,23.15,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,23.15,24.65,kick,confirmed,Side view front kick; clear extension at23.9s and recovery.
+FggbmUaZlkA,24.65,25.4,punch,confirmed,Two successive forward punches while finishing step after front kick. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,25.4,30.1,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,30.1,41.85,background,confirmed,Two knife-hand neck strikes and their visible non-target held poses; open-hand striking is outside block/kick/fist-punch classes.
+FggbmUaZlkA,41.85,42.8,block,confirmed,Turn and single knife-hand outward block; distinct from earlier neck strikes. Long final-pose hold excluded.
+FggbmUaZlkA,42.8,47.25,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,47.25,47.9,punch,confirmed,Reverse punch following knife-hand block. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,47.9,52.65,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,52.65,53.8,block,confirmed,Turn and single knife-hand outward block. Long final-pose hold excluded.
+FggbmUaZlkA,53.8,58.2,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,58.2,58.95,punch,confirmed,Reverse punch following knife-hand block. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,58.95,63.7,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,63.7,64.65,block,confirmed,Turn left inward block; back view with visible chamber and arm sweep. Long final-pose hold excluded.
+FggbmUaZlkA,64.65,69.75,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,69.75,70.65,block,confirmed,Step-forward inward block; back view. Long final-pose hold excluded.
+FggbmUaZlkA,70.65,75.65,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,75.65,76.7,block,confirmed,Turn into low block; front/side view. Long final-pose hold excluded.
+FggbmUaZlkA,76.7,81.5,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,81.5,82.95,kick,confirmed,Side view front kick; extension at82.2s and recovery.
+FggbmUaZlkA,82.95,83.6,punch,confirmed,Two successive forward punches while finishing step after front kick. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,83.6,88.6,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,88.6,89.85,block,confirmed,Turn into low block; front/side view. Long final-pose hold excluded.
+FggbmUaZlkA,89.85,94.4,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,94.4,95.8,kick,confirmed,Side view front kick; extension at95.1s and recovery.
+FggbmUaZlkA,95.8,96.5,punch,confirmed,Two successive forward punches while finishing step after front kick. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,96.5,101.4,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,101.4,102.35,block,confirmed,Turn left low block before separate short punch. Long final-pose hold excluded.
+FggbmUaZlkA,102.35,102.7,punch,confirmed,Short forward punch after low block; front view. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,102.7,107.45,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,107.45,108.35,block,confirmed,Step-forward low block before separate short punch. Long final-pose hold excluded.
+FggbmUaZlkA,108.35,108.8,punch,confirmed,Short forward punch after low block; front view. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,108.8,113.55,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,113.55,114.4,kick,confirmed,Front view front kick; extension at114.1s; following simultaneous arm chamber/recovery excluded.
+FggbmUaZlkA,114.4,114.8,background,uncertain,"Kick recovery and low-block preparation overlap; ambiguous single class, excluded."
+FggbmUaZlkA,114.8,115.15,block,confirmed,Short low-block execution after kick recovery/overlap interval. Long final-pose hold excluded.
+FggbmUaZlkA,115.15,115.55,punch,confirmed,Short forward punch after kick and low block; front view. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,115.55,120.1,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,120.1,120.95,kick,confirmed,Front view front kick; extension at120.6s; following simultaneous arm chamber/recovery excluded.
+FggbmUaZlkA,120.95,121.3,background,uncertain,"Kick recovery and low-block preparation overlap; ambiguous single class, excluded."
+FggbmUaZlkA,121.3,121.7,block,confirmed,Short low-block execution after kick recovery/overlap interval. Long final-pose hold excluded.
+FggbmUaZlkA,121.7,122.05,punch,confirmed,Short forward punch after kick and low block; front view. Long final-pose hold excluded; no interval length inflation.
+FggbmUaZlkA,122.05,128.15,background,uncertain,Long held target end pose / edited pause; excluded rather than extending active action.
+FggbmUaZlkA,128.15,134.75,background,confirmed,Returns to ready stance and bows; no target action.
+FggbmUaZlkA,134.75,134.9348,background,uncertain,Closing fade/outro excluded.
+Ga4lPtUsjx4,350.0,352.8,background,uncertain,"Title, transition effect, or multi-person montage; not supervised background."
+Ga4lPtUsjx4,353.0,355.3,background,confirmed,Standing ready/explanation between demonstrations; no target action in inspected 0.5 s samples.
+Ga4lPtUsjx4,355.5,358.0,kick,uncertain,Kick is identifiable but jumping partly crops the head; excluded from full-body core training.
+Ga4lPtUsjx4,360.2,360.8,background,uncertain,"Title, transition effect, or multi-person montage; not supervised background."
+Ga4lPtUsjx4,361.0,363.8,background,confirmed,Standing ready/explanation between demonstrations; no target action in inspected 0.5 s samples.
+Ga4lPtUsjx4,364.0,366.9,kick,uncertain,Kick is identifiable but jumping partly crops the head; excluded from full-body core training.
+Ga4lPtUsjx4,367.7,368.3,background,uncertain,"Title, transition effect, or multi-person montage; not supervised background."
+Ga4lPtUsjx4,369.1,370.8,kick,confirmed,Front-kick/bag demonstration; visible full-body segment retained; edited shot gaps are left unlabeled.
+Ga4lPtUsjx4,371.8,372.3,background,uncertain,"Title, transition effect, or multi-person montage; not supervised background."
+Ga4lPtUsjx4,372.5,374.6,background,confirmed,Standing ready/explanation between demonstrations; no target action in inspected 0.5 s samples.
+Ga4lPtUsjx4,374.8,376.5,kick,confirmed,Front-kick/bag demonstration; visible full-body segment retained; edited shot gaps are left unlabeled.
+Ga4lPtUsjx4,378.5,380.5,background,confirmed,Standing ready/explanation between demonstrations; no target action in inspected 0.5 s samples.
+Ga4lPtUsjx4,380.7,382.1,kick,confirmed,Front-kick/bag demonstration; visible full-body segment retained; edited shot gaps are left unlabeled.
+Ga4lPtUsjx4,383.7,385.1,kick,confirmed,Front-kick/bag demonstration; visible full-body segment retained; edited shot gaps are left unlabeled.
+Ga4lPtUsjx4,386.0,389.2,kick,uncertain,Kick is identifiable but jumping partly crops the head; excluded from full-body core training.
+Ga4lPtUsjx4,389.3,389.8,background,uncertain,"Title, transition effect, or multi-person montage; not supervised background."
+Ga4lPtUsjx4,389.9,392.6,kick,uncertain,Kick is identifiable but jumping partly crops the head; excluded from full-body core training.
+Ga4lPtUsjx4,392.8,397.7,background,uncertain,"Title, transition effect, or multi-person montage; not supervised background."
+Ga4lPtUsjx4,399.4,401.3,kick,confirmed,Front-kick/bag demonstration; visible full-body segment retained; edited shot gaps are left unlabeled.
+Ga4lPtUsjx4,405.7,407.7,kick,confirmed,Front-kick/bag demonstration; visible full-body segment retained; edited shot gaps are left unlabeled.
+Ga4lPtUsjx4,409.6,412.4,background,confirmed,Standing ready/explanation between demonstrations; no target action in inspected 0.5 s samples.
+Ga4lPtUsjx4,412.6,414.7,kick,confirmed,Front-kick/bag demonstration; visible full-body segment retained; edited shot gaps are left unlabeled.
+Ga4lPtUsjx4,416.9,418.0,background,uncertain,"Title, transition effect, or multi-person montage; not supervised background."
+MKWo4UBD02A,0,8.25,background,confirmed,Attention and general ready stance only; actual first low-block action begins after 8.3s. Native-frame crop reviewed at 0.25s.
+MKWo4UBD02A,8.35,9.6,block,confirmed,"First low-block repetition, cross-shoulder preparation and downward forearm execution; 0.1s native-frame review; excludes subsequent held end pose."
+MKWo4UBD02A,10.1,11.35,block,confirmed,Second low-block repetition on opposite side; preparation and downward execution. Middle-block demonstration begins about 11.9s and is deliberately not annotated per requested first-technique scope.
+MUuaQQlZ6CE,123.2,126.8,block,confirmed,Front full body; low block chamber-sweep-recovery.
+MUuaQQlZ6CE,132.3,137.8,block,confirmed,Front full body; repeated middle inward block; short demonstration holds included.
+MUuaQQlZ6CE,140.1,145.4,block,confirmed,Front full body; high block preparation and alternating execution.
+MUuaQQlZ6CE,145.4,150.6,block,uncertain,Long held high-block pose and transition; excluded from confirmed action training.
+MUuaQQlZ6CE,150.6,166.2,punch,confirmed,Front full body; counted alternating middle-punch drill with brief end-pose holds.
+MUuaQQlZ6CE,166.4,175.0,background,confirmed,Returns to ready stance; bow and standing; no target action.
+OF-J9fF6Acs,0.0,4.75,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. white uniform, first reviewed take"
+OF-J9fF6Acs,4.75,6.25,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. white uniform, first reviewed take; actual0.25s frames."
+OF-J9fF6Acs,6.25,7.25,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. white uniform, first reviewed take"
+OF-J9fF6Acs,7.25,8.5,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. white uniform, first reviewed take; actual0.25s frames."
+OF-J9fF6Acs,8.5,9.75,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. white uniform, first reviewed take"
+OF-J9fF6Acs,9.75,11.0,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. white uniform, first reviewed take; actual0.25s frames."
+OF-J9fF6Acs,11.0,12.0,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. white uniform, first reviewed take"
+OF-J9fF6Acs,12.0,13.5,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. white uniform, first reviewed take; actual0.25s frames."
+OF-J9fF6Acs,13.5,14.25,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. white uniform, first reviewed take"
+OF-J9fF6Acs,14.25,15.75,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. white uniform, first reviewed take; actual0.25s frames."
+OF-J9fF6Acs,15.75,20.0,punch,uncertain,"Held end pose or incomplete next movement; omitted from active-motion training. white uniform, first reviewed take"
+OF-J9fF6Acs,43.0,45.0,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. red trousers, middle reviewed take"
+OF-J9fF6Acs,45.0,46.25,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. red trousers, middle reviewed take; actual0.25s frames."
+OF-J9fF6Acs,46.25,46.75,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. red trousers, middle reviewed take"
+OF-J9fF6Acs,46.75,48.25,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. red trousers, middle reviewed take; actual0.25s frames."
+OF-J9fF6Acs,48.25,48.75,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. red trousers, middle reviewed take"
+OF-J9fF6Acs,48.75,50.25,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. red trousers, middle reviewed take; actual0.25s frames."
+OF-J9fF6Acs,50.25,50.75,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. red trousers, middle reviewed take"
+OF-J9fF6Acs,50.75,52.25,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. red trousers, middle reviewed take; actual0.25s frames."
+OF-J9fF6Acs,52.25,52.5,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. red trousers, middle reviewed take"
+OF-J9fF6Acs,52.5,54.0,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. red trousers, middle reviewed take; actual0.25s frames."
+OF-J9fF6Acs,54.0,55.0,punch,uncertain,"Held end pose or incomplete next movement; omitted from active-motion training. red trousers, middle reviewed take"
+OF-J9fF6Acs,99.0,100.25,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. black/orange top with grey trousers, final reviewed take; actual0.25s frames."
+OF-J9fF6Acs,100.25,101.0,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. black/orange top with grey trousers, final reviewed take"
+OF-J9fF6Acs,101.0,102.5,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. black/orange top with grey trousers, final reviewed take; actual0.25s frames."
+OF-J9fF6Acs,102.5,103.0,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. black/orange top with grey trousers, final reviewed take"
+OF-J9fF6Acs,103.0,104.5,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. black/orange top with grey trousers, final reviewed take; actual0.25s frames."
+OF-J9fF6Acs,104.5,105.0,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. black/orange top with grey trousers, final reviewed take"
+OF-J9fF6Acs,105.0,106.5,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. black/orange top with grey trousers, final reviewed take; actual0.25s frames."
+OF-J9fF6Acs,106.5,107.0,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. black/orange top with grey trousers, final reviewed take"
+OF-J9fF6Acs,107.0,108.5,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. black/orange top with grey trousers, final reviewed take; actual0.25s frames."
+OF-J9fF6Acs,108.5,108.75,punch,uncertain,"Held target-contact/end pose or incomplete boundary movement, not continuous active punching; no background label asserted. black/orange top with grey trousers, final reviewed take"
+OF-J9fF6Acs,108.75,110.0,punch,confirmed,"Central dominant performer turns/steps and extends a closed fist straight toward the side target; immediate preparation and brief endpoint included. Seated observers remain behind; head and feet visible. black/orange top with grey trousers, final reviewed take; actual0.25s frames."
+SScEiYDPZPQ,670.8,674.5,kick,uncertain,Knee chamber is held; rapid extension not resolved in 0.5 s grid. Other repetitions provide confirmed full kicks.
+SScEiYDPZPQ,676.1,678.6,kick,confirmed,Front kick followed by deliberate raised-knee hold and foot recovery; profile views; captions overlap feet slightly.
+SScEiYDPZPQ,679.8,682.0,kick,confirmed,Front kick followed by deliberate raised-knee hold and foot recovery; profile views; captions overlap feet slightly.
+SScEiYDPZPQ,682.3,685.9,background,confirmed,Turning/resetting or standing explanation; no target action in reviewed frames.
+SScEiYDPZPQ,686.2,688.6,kick,confirmed,Front kick followed by deliberate raised-knee hold and foot recovery; profile views; captions overlap feet slightly.
+SScEiYDPZPQ,689.8,691.8,kick,confirmed,Front kick followed by deliberate raised-knee hold and foot recovery; profile views; captions overlap feet slightly.
+SScEiYDPZPQ,693.2,695.3,kick,confirmed,Front kick followed by deliberate raised-knee hold and foot recovery; profile views; captions overlap feet slightly.
+SScEiYDPZPQ,696.5,698.5,kick,confirmed,Front kick followed by deliberate raised-knee hold and foot recovery; profile views; captions overlap feet slightly.
+SScEiYDPZPQ,700,714.8,background,confirmed,Turning/resetting or standing explanation; no target action in reviewed frames.
+SXJOaEgkvlQ,227,229.3,block,confirmed,"Counted low-block repetition 1: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,229.8,232.3,block,confirmed,"Counted low-block repetition 2: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,232.7,235.1,block,confirmed,"Counted low-block repetition 3: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,235.7,238.2,block,confirmed,"Counted low-block repetition 4: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,238.7,240.8,block,confirmed,"Counted low-block repetition 5: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,241.2,243.6,block,confirmed,"Counted low-block repetition 6: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,244,246.6,block,confirmed,"Counted low-block repetition 7: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,247.1,249.4,block,confirmed,"Counted low-block repetition 8: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,249.8,252.2,block,confirmed,"Counted low-block repetition 9: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+SXJOaEgkvlQ,252.9,255.0,block,confirmed,"Counted low-block repetition 10: preparation, execution and return; 0.5s visual sampling (last event 0.25s); boundary precision approximately +/-0.25s."
+WvnQmtjBmo8,0,0.2,background,uncertain,Opening fade; excluded.
+WvnQmtjBmo8,0.2,5.8,background,confirmed,Attention and ready-stance preparation; no target block/kick/punch.
+WvnQmtjBmo8,5.8,7.1,block,confirmed,Low block with left turn; visible chamber and downward sweep.
+WvnQmtjBmo8,7.1,11.4,block,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,11.4,12.8,punch,confirmed,Advancing middle punch; full-body profile/three-quarter view.
+WvnQmtjBmo8,12.8,17.4,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,17.4,18.9,block,confirmed,"Turn-around low block; preparation, sweep and settling."
+WvnQmtjBmo8,18.9,23.4,block,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,23.4,24.9,punch,confirmed,Advancing middle punch; opposite lateral direction.
+WvnQmtjBmo8,24.9,29.4,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,29.4,30.6,block,confirmed,Rear-facing low block; crossing preparation and low blocking arm visible.
+WvnQmtjBmo8,30.6,31.2,punch,uncertain,"Rear-facing punch immediately after low block; active hand is largely hidden by torso, so not confirmed from caption alone."
+WvnQmtjBmo8,31.2,36.2,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,36.2,37.5,block,confirmed,Turn and step into inward middle block; arm sweep visible.
+WvnQmtjBmo8,37.5,42.2,block,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,42.2,43.5,punch,confirmed,Advancing middle punch; three-quarter rear view with lateral extended fist visible.
+WvnQmtjBmo8,43.5,48.3,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,48.3,49.9,block,confirmed,Turn-around inward middle block; full arm sweep visible.
+WvnQmtjBmo8,49.9,54.5,block,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,54.5,55.8,punch,confirmed,Advancing middle punch; profile to three-quarter back view.
+WvnQmtjBmo8,55.8,60.5,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,60.5,61.7,block,confirmed,Rear-facing low block; visible chamber and right-side downward sweep.
+WvnQmtjBmo8,61.7,62.3,punch,uncertain,Rear-facing punch immediately after low block; active hand is largely hidden by torso.
+WvnQmtjBmo8,62.3,67.2,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,67.2,68.4,block,confirmed,Turn and high block; blocking forearm clearly rises above head.
+WvnQmtjBmo8,68.4,73.0,block,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,73.0,74.1,kick,confirmed,"Front-kick preparation, extension and initial retraction. Later recovery overlaps punch preparation and is excluded."
+WvnQmtjBmo8,74.1,74.7,background,uncertain,Kick recovery overlaps the next punch preparation; no forced single label.
+WvnQmtjBmo8,74.7,75.1,punch,confirmed,"Unambiguous final punch execution after kick landing; only the non-overlap tail is labeled, not a full isolated punch event."
+WvnQmtjBmo8,75.1,79.8,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,79.8,81.2,block,confirmed,Turn-around high block; full-body view and rising arm visible.
+WvnQmtjBmo8,81.2,86.0,block,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,86.0,87.0,kick,confirmed,Opposite-direction front kick; extension and initial retraction before arm preparation overlaps recovery.
+WvnQmtjBmo8,87.0,87.5,background,uncertain,Kick recovery overlaps the next punch preparation; no forced single label.
+WvnQmtjBmo8,87.5,87.9,punch,confirmed,Unambiguous final punch execution after kick landing; only the non-overlap tail is labeled.
+WvnQmtjBmo8,87.9,92.7,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,92.7,94.0,block,confirmed,Turn toward camera and low block; full-body frontal view.
+WvnQmtjBmo8,94.0,98.3,block,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,98.3,99.5,punch,confirmed,Forward-stepping middle punch toward camera; fist extension and settling visible.
+WvnQmtjBmo8,99.5,105.5,punch,uncertain,Prolonged static end-pose while instructional caption remains; excluded rather than extending the preceding action.
+WvnQmtjBmo8,105.5,112.1,background,confirmed,"Return to ready stance, attention and bow; no target attack/block."
+WvnQmtjBmo8,112.1,112.3122,background,uncertain,Closing fade; excluded.
+Xu94CP3hqOg,39.0,39.35,background,uncertain,Boundary from preceding slow drill to final front-kick take; excluded. Only final selected part is annotated; earlier duplicate is not used.
+Xu94CP3hqOg,39.35,39.6,background,confirmed,Visible single full-body guard immediately before first final-section kick.
+Xu94CP3hqOg,39.6,40.8,kick,confirmed,"Front kick1 in user-selected final section; preparation, visible extension at40.0-40.1s and landing by40.7s.0.1s actual-frame review."
+Xu94CP3hqOg,40.8,40.95,background,confirmed,"Stationary planted stance after kick, before abrupt reset edit."
+Xu94CP3hqOg,40.95,41.05,background,uncertain,Abrupt stance/reset edit between kicks;0.05s review. No target event crosses the edit.
+Xu94CP3hqOg,41.05,41.8,background,confirmed,Visible full-body ready stance after reset and before second kick.
+Xu94CP3hqOg,41.8,43.0,kick,confirmed,"Front kick2; preparation, visible extension at42.2-42.3s and landing by42.9s.0.1s actual-frame review; no long hold."
+Xu94CP3hqOg,43.0,43.1,background,confirmed,Planted stance after second kick before reset transition.
+Xu94CP3hqOg,43.1,43.3,background,uncertain,Abrupt reset/stance change between takes visible at43.1-43.2s; excluded from action labels.
+Xu94CP3hqOg,43.3,43.9,background,confirmed,Visible full-body guard before third kick.
+Xu94CP3hqOg,43.9,45.2,kick,confirmed,"Front kick3; preparatory arm/body shift at43.9s, knee lift, visible extension at44.3-44.5s and landing by45.1s.0.1s review."
+Xu94CP3hqOg,45.2,46.85,background,confirmed,Returns to guard and remains standing; no target action. End boundary checked at0.05s.
+Xu94CP3hqOg,46.85,47.0,background,uncertain,"Cut to black between46.85 and46.90s; no-person/end transition excluded, not supervised background."
+a3DOb25cQRA,196.7,198.6,punch,confirmed,Portrait full-body front view immediately after cut; middle punch.
+a3DOb25cQRA,198.6,202.6,punch,uncertain,Chambered still pose and explanation; omitted from confirmed training.
+a3DOb25cQRA,202.6,223.8,punch,confirmed,Full-body repeated single/double middle-punch practice; lower-resolution portrait video.
+hB5GQRfAvPQ,0.0,1.5,background,confirmed,"Single full-body performer; ready stance, ordinary turning/reset or return to ready; no visible completed target action in this interval; actual0.25s review."
+hB5GQRfAvPQ,1.5,4.0,punch,confirmed,"Body punch#1; visible arm chamber, forward fist extension and brief terminal pose. First two face sideways; last two advance toward camera. Full body visible; actual0.25s review."
+hB5GQRfAvPQ,4.0,6.5,background,confirmed,"Single full-body performer; ready stance, ordinary turning/reset or return to ready; no visible completed target action in this interval; actual0.25s review."
+hB5GQRfAvPQ,6.5,9.0,punch,confirmed,"Body punch#2; visible arm chamber, forward fist extension and brief terminal pose. First two face sideways; last two advance toward camera. Full body visible; actual0.25s review."
+hB5GQRfAvPQ,9.0,11.5,background,confirmed,"Single full-body performer; ready stance, ordinary turning/reset or return to ready; no visible completed target action in this interval; actual0.25s review."
+hB5GQRfAvPQ,11.5,13.25,punch,confirmed,"Body punch#3; visible arm chamber, forward fist extension and brief terminal pose. First two face sideways; last two advance toward camera. Full body visible; actual0.25s review."
+hB5GQRfAvPQ,13.25,14.0,punch,uncertain,Stationary extended-arm hold between advancing punches; excluded rather than extending the active interval.
+hB5GQRfAvPQ,14.0,15.75,punch,confirmed,"Body punch#4; visible arm chamber, forward fist extension and brief terminal pose. First two face sideways; last two advance toward camera. Full body visible; actual0.25s review."
+hB5GQRfAvPQ,15.75,16.25,background,confirmed,"Single full-body performer; ready stance, ordinary turning/reset or return to ready; no visible completed target action in this interval; actual0.25s review."
+hB5GQRfAvPQ,16.25,21.0,punch,uncertain,"Rear-facing stepping/hand demonstration: torso obscures the working hand, so do not infer a punch from video title or sequence. Excluded."
+hB5GQRfAvPQ,21.0,26.766666666666666,background,confirmed,"Single full-body performer; ready stance, ordinary turning/reset or return to ready; no visible completed target action in this interval; actual0.25s review."
+l8m06qzbQPo,198.0,199.3,background,uncertain,Title/shot boundary excluded from supervised labels.
+l8m06qzbQPo,199.4,201.4,background,confirmed,Standing guard before counted repetitions; no target action.
+l8m06qzbQPo,201.6,203.1,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,203.8,205.2,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,205.9,207.3,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,207.85,208.05,background,uncertain,Title/shot boundary excluded from supervised labels.
+l8m06qzbQPo,208.1,209.4,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,210.1,211.5,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,212.2,213.6,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,214.3,215.7,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,216.25,216.45,background,uncertain,Title/shot boundary excluded from supervised labels.
+l8m06qzbQPo,216.5,217.9,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,218.7,220.1,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+l8m06qzbQPo,220.8,222.0,kick,confirmed,Counted front-kick repetition; full body against black background; 0.3 s review grid. Camera-angle changes separate repetitions 3/4 and 7/8.
+oYFTJE9q79U,306.8,309,block,confirmed,"Counted inner-forearm middle-block repetition 1: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,309.8,312,block,confirmed,"Counted inner-forearm middle-block repetition 2: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,312.8,315,block,confirmed,"Counted inner-forearm middle-block repetition 3: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,315.8,318.3,block,confirmed,"Counted inner-forearm middle-block repetition 4: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,319.4,321.5,block,confirmed,"Counted inner-forearm middle-block repetition 5: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,322.5,324.5,block,confirmed,"Counted inner-forearm middle-block repetition 6: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,325.6,327.5,block,confirmed,"Counted inner-forearm middle-block repetition 7: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,328.4,330.8,block,confirmed,"Counted inner-forearm middle-block repetition 8: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,331.8,334,block,confirmed,"Counted inner-forearm middle-block repetition 9: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+oYFTJE9q79U,334.8,337.2,block,confirmed,"Counted inner-forearm middle-block repetition 10: preparation, execution and return; 0.5s visual sampling; boundary precision approximately +/-0.25s."
+pur4QMR9xmg,172.7,175.8,background,confirmed,Full body; returns to ready and explanation before title card.
+pur4QMR9xmg,179.2,195.3,punch,confirmed,Full-body frontal numbered sequence of ten sitting-stance middle punches.
+pur4QMR9xmg,195.5,196.5,background,confirmed,Returns to ready stance before fade.
+pur4QMR9xmg,198.8,205.0,punch,uncertain,Mostly held extension and explanation after the counted drill; excluded.
+u_-gfpYK5NQ,0,0.2,background,uncertain,Fade/black frame; excluded.
+u_-gfpYK5NQ,0.2,5.85,background,confirmed,Ready stance and preparatory reset before first target action; full body rear view.
+u_-gfpYK5NQ,5.85,6.9,block,confirmed,Left turn and low block; visible chamber and downward sweep; ends before long hold.
+u_-gfpYK5NQ,6.9,11.7,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,11.7,12.85,punch,confirmed,Stepping forward middle punch; lateral full-body view; excludes prolonged static end pose.
+u_-gfpYK5NQ,12.85,18.05,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,18.05,19.05,block,confirmed,Right turn and low block; excludes long static end pose.
+u_-gfpYK5NQ,19.05,24.15,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,24.15,25.1,punch,confirmed,Stepping forward middle punch in opposite direction; excludes long hold.
+u_-gfpYK5NQ,25.1,30.35,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,30.35,31.45,block,confirmed,Turn and inward middle block; rear view with visible arm sweep/chamber.
+u_-gfpYK5NQ,31.45,36.4,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,36.4,37.5,block,confirmed,Step forward inward block; arm sweep visible in rear view.
+u_-gfpYK5NQ,37.5,42.5,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,42.5,43.55,block,confirmed,Turn left and low block; visible crossing chamber and downward sweep.
+u_-gfpYK5NQ,43.55,48.15,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,48.15,49.1,kick,confirmed,Front kick preparation and visible extension/retraction; stop when following punch preparation overlaps recovery.
+u_-gfpYK5NQ,49.1,49.65,background,uncertain,Kick recovery overlaps next punch preparation; no forced single-class label.
+u_-gfpYK5NQ,49.65,49.9,punch,confirmed,"Final non-overlapping high-punch execution after landing; very short segment, not expanded for window length."
+u_-gfpYK5NQ,49.9,54.95,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,54.95,56.05,block,confirmed,Turn right and low block; excludes long static hold.
+u_-gfpYK5NQ,56.05,61.15,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,61.15,62.1,kick,confirmed,Front kick preparation and visible extension/retraction; later overlapping punch preparation excluded.
+u_-gfpYK5NQ,62.1,62.7,background,uncertain,Kick recovery overlaps next punch preparation; no forced single-class label.
+u_-gfpYK5NQ,62.7,62.95,punch,confirmed,Final high-punch execution as landing completes; short pure portion only.
+u_-gfpYK5NQ,62.95,68.15,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,68.15,69.35,block,confirmed,Turn left and rising high block; full-body rear/three-quarter view.
+u_-gfpYK5NQ,69.35,74.35,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,74.35,75.4,block,confirmed,Step forward high block; chamber and overhead forearm path visible.
+u_-gfpYK5NQ,75.4,80.5,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,80.5,81.6,block,confirmed,Turn left inward middle block; arms and stepping action visible.
+u_-gfpYK5NQ,81.6,86.75,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,86.75,87.85,block,confirmed,"Turn right inward middle block; full body, excludes long hold."
+u_-gfpYK5NQ,87.85,93.15,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,93.15,94.0,block,confirmed,Turn toward camera and low block; chamber and downward sweep visible.
+u_-gfpYK5NQ,94.0,98.6,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,98.6,99.65,kick,confirmed,"Front-facing front kick; knee lift and full extension visible, before overlapping next punch preparation."
+u_-gfpYK5NQ,99.65,100.15,background,uncertain,Kick recovery overlaps next punch preparation; no forced single-class label.
+u_-gfpYK5NQ,100.15,100.4,punch,confirmed,Final front-facing middle-punch execution after leg return; short pure portion only.
+u_-gfpYK5NQ,100.4,105.35,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,105.35,106.3,kick,confirmed,"Next front kick; lift and extension visible, stop at overlap with punch preparation."
+u_-gfpYK5NQ,106.3,106.8,background,uncertain,Kick recovery overlaps next punch preparation; no forced single-class label.
+u_-gfpYK5NQ,106.8,107.05,punch,confirmed,Final middle-punch execution after kick; excludes prolonged end pose.
+u_-gfpYK5NQ,107.05,111.8,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,111.8,112.85,kick,confirmed,Final front kick; explicit extended foot visible at 112.5-112.6s; overlap excluded.
+u_-gfpYK5NQ,112.85,113.3,background,uncertain,Kick recovery overlaps next punch preparation; no forced single-class label.
+u_-gfpYK5NQ,113.3,113.55,punch,confirmed,Final middle-punch execution; short non-overlapping end of combination.
+u_-gfpYK5NQ,113.55,119.85,background,uncertain,Prolonged static form end pose or transition gap; excluded rather than extending preceding action.
+u_-gfpYK5NQ,119.85,125.65,background,confirmed,"Release final pose, turn to ready, reset arms and bow; no target block/kick/punch."
+u_-gfpYK5NQ,125.65,126.15936666666667,background,uncertain,Final fade/ending after bow; excluded.
+uaEgPwE10pM,140.0,144.5,background,confirmed,Full body; walking-stance instruction and conversational gestures.
+uaEgPwE10pM,144.6,147.5,punch,confirmed,Full body side view; advancing walking-stance punch and recovery.
+uaEgPwE10pM,149.1,150.7,punch,confirmed,Full body side view; next advancing punch.
+uaEgPwE10pM,150.7,155.0,punch,uncertain,Held punch and explanatory turn toward camera; excluded.
+uaEgPwE10pM,155.0,162.1,background,confirmed,"Full body; explanation and reset in stance, no completed target action."
+uaEgPwE10pM,162.2,165.5,punch,confirmed,Slow full-body advancing punch with explicit chamber and extension.
+uaEgPwE10pM,165.5,171.2,punch,uncertain,Long static extended-arm hold while explaining; excluded.
+uaEgPwE10pM,171.2,174.3,punch,confirmed,Full-body repeated advancing punch; ends before upper-body close-up cut.
+xsvcW0qtTto,121.0,132.5,background,confirmed,Wide single full-body shot; horse stance instruction and hand gestures.
+xsvcW0qtTto,132.5,141.2,punch,uncertain,Ambiguous fist orientation demonstration; not a clear sustained punch drill.
+xsvcW0qtTto,141.2,148.3,punch,confirmed,Front full body; several forward punches; stops before close-up cut.
+xsvcW0qtTto,179.0,183.4,background,confirmed,Wide shot; stance preparation and explanation before punch.
+xsvcW0qtTto,183.4,191.8,punch,confirmed,Front full body; repeated alternate punches; ends before lower-body crop.

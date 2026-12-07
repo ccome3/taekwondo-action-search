@@ -1,0 +1,22 @@
+{
+  "checkpoint_sha256": "8b949137ca48c68378a169d4c9df12cad9cdf3ad69051a2f8502fcf9d09c5bab",
+  "predictions": [
+    {
+      "video_id": "vZH6vd6SBrQ",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/test/predictions/vZH6vd6SBrQ.json",
+      "prediction_sha256": "b1da9a65dba23bbebedacfeed23c83b858d6c81fa7b5606d8f1ca598ade38d05"
+    },
+    {
+      "video_id": "tM6GrevREyg",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/test/predictions/tM6GrevREyg.json",
+      "prediction_sha256": "b7a9a7b87fd4acac45f54afda7f30c7cea22e436608ff9c827e2192368c3ec1b"
+    },
+    {
+      "video_id": "EFH6m9XeJeY",
+      "prediction_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/test/predictions/EFH6m9XeJeY.json",
+      "prediction_sha256": "aa645e7a9f89580cfcd97289add99c4c8ecda620ac0b4c48f74e287743fe98a4"
+    }
+  ],
+  "selection_freeze_sha256": "26a4ab76d44155aee0e2d161b0af920460922d67094b70b3b2f585f009e25c37",
+  "test_protocol_sha256": "e5a54f190e9b2f2fcea8eb59174cf1d681d308da8a18ec914b8876352c44d7cc"
+}
