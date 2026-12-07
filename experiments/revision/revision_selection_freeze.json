@@ -1,11 +1,11 @@
 {
   "status": "frozen_before_existing_test_reevaluation",
   "frozen_at_utc": "2026-12-07T15:05:32.861791+00:00",
-  "selection_protocol_sha256": "24fe2b894de701790ad50586e1efbfee9aac914528b2ebaa9e0eaa94a1a45c27",
+  "selection_protocol_sha256": "24274bbfc523f4db9edf314e082e634f9fcafae9ba1142290cb6da5d5c298089",
   "selected_variant": "R3",
   "representative_seed": 2026,
   "checkpoint_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
-  "checkpoint_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_2026/best.pt",
+  "checkpoint_path": "experiments/revision/R3/runs/seed_2026/best.pt",
   "search_settings": {
     "confidence": 0.5,
     "min_duration_sec": 0.75,

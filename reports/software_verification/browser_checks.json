@@ -1,9 +1,0 @@
-{
-  "fixture_kind": "synthetic UI fixture only, not a model result",
-  "search_filter": true,
-  "video_seek": true,
-  "skeleton_endpoint": true,
-  "annotation_csv": true,
-  "annotation_overlap_rejection": true,
-  "javascript_errors": []
-}

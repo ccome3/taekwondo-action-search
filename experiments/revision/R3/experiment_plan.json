@@ -1,6 +1,6 @@
 {
   "experiment": "R3_train_augmentation",
-  "comparison_parent": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R2",
+  "comparison_parent": "experiments/revision/R2",
   "only_change": "Same R2 data/model/search; train-only anatomical mirroring p=0.5 and per-window y-up yaw uniform[-15,+15] degrees.",
   "preprocessing": {
     "target_fps": 30.0,
@@ -67,10 +67,10 @@
     "min_duration_sec": 0.75,
     "merge_gap_sec": 0.0
   },
-  "input_freeze_sha256": "f2addfddb5336d418faa5c1eaeeb2b8b7ca7a906a5374ea5d67827e37a17dc74",
+  "input_freeze_sha256": "845cdd6dac8d56c7ae32f5ad89bfa15939c437d41bc39fcbb99a7c712b7fea05",
   "representative_seed_selection": "Highest validation fixed-time Macro-F1; event F1 breaks ties; fixed seed order final tie",
   "old_test_already_inspected": true,
   "new_test_required_for_untouched_holdout_claim": true,
-  "selection_protocol_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/revision_selection_protocol.json",
-  "selection_protocol_sha256": "24fe2b894de701790ad50586e1efbfee9aac914528b2ebaa9e0eaa94a1a45c27"
+  "selection_protocol_path": "experiments/revision/revision_selection_protocol.json",
+  "selection_protocol_sha256": "24274bbfc523f4db9edf314e082e634f9fcafae9ba1142290cb6da5d5c298089"
 }

@@ -41,10 +41,10 @@
     "background"
   ],
   "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
-  "manifest_sha256": "353dfcde39e08914dc527de6ac99e29da2b2db999894b60e2e5171a7bcf01e69",
+  "manifest_sha256": "8a05be281def230fc50979504686302a0bd24d5489f884a6b1c09d01132826d0",
   "annotations_sha256": "472022fea6904d673ef8ca7f19e6e8f5ad572e2b906037a901e49208bca98119",
-  "manifest_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/inputs/manifest.csv",
-  "annotations_path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/inputs/segments_trainval.csv",
+  "manifest_path": "experiments/final/inputs/manifest.csv",
+  "annotations_path": "experiments/final/inputs/segments_trainval.csv",
   "counts": {
     "train": {
       "windows": 753,
@@ -512,5 +512,5 @@
   "unknown_performers": [],
   "dataset_kind": "final_frozen_real_video",
   "original_combined_annotations_sha256": "79a2f91c38886c5b0afb6c5e003f3d8174d522d6d6c3773ab01707f635495b64",
-  "input_freeze_sha256": "c2fbbfe640096e7b54aed1e4170288a8479d5160e78960be2727bbb0494e5133"
+  "input_freeze_sha256": "5845bed4cde9b997c18bf6bcea1ea255de73a2f7b038b1c0bc711d7b3fa25b63"
 }

@@ -41,10 +41,10 @@
     "background"
   ],
   "split_hash": "3f2f86ee07426f474a8d5dcb780eb54beeb9a71690059d76c663af141700fe97",
-  "manifest_sha256": "7250a22e48e214db804524d3b6209742d8723564ea4982b4a2c6a046ae0d8192",
+  "manifest_sha256": "d09c0fb166a93129ae3e01129a6afd4303f206d42510542724bc35f120c547a3",
   "annotations_sha256": "14f17600dc27b485a341033b65bf4abd4849b93cb3df2afaca0cf52266370884",
-  "manifest_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R2/inputs/manifest.csv",
-  "annotations_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R2/inputs/segments_trainval.csv",
+  "manifest_path": "experiments/revision/R2/inputs/manifest.csv",
+  "annotations_path": "experiments/revision/R2/inputs/segments_trainval.csv",
   "counts": {
     "train": {
       "windows": 735,

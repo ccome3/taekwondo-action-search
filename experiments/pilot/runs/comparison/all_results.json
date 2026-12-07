@@ -51,8 +51,8 @@
       "event_f1": 0.049999999999999996,
       "event_macro_f1": 0.11111111111111112,
       "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
-      "metrics_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v05/seed_42/metrics.json",
-      "evaluation_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v05/seed_42/evaluation_val/metrics/summary.json",
+      "metrics_path": "experiments/pilot/runs/mlp_v05/seed_42/metrics.json",
+      "evaluation_path": "experiments/pilot/runs/mlp_v05/seed_42/evaluation_val/metrics/summary.json",
       "result": "고정159창 운영 Macro-F1 0.3780, 판정 coverage 0.3145, 검색 event F1 0.0500",
       "pilot_only": true,
       "test_evaluated": false
@@ -87,8 +87,8 @@
       "event_f1": 0.22222222222222224,
       "event_macro_f1": 0.2888888888888889,
       "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
-      "metrics_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v05_balanced/seed_42/metrics.json",
-      "evaluation_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v05_balanced/seed_42/evaluation_val/metrics/summary.json",
+      "metrics_path": "experiments/pilot/runs/mlp_v05_balanced/seed_42/metrics.json",
+      "evaluation_path": "experiments/pilot/runs/mlp_v05_balanced/seed_42/evaluation_val/metrics/summary.json",
       "result": "고정159창 운영 Macro-F1 0.4025, 판정 coverage 0.3082, 검색 event F1 0.2222",
       "pilot_only": true,
       "test_evaluated": false
@@ -123,8 +123,8 @@
       "event_f1": 0.12500000000000003,
       "event_macro_f1": 0.20634920634920637,
       "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
-      "metrics_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v05_balanced_normalized/seed_42/metrics.json",
-      "evaluation_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v05_balanced_normalized/seed_42/evaluation_val/metrics/summary.json",
+      "metrics_path": "experiments/pilot/runs/mlp_v05_balanced_normalized/seed_42/metrics.json",
+      "evaluation_path": "experiments/pilot/runs/mlp_v05_balanced_normalized/seed_42/evaluation_val/metrics/summary.json",
       "result": "고정159창 운영 Macro-F1 0.3939, 판정 coverage 0.3082, 검색 event F1 0.1250",
       "pilot_only": true,
       "test_evaluated": false
@@ -159,8 +159,8 @@
       "event_f1": 0.17241379310344826,
       "event_macro_f1": 0.21136173767752717,
       "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
-      "metrics_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized/seed_42/metrics.json",
-      "evaluation_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized/seed_42/evaluation_val/metrics/summary.json",
+      "metrics_path": "experiments/pilot/runs/mlp_v03_balanced_normalized/seed_42/metrics.json",
+      "evaluation_path": "experiments/pilot/runs/mlp_v03_balanced_normalized/seed_42/evaluation_val/metrics/summary.json",
       "result": "고정159창 운영 Macro-F1 0.4239, 판정 coverage 0.3899, 검색 event F1 0.1724",
       "pilot_only": true,
       "test_evaluated": false
@@ -195,8 +195,8 @@
       "event_f1": 0.26086956521739124,
       "event_macro_f1": 0.32722832722832723,
       "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
-      "metrics_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_sg/seed_42/metrics.json",
-      "evaluation_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_sg/seed_42/evaluation_val/metrics/summary.json",
+      "metrics_path": "experiments/pilot/runs/mlp_v03_balanced_normalized_sg/seed_42/metrics.json",
+      "evaluation_path": "experiments/pilot/runs/mlp_v03_balanced_normalized_sg/seed_42/evaluation_val/metrics/summary.json",
       "result": "고정159창 운영 Macro-F1 0.4317, 판정 coverage 0.3899, 검색 event F1 0.2609",
       "pilot_only": true,
       "test_evaluated": false
@@ -231,8 +231,8 @@
       "event_f1": 0.09302325581395347,
       "event_macro_f1": 0.13888888888888892,
       "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
-      "metrics_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/tcnn_v03_balanced_normalized/seed_42/metrics.json",
-      "evaluation_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/tcnn_v03_balanced_normalized/seed_42/evaluation_val/metrics/summary.json",
+      "metrics_path": "experiments/pilot/runs/tcnn_v03_balanced_normalized/seed_42/metrics.json",
+      "evaluation_path": "experiments/pilot/runs/tcnn_v03_balanced_normalized/seed_42/evaluation_val/metrics/summary.json",
       "result": "고정159창 운영 Macro-F1 0.3867, 판정 coverage 0.3774, 검색 event F1 0.0930",
       "pilot_only": true,
       "test_evaluated": false
@@ -267,8 +267,8 @@
       "event_f1": 0.4166666666666667,
       "event_macro_f1": 0.39557353106392545,
       "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
-      "metrics_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/metrics.json",
-      "evaluation_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/evaluation_val/metrics/summary.json",
+      "metrics_path": "experiments/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/metrics.json",
+      "evaluation_path": "experiments/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/evaluation_val/metrics/summary.json",
       "result": "고정159창 운영 Macro-F1 0.6635, 판정 coverage 0.8742, 검색 event F1 0.4167",
       "pilot_only": true,
       "test_evaluated": false
@@ -303,8 +303,8 @@
       "event_f1": 0.46875000000000006,
       "event_macro_f1": 0.4403958614484931,
       "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
-      "metrics_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/metrics.json",
-      "evaluation_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/search_E7_min_duration075/seed_42/evaluation_val/metrics/summary.json",
+      "metrics_path": "experiments/pilot/runs/mlp_v03_balanced_normalized_core10/seed_42/metrics.json",
+      "evaluation_path": "experiments/pilot/runs/search_E7_min_duration075/seed_42/evaluation_val/metrics/summary.json",
       "result": "고정159창 운영 Macro-F1 0.6635, 판정 coverage 0.8742, 검색 event F1 0.4688",
       "pilot_only": true,
       "test_evaluated": false
@@ -6115,7 +6115,7 @@
         "timelines_identical_to_E6": true,
         "all_window_metrics_identical_to_E6": true,
         "window_predictions_csv_sha256": "aa5add72084d12a8d4c1205e60573224238eba4efdb19356dabb88a284f9140b",
-        "replay_config_sha256": "7ee66fb66896ed4a73703742df4c024324f82f60f713d5e9bd4eab284d63f195"
+        "replay_config_sha256": "0b69c2937f64abd0514c0e241185a902c245d964e2f49e05d7b672845114fb07"
       }
     }
   ]

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "value_order": "C",
+  "arrays": {
+    "X_train": {
+      "shape": [
+        353,
+        30,
+        99
+      ],
+      "dtype": "<f4",
+      "sha256": "b4c576a18532c2275beefb884ce312a12a07b5c1ab715c674fb852b2d1ef3218"
+    },
+    "X_val": {
+      "shape": [
+        74,
+        30,
+        99
+      ],
+      "dtype": "<f4",
+      "sha256": "3964a0f3851340f09cf08534c4adccf3da81dcbf526f77d091966ab059496965"
+    },
+    "end_sec_train": {
+      "shape": [
+        353
+      ],
+      "dtype": "<f8",
+      "sha256": "b6924748c688935e01f7b5aa3c16e4dd63f6b2d133c9a35ae31352247cf07eb1"
+    },
+    "end_sec_val": {
+      "shape": [
+        74
+      ],
+      "dtype": "<f8",
+      "sha256": "3a6b880445402a12865f81416d58d614bd93e6c1f945343af7744945c886ceb7"
+    },
+    "quality_train": {
+      "shape": [
+        353
+      ],
+      "dtype": "<f4",
+      "sha256": "64dd269428403afbd53ca62f5658a2442b885edbfcf9d253eb06d669c974a894"
+    },
+    "quality_val": {
+      "shape": [
+        74
+      ],
+      "dtype": "<f4",
+      "sha256": "e67745600ae4f451ebf1e06f1c624e4fea49d714cb927eb90772160547d7d132"
+    },
+    "start_sec_train": {
+      "shape": [
+        353
+      ],
+      "dtype": "<f8",
+      "sha256": "b50dc5678e8dfa1327a976dc593621f3c7bc2ea622a6c5c446e17da4725efcf3"
+    },
+    "start_sec_val": {
+      "shape": [
+        74
+      ],
+      "dtype": "<f8",
+      "sha256": "2819a9544dac0f4ac06a36cacfd39cfede247b42a3908a4f55036d81a074fc31"
+    },
+    "video_ids_train": {
+      "shape": [
+        353
+      ],
+      "dtype": "<U11",
+      "sha256": "83938c10e859358b1bee82ac538dd1b2a2899265c3ba13569aa1f6cc3d4e176a"
+    },
+    "video_ids_val": {
+      "shape": [
+        74
+      ],
+      "dtype": "<U11",
+      "sha256": "14ed04158dc0b02a86654cddd324524d816b7d9cc3ff09500847cbfa29037aef"
+    },
+    "y_train": {
+      "shape": [
+        353
+      ],
+      "dtype": "<i8",
+      "sha256": "860e9d0c93445a98bea764f469364e17d1e2586a2b7671a98556c1bf2b1d8231"
+    },
+    "y_val": {
+      "shape": [
+        74
+      ],
+      "dtype": "<i8",
+      "sha256": "ddc80e59eba72bb64f63028ff1d2f7649d560949254ae15c09b9b2588fffc2f8"
+    }
+  },
+  "source_dataset_sha256": "32aeadf515899367142f009770af6bad8e0004029c7dd8eab2cea6badade8360"
+}

@@ -79,7 +79,8 @@
         "ambiguous_label_boundary": 65,
         "insufficient_pose": 1826,
         "cut_or_time_gap": 8
-      }
+      },
+      "array_fingerprint_sha256": "c39ce6e9919bb2675fce3dbd28104bdfc390333010d56ceb785e211a81e6e808"
     },
     "F1": {
       "counts": {
@@ -163,7 +164,8 @@
         "ambiguous_label_boundary": 226,
         "insufficient_pose": 378,
         "cut_or_time_gap": 8
-      }
+      },
+      "array_fingerprint_sha256": "3ca79d4b2a2af3fea45400d9282b1ddf5fd7a7b33a6eee4b6c669d453c2b43c8"
     },
     "F2": {
       "counts": {
@@ -248,7 +250,8 @@
         "unannotated_center": 1862,
         "insufficient_pose": 338,
         "cut_or_time_gap": 5
-      }
+      },
+      "array_fingerprint_sha256": "2ea0ac41e7abb79036daa9bff8a8a10b77b1f7e987248b858d99341cde54c0ae"
     }
   },
   "test_arrays_built": false

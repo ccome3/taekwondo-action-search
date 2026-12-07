@@ -63,7 +63,7 @@
     "min_duration_sec": 0.75,
     "merge_gap_sec": 0.0
   },
-  "input_freeze_sha256": "b2b8a78a5c2d4b8f787169f59414a2329d0eabb37cb631e125d0cccfa78db48b",
+  "input_freeze_sha256": "66933277a1a8f9078b00adca077a1802feacc7de7ae746837783d025c3de40c8",
   "representative_seed_selection": "Highest validation fixed-time Macro-F1; event F1 breaks ties; fixed seed order final tie",
   "old_test_already_inspected": true,
   "new_test_required_for_untouched_holdout_claim": true

@@ -3,7 +3,7 @@
   "frozen_at_utc": "2026-12-07T15:03:31.806140+00:00",
   "experiment": "R3_train_augmentation",
   "representative_seed": 2026,
-  "representative_checkpoint": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_2026/best.pt",
+  "representative_checkpoint": "experiments/revision/R3/runs/seed_2026/best.pt",
   "checkpoint_sha256": {
     "42": "e0ace67a257a482bb9be8ae0ca47998bf538170891d6697b16ed680005d92685",
     "2026": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
@@ -16,6 +16,6 @@
   },
   "prior_test_already_inspected": true,
   "scope": "The original test motivated audit; this is not an untouched final test.",
-  "selection_protocol_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/revision_selection_protocol.json",
-  "selection_protocol_sha256": "24fe2b894de701790ad50586e1efbfee9aac914528b2ebaa9e0eaa94a1a45c27"
+  "selection_protocol_path": "experiments/revision/revision_selection_protocol.json",
+  "selection_protocol_sha256": "24274bbfc523f4db9edf314e082e634f9fcafae9ba1142290cb6da5d5c298089"
 }

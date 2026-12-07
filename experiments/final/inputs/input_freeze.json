@@ -1,7 +1,7 @@
 {
   "status": "frozen_before_final_training",
   "local_date": "2026-12-07",
-  "manifest_sha256": "353dfcde39e08914dc527de6ac99e29da2b2db999894b60e2e5171a7bcf01e69",
+  "manifest_sha256": "8a05be281def230fc50979504686302a0bd24d5489f884a6b1c09d01132826d0",
   "annotations_sha256": "79a2f91c38886c5b0afb6c5e003f3d8174d522d6d6c3773ab01707f635495b64",
   "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
   "counts": {

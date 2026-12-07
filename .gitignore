@@ -27,3 +27,8 @@ venv/
 !.env.example
 .DS_Store
 Thumbs.db
+/.vscode/
+/tests/
+/reports/
+/data/dataset/
+/experiments/**/dataset.npz

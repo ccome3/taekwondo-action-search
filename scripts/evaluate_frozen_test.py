@@ -1,5 +1,6 @@
 """Evaluate the frozen baseline and selected model, with no test-driven selection."""
 import argparse
+import hashlib
 import json
 from pathlib import Path
 
@@ -13,6 +14,29 @@ from taekwondo.evaluation import (LABELS, read_annotations, evaluate_prediction,
                                   validate_prediction_split, write_json, write_csv, plot_confusion_matrix)
 from taekwondo.predict import predict_video, save_result
 from taekwondo.timeline_metrics import duration_classification_metrics, aggregate_duration_metrics, plot_duration_confusion
+
+
+def verify_test_annotations(root, annotations, freeze, expected_ids):
+    reference = json.loads((root / "test_annotation_reference.json").read_text(encoding="utf-8"))
+    if reference["historical_full_annotation_sha256"] != freeze["annotations_sha256"]:
+        raise ValueError("Test annotation reference belongs to a different original experiment")
+    expected = {row["video_id"]: row for row in reference["per_video"]}
+    if set(expected) != set(expected_ids):
+        raise ValueError("Test annotation reference has different videos")
+    signatures = []
+    for video in sorted(expected):
+        truth = sorted((row for row in annotations if row["video_id"] == video and row["status"] == "confirmed"),
+                       key=lambda row: row["start_sec"])
+        signature = [[video, float(row["start_sec"]), float(row["end_sec"]), row["label"]] for row in truth]
+        if signature != expected[video]["annotation_intervals"]:
+            raise ValueError(f"Confirmed test annotation intervals changed: {video}")
+        digest = hashlib.sha256(json.dumps(signature, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+        if digest != expected[video]["annotation_time_sha256"]:
+            raise ValueError(f"Historical test annotation fingerprint changed: {video}")
+        signatures.append((video, digest))
+    digest = hashlib.sha256(json.dumps(signatures, separators=(",", ":")).encode()).hexdigest()
+    if digest != reference["annotation_time_sha256"]:
+        raise ValueError("Historical test annotation aggregate changed")
 
 
 def run(root, annotations_path):
@@ -30,8 +54,6 @@ def run(root, annotations_path):
     settings = protocol["search_settings_for_both_conditions"]
     if settings != {"confidence": .5, "min_duration_sec": selection["selected_min_duration_sec"], "merge_gap_sec": 0.}:
         raise ValueError("Test settings differ from the pre-test protocol")
-    if sha256(annotations_path) != freeze["annotations_sha256"]:
-        raise ValueError("Annotations changed after input freezing")
     test_manifest = [row for row in manifest if row["split"] == "test"]
     expected = {row["video_id"]: row for row in freeze["sources"] if row["split"] == "test"}
     if {row["video_id"] for row in test_manifest} != set(expected):
@@ -40,6 +62,7 @@ def run(root, annotations_path):
         if sha256(resolve_path(source["keypoints_path"])) != expected[source["video_id"]]["keypoints_sha256"]:
             raise ValueError("Test keypoints changed after input freezing")
     annotations = [row for row in read_annotations(annotations_path) if row["video_id"] in expected]
+    verify_test_annotations(root, annotations, freeze, expected)
     torch.set_num_threads(2)
     torch.use_deterministic_algorithms(True)
     selected = selection["selected_experiment"]

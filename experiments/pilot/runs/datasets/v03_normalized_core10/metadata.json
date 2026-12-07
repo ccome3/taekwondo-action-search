@@ -43,8 +43,8 @@
   "split_hash": "e0f3e4f5f1add4590871ac5c8bcc272cf0b438cf35faa5e1eac76fd1aea72fd9",
   "manifest_sha256": "d984eabf8031ec09e0c60c5512e51cae45169867944ac1ea5df8b2ca97a8f99e",
   "annotations_sha256": "740dcc46566689bccd8fdaab4d553ebcb7c1ba5d6fe5de2fd49d428236e7cb18",
-  "manifest_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/frozen_inputs/manifest.csv",
-  "annotations_path": "/workspace/scratch/ea196d57e186/analysis/pilot/runs/frozen_inputs/segments_trainval.csv",
+  "manifest_path": "experiments/pilot/runs/frozen_inputs/manifest.csv",
+  "annotations_path": "experiments/pilot/runs/frozen_inputs/segments_trainval.csv",
   "counts": {
     "train": {
       "windows": 524,

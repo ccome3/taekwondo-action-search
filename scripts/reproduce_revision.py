@@ -10,7 +10,7 @@ import shutil
 import numpy as np
 import torch
 
-from scripts.reproduce_experiments import _same_arrays
+from scripts.array_fingerprint import read_fingerprint, verify_arrays
 from scripts.run_frozen_training import sha256
 from scripts.validate_frozen_experiments import choose_by_metrics, group_summary
 from taekwondo.data import ROOT, build_dataset, read_manifest, resolve_path, manifest_split_hash
@@ -54,15 +54,16 @@ def verify_source(source):
     if metadata["preprocessing"] != plan["preprocessing"] or metadata["test_included"]:
         raise ValueError("Preprocessing changed or dataset includes test arrays.")
     check = json.loads((source / "dataset_check.json").read_text(encoding="utf-8"))
-    if sha256(source / "dataset/dataset.npz") != check["dataset_sha256"]:
-        raise ValueError("Frozen dataset bytes changed.")
+    fingerprint = read_fingerprint(source / "dataset/array_fingerprint.json", check["array_fingerprint_sha256"])
+    if fingerprint["source_dataset_sha256"] != check["dataset_sha256"]:
+        raise ValueError("Array fingerprint describes a different original dataset.")
     return plan, manifest, annotations
 
 
 def copy_inputs(source, output):
     output.mkdir(parents=True, exist_ok=True)
     for relative in ("experiment_plan.json", "inputs/input_freeze.json", "inputs/manifest.csv",
-                     "inputs/segments_trainval.csv", "dataset_check.json"):
+                     "inputs/segments_trainval.csv", "dataset_check.json", "dataset/array_fingerprint.json"):
         src, dst = source / relative, output / relative
         dst.parent.mkdir(parents=True, exist_ok=True)
         if dst.exists() and sha256(dst) != sha256(src):
@@ -139,11 +140,11 @@ def run(source_root, output_root, names, stage):
                 raise FileExistsError(f"Dataset already exists: {output}; choose a new output directory.")
             dataset, metadata = build_dataset(output / "inputs/manifest.csv", output / "inputs/segments_trainval.csv",
                 output / "dataset", plan["preprocessing"], include_test=False)
-            record["dataset_reproduction"] = _same_arrays(source / "dataset/dataset.npz", dataset)
+            record["dataset_reproduction"] = verify_arrays(source / "dataset/array_fingerprint.json", dataset)
             record["counts"] = metadata["counts"]
             write_json(output / "dataset_reproduction_check.json", record)
         if stage in {"train", "all"}:
-            _same_arrays(source / "dataset/dataset.npz", output / "dataset/dataset.npz")
+            verify_arrays(source / "dataset/array_fingerprint.json", output / "dataset/dataset.npz")
             if (output / "runs").exists():
                 raise FileExistsError(f"Run directory already exists: {output / 'runs'}; choose a new output directory.")
             print(f"Reproducing {name}: seeds {plan['seeds']}, epochs {plan['training']['epochs']}", flush=True)

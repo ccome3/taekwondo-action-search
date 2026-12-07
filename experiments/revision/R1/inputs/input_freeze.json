@@ -1,11 +1,11 @@
 {
   "status": "frozen_before_label_correction_training",
   "created_at_utc": "2026-12-07T14:44:21.970536+00:00",
-  "baseline_inputs": "/workspace/scratch/ea196d57e186/analysis/final/experiments/inputs",
+  "baseline_inputs": "experiments/final/inputs",
   "baseline_annotations_sha256": "472022fea6904d673ef8ca7f19e6e8f5ad572e2b906037a901e49208bca98119",
-  "approved_annotations_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/segments_R1_approved.csv",
+  "approved_annotations_path": "experiments/revision/segments_R1_approved.csv",
   "approved_annotations_sha256": "0ce28dc3245650e0dba0c1ec892265fd8d11d54d52833f096e36b6c14e335919",
-  "manifest_sha256": "353dfcde39e08914dc527de6ac99e29da2b2db999894b60e2e5171a7bcf01e69",
+  "manifest_sha256": "8a05be281def230fc50979504686302a0bd24d5489f884a6b1c09d01132826d0",
   "annotations_trainval_sha256": "7511aca27e1b8534646e5c7da081c53292943f5ba70c4f90faa38268a11f2325",
   "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
   "changed_training_videos": [

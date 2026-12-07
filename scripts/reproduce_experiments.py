@@ -10,6 +10,7 @@ import shutil
 import numpy as np
 
 from scripts.run_frozen_training import sha256, verify_inputs
+from scripts.array_fingerprint import verify_arrays
 from taekwondo.data import ROOT, build_dataset, read_manifest, resolve_path, manifest_split_hash
 from taekwondo.training import train_experiment
 from taekwondo.predict import predict_video, merge_segments, save_result
@@ -56,19 +57,23 @@ def final_experiments(source, output, stage):
     output = _new_output(source, output)
     for name in ("experiment_plan.json", "dataset_qc.json", "inputs/manifest.csv", "inputs/segments_trainval.csv", "inputs/input_freeze.json"):
         _copy_unchanged(source / name, output / name)
+    for experiment in plan["experiments"]:
+        relative = Path("datasets") / experiment["name"] / "array_fingerprint.json"
+        _copy_unchanged(source / relative, output / relative)
     if stage == "test":
         from scripts.evaluate_frozen_test import run as evaluate_test
         selection = json.loads((source / "selection_freeze.json").read_text(encoding="utf-8"))
         for name in ("selection_freeze.json", "test_protocol.json"):
             _copy_unchanged(source / name, output / name)
         for experiment in plan["experiments"]:
-            for filename in ("dataset.npz", "metadata.json"):
+            for filename in ("metadata.json",):
                 relative = Path("datasets") / experiment["name"] / filename
                 _copy_unchanged(source / relative, output / relative)
         for name in dict.fromkeys([plan["experiments"][0]["name"], selection["selected_experiment"]]):
             for seed in plan["seeds"]:
                 relative = Path("runs") / name / f"seed_{seed}" / "best.pt"
                 _copy_unchanged(source / relative, output / relative)
+        _copy_unchanged(source / "test_annotation_reference.json", output / "test_annotation_reference.json")
         evaluate_test(output, ROOT / "data/annotations/segments.csv")
         return {"status": "completed", "phase": "final", "stage": "test", "output": str(output),
                 "submitted_checkpoints_reused": True, "model_selection_changed": False, "test_evaluated": True}
@@ -78,7 +83,7 @@ def final_experiments(source, output, stage):
             name = experiment["name"]
             dataset, metadata = build_dataset(output / "inputs/manifest.csv", output / "inputs/segments_trainval.csv",
                 output / "datasets" / name, experiment["preprocessing"], include_test=False)
-            checks[name] = _same_arrays(source / "datasets" / name / "dataset.npz", dataset)
+            checks[name] = verify_arrays(source / "datasets" / name / "array_fingerprint.json", dataset)
             checks[name]["counts"] = metadata["counts"]
         write_json(output / "dataset_reproduction_check.json", {"phase": "final", "checks": checks, "test_data_opened": False})
     if stage in {"train", "validate", "all"}:
@@ -86,6 +91,8 @@ def final_experiments(source, output, stage):
     if stage in {"train", "all"}:
         for experiment in plan["experiments"]:
             name = experiment["name"]
+            verify_arrays(source / "datasets" / name / "array_fingerprint.json",
+                          output / "datasets" / name / "dataset.npz")
             run = output / "runs" / name
             if run.exists():
                 raise FileExistsError(f"Reproduction run already exists: {run}; use --stage validate or a new output directory")

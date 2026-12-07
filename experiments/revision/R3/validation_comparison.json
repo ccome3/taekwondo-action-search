@@ -36,9 +36,9 @@
         "start_mae_sec": 0.27417500000000405,
         "end_mae_sec": 0.2701249999999922
       },
-      "checkpoint": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_42/best.pt",
+      "checkpoint": "experiments/revision/R3/runs/seed_42/best.pt",
       "checkpoint_sha256": "e0ace67a257a482bb9be8ae0ca47998bf538170891d6697b16ed680005d92685",
-      "evaluation": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_42/validation"
+      "evaluation": "experiments/revision/R3/runs/seed_42/validation"
     },
     {
       "experiment": "R3_train_augmentation",
@@ -70,9 +70,9 @@
         "start_mae_sec": 0.20434000000000338,
         "end_mae_sec": 0.3065399999999919
       },
-      "checkpoint": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_2026/best.pt",
+      "checkpoint": "experiments/revision/R3/runs/seed_2026/best.pt",
       "checkpoint_sha256": "45313318939c364080408e2de2d491246b2d18636c7e8c15d230dd1c32bfeef9",
-      "evaluation": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_2026/validation"
+      "evaluation": "experiments/revision/R3/runs/seed_2026/validation"
     },
     {
       "experiment": "R3_train_augmentation",
@@ -104,9 +104,9 @@
         "start_mae_sec": 0.2437111111111147,
         "end_mae_sec": 0.2959111111111028
       },
-      "checkpoint": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_3407/best.pt",
+      "checkpoint": "experiments/revision/R3/runs/seed_3407/best.pt",
       "checkpoint_sha256": "128ff8a85f52feac23b39966d916b444d857916671a52d346023097acaecb363",
-      "evaluation": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R3/runs/seed_3407/validation"
+      "evaluation": "experiments/revision/R3/runs/seed_3407/validation"
     }
   ],
   "std_definition": "population standard deviation across fixed-split seeds, ddof=0",

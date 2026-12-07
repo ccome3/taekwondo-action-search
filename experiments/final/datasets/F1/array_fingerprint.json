@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "value_order": "C",
+  "arrays": {
+    "X_train": {
+      "shape": [
+        643,
+        30,
+        99
+      ],
+      "dtype": "<f4",
+      "sha256": "f53c6106afe9ca232e9bfe9518f5f09edf7871c4a0c4ffb724e5d40f8d86327b"
+    },
+    "X_val": {
+      "shape": [
+        176,
+        30,
+        99
+      ],
+      "dtype": "<f4",
+      "sha256": "2ad8ed04edc8aa31bc07c42ae35b77864e76036cb5e53ae6c8b8176117c65f21"
+    },
+    "end_sec_train": {
+      "shape": [
+        643
+      ],
+      "dtype": "<f8",
+      "sha256": "72662769b7eda4eeead75473574d0a27d52382666d5af328d288274fff518519"
+    },
+    "end_sec_val": {
+      "shape": [
+        176
+      ],
+      "dtype": "<f8",
+      "sha256": "84b4ee2bd7b99b01e63df099b29e1df652a9b808d1cdbef751ff92455a4b1ce2"
+    },
+    "quality_train": {
+      "shape": [
+        643
+      ],
+      "dtype": "<f4",
+      "sha256": "6143256d3ed34579cbdcc2ca6e8a0e994911e04e91678db811eb0f36122bc5c7"
+    },
+    "quality_val": {
+      "shape": [
+        176
+      ],
+      "dtype": "<f4",
+      "sha256": "012e7be9e3071c67e826c4b119c1bc79355824f9b7644a08d680f6e4e0e24f92"
+    },
+    "start_sec_train": {
+      "shape": [
+        643
+      ],
+      "dtype": "<f8",
+      "sha256": "2ec5ca9796c4aefe6fc2ad62109fc1de846eb350bb009938907e02649a70b6c8"
+    },
+    "start_sec_val": {
+      "shape": [
+        176
+      ],
+      "dtype": "<f8",
+      "sha256": "71be724bcb03ca773c90d62e94d2d808895a48cd7410f44e125a8519c6525cd9"
+    },
+    "video_ids_train": {
+      "shape": [
+        643
+      ],
+      "dtype": "<U11",
+      "sha256": "c7231f6f8b22afd2997eee20c988df5ce511a05313ce8f63e4856fa2d576b50e"
+    },
+    "video_ids_val": {
+      "shape": [
+        176
+      ],
+      "dtype": "<U11",
+      "sha256": "80d9d63bf7333f9f5857162436ef09828c132e43ed05c0e708c842918fb43be4"
+    },
+    "y_train": {
+      "shape": [
+        643
+      ],
+      "dtype": "<i8",
+      "sha256": "8b51226e2d86d5be9998d9f622cdc22a4aff8d30ef3e4183c4edc0b3bc83e236"
+    },
+    "y_val": {
+      "shape": [
+        176
+      ],
+      "dtype": "<i8",
+      "sha256": "12f1829dfa58ba01859762eba13061eb035b03ed145a0584de38117135459b86"
+    }
+  },
+  "source_dataset_sha256": "5a159932e7ec93a1f910d4f947539d7e4181a329ff5686f4a6367301d5887024"
+}

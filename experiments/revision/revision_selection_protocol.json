@@ -24,6 +24,6 @@
   "old_test_role": "already used for failure diagnosis; existing test re-evaluation after model selection, not new untouched final holdout",
   "new_untouched_test_available": false,
   "no_test_tuning": true,
-  "manifest_sha256": "7250a22e48e214db804524d3b6209742d8723564ea4982b4a2c6a046ae0d8192",
+  "manifest_sha256": "d09c0fb166a93129ae3e01129a6afd4303f206d42510542724bc35f120c547a3",
   "annotations_sha256": "3cac0c832a59d73c5ac0deb17d6b536178ccf003a8ecc747087e087127fb8fdb"
 }

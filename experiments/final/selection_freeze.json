@@ -1,13 +1,13 @@
 {
   "status": "frozen_from_validation_before_test",
   "frozen_at_utc": "2026-12-07T13:24:36.421362+00:00",
-  "input_freeze_sha256": "c2fbbfe640096e7b54aed1e4170288a8479d5160e78960be2727bbb0494e5133",
-  "plan_sha256": "1b6d0822bb3d76bb67a81c0d513a195dfc9f09b699e3e7e9922d569eefcc994f",
+  "input_freeze_sha256": "5845bed4cde9b997c18bf6bcea1ea255de73a2f7b038b1c0bc711d7b3fa25b63",
+  "plan_sha256": "71b4776be60d17e431f20c7f7ed62ea1db89595ffbdbbcb43ad3455fb680aedc",
   "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
   "selected_experiment": "F2",
   "selected_min_duration_sec": 0.75,
   "representative_seed": 3407,
-  "representative_checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
+  "representative_checkpoint": "experiments/final/runs/F2/seed_3407/best.pt",
   "selection_protocol": {
     "primary": "highest mean validation duration-weighted operating Macro-F1 across three seeds",
     "tie_tolerance": 1e-09,
@@ -41,8 +41,8 @@
           "event_f1": 0.16,
           "event_macro_f1": 0.17320261437908493,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/validation"
+          "checkpoint": "experiments/final/runs/F0/seed_42/best.pt",
+          "evaluation": "experiments/final/runs/F0/seed_42/validation"
         },
         {
           "experiment": "F0",
@@ -55,8 +55,8 @@
           "event_f1": 0.034482758620689655,
           "event_macro_f1": 0.06666666666666667,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_2026/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_2026/validation"
+          "checkpoint": "experiments/final/runs/F0/seed_2026/best.pt",
+          "evaluation": "experiments/final/runs/F0/seed_2026/validation"
         },
         {
           "experiment": "F0",
@@ -69,8 +69,8 @@
           "event_f1": 0.08163265306122448,
           "event_macro_f1": 0.1037037037037037,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_3407/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_3407/validation"
+          "checkpoint": "experiments/final/runs/F0/seed_3407/best.pt",
+          "evaluation": "experiments/final/runs/F0/seed_3407/validation"
         }
       ],
       "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
@@ -104,8 +104,8 @@
           "event_f1": 0.27956989247311825,
           "event_macro_f1": 0.27322504384961493,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_42/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_42/validation"
+          "checkpoint": "experiments/final/runs/F1/seed_42/best.pt",
+          "evaluation": "experiments/final/runs/F1/seed_42/validation"
         },
         {
           "experiment": "F1",
@@ -118,8 +118,8 @@
           "event_f1": 0.26666666666666666,
           "event_macro_f1": 0.2940529735132434,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_2026/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_2026/validation"
+          "checkpoint": "experiments/final/runs/F1/seed_2026/best.pt",
+          "evaluation": "experiments/final/runs/F1/seed_2026/validation"
         },
         {
           "experiment": "F1",
@@ -132,8 +132,8 @@
           "event_f1": 0.3177570093457944,
           "event_macro_f1": 0.3597678916827853,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_3407/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F1/seed_3407/validation"
+          "checkpoint": "experiments/final/runs/F1/seed_3407/best.pt",
+          "evaluation": "experiments/final/runs/F1/seed_3407/validation"
         }
       ],
       "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
@@ -167,8 +167,8 @@
           "event_f1": 0.21487603305785125,
           "event_macro_f1": 0.21012909053821724,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation"
+          "checkpoint": "experiments/final/runs/F2/seed_42/best.pt",
+          "evaluation": "experiments/final/runs/F2/seed_42/validation"
         },
         {
           "experiment": "F2",
@@ -181,8 +181,8 @@
           "event_f1": 0.1925925925925926,
           "event_macro_f1": 0.23912375609430314,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation"
+          "checkpoint": "experiments/final/runs/F2/seed_2026/best.pt",
+          "evaluation": "experiments/final/runs/F2/seed_2026/validation"
         },
         {
           "experiment": "F2",
@@ -195,8 +195,8 @@
           "event_f1": 0.23255813953488377,
           "event_macro_f1": 0.2552964905203711,
           "min_duration_sec": 0.2,
-          "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
-          "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/validation"
+          "checkpoint": "experiments/final/runs/F2/seed_3407/best.pt",
+          "evaluation": "experiments/final/runs/F2/seed_3407/validation"
         }
       ],
       "std_definition": "population standard deviation across fixed-split seeds, ddof=0",
@@ -234,8 +234,8 @@
       "event_f1": 0.3170731707317073,
       "event_macro_f1": 0.32814814814814813,
       "min_duration_sec": 0.75,
-      "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
-      "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/validation_min_duration_0p75"
+      "checkpoint": "experiments/final/runs/F2/seed_42/best.pt",
+      "evaluation": "experiments/final/runs/F2/seed_42/validation_min_duration_0p75"
     },
     {
       "experiment": "F2",
@@ -248,8 +248,8 @@
       "event_f1": 0.30952380952380953,
       "event_macro_f1": 0.37386632280249305,
       "min_duration_sec": 0.75,
-      "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
-      "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/validation_min_duration_0p75"
+      "checkpoint": "experiments/final/runs/F2/seed_2026/best.pt",
+      "evaluation": "experiments/final/runs/F2/seed_2026/validation_min_duration_0p75"
     },
     {
       "experiment": "F2",
@@ -262,42 +262,42 @@
       "event_f1": 0.38961038961038963,
       "event_macro_f1": 0.4090643274853802,
       "min_duration_sec": 0.75,
-      "checkpoint": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
-      "evaluation": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/validation_min_duration_0p75"
+      "checkpoint": "experiments/final/runs/F2/seed_3407/best.pt",
+      "evaluation": "experiments/final/runs/F2/seed_3407/validation_min_duration_0p75"
     }
   ],
   "checkpoint_sha256": {
     "F0": [
       {
         "seed": 42,
-        "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_42/best.pt",
+        "path": "experiments/final/runs/F0/seed_42/best.pt",
         "sha256": "1862ee15ba131261edfb08e2b811830817975deb0d01526b4158a6b9afa3b9ea"
       },
       {
         "seed": 2026,
-        "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_2026/best.pt",
+        "path": "experiments/final/runs/F0/seed_2026/best.pt",
         "sha256": "badf621e4ff577738ca1834a6dc05fa26a49d8ebbc220e76e163266c56587438"
       },
       {
         "seed": 3407,
-        "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F0/seed_3407/best.pt",
+        "path": "experiments/final/runs/F0/seed_3407/best.pt",
         "sha256": "2110ff76b99a8241beba96a4c9841c4d9d0911bc49b0923611a073f2027b722d"
       }
     ],
     "F2": [
       {
         "seed": 42,
-        "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_42/best.pt",
+        "path": "experiments/final/runs/F2/seed_42/best.pt",
         "sha256": "b1fa46a93e34db86c9548b9ff94dc231990f05d03bbeb8e3b9587c56483662a4"
       },
       {
         "seed": 2026,
-        "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_2026/best.pt",
+        "path": "experiments/final/runs/F2/seed_2026/best.pt",
         "sha256": "5fc9ade523d1aefaf0f05f3dc631a6bc208fb7e2385ec0101234e8ce431cd2a9"
       },
       {
         "seed": 3407,
-        "path": "/workspace/scratch/ea196d57e186/analysis/final/experiments/runs/F2/seed_3407/best.pt",
+        "path": "experiments/final/runs/F2/seed_3407/best.pt",
         "sha256": "8b949137ca48c68378a169d4c9df12cad9cdf3ad69051a2f8502fcf9d09c5bab"
       }
     ]

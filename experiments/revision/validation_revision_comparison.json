@@ -15,9 +15,9 @@
     "min_duration_sec": 0.75,
     "merge_gap_sec": 0.0
   },
-  "selection_protocol_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/revision_selection_protocol.json",
-  "selection_protocol_sha256": "24fe2b894de701790ad50586e1efbfee9aac914528b2ebaa9e0eaa94a1a45c27",
-  "root_selection_freeze_path": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/revision_selection_freeze.json",
+  "selection_protocol_path": "experiments/revision/revision_selection_protocol.json",
+  "selection_protocol_sha256": "24274bbfc523f4db9edf314e082e634f9fcafae9ba1142290cb6da5d5c298089",
+  "root_selection_freeze_path": "experiments/revision/revision_selection_freeze.json",
   "R2_R3_identical_files": [
     "inputs/input_freeze.json",
     "inputs/manifest.csv",

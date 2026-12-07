@@ -23,5 +23,6 @@
     }
   },
   "dataset_sha256": "a881592691575438b6bacccb620bff453b95b9a531a056e9687f6a9609ee53dd",
-  "test_arrays_built": false
+  "test_arrays_built": false,
+  "array_fingerprint_sha256": "de82ea96d993d43ce23055d6ea1cd3e7429b097d169cbf83dd6cf93514f0d91c"
 }

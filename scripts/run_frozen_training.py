@@ -7,6 +7,7 @@ from pathlib import Path
 
 from taekwondo.data import read_manifest, resolve_path, manifest_split_hash
 from taekwondo.training import train_experiment
+from scripts.array_fingerprint import read_fingerprint
 
 
 def sha256(path):
@@ -40,6 +41,7 @@ def verify_inputs(root):
         if sha256(resolve_path(row["keypoints_path"])) != expected[row["video_id"]]["keypoints_sha256"]:
             raise ValueError(f"Keypoints changed: {row['video_id']}")
     annotation_hash = sha256(root / "inputs/segments_trainval.csv")
+    dataset_qc = json.loads((root / "dataset_qc.json").read_text(encoding="utf-8"))
     for experiment in plan["experiments"]:
         metadata = json.loads((root / "datasets" / experiment["name"] / "metadata.json").read_text())
         if metadata["annotations_sha256"] != annotation_hash or metadata["split_hash"] != freeze["split_hash"]:
@@ -48,6 +50,8 @@ def verify_inputs(root):
             raise ValueError("Dataset preprocessing changed or contains test arrays")
         if any(n == 0 for split in ("train", "val") for n in metadata["counts"][split]["per_class"].values()):
             raise ValueError(f"{experiment['name']} has an empty train/validation class")
+        read_fingerprint(root / "datasets" / experiment["name"] / "array_fingerprint.json",
+                         dataset_qc["experiments"][experiment["name"]]["array_fingerprint_sha256"])
     return plan, manifest
 
 

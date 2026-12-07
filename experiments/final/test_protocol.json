@@ -1,7 +1,7 @@
 {
   "status": "frozen_before_test_results",
   "frozen_at_utc": "2026-12-07T13:28:07.481806+00:00",
-  "selection_freeze_sha256": "26a4ab76d44155aee0e2d161b0af920460922d67094b70b3b2f585f009e25c37",
+  "selection_freeze_sha256": "6d767a8b5dca889805750349730c88468dfda5e87b030f9fedb191f7c38b8a5c",
   "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
   "conditions": [
     "F0",

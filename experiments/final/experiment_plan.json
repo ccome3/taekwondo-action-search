@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "predeclared_before_training",
-  "input_freeze_sha256": "c2fbbfe640096e7b54aed1e4170288a8479d5160e78960be2727bbb0494e5133",
+  "input_freeze_sha256": "5845bed4cde9b997c18bf6bcea1ea255de73a2f7b038b1c0bc711d7b3fa25b63",
   "split_hash": "1828164d43b3f84d4712c8801a9760020fa8f582fbe2d7b54af42630b735171f",
   "seeds": [
     42,

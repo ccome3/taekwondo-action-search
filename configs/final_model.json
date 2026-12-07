@@ -57,7 +57,7 @@
   },
   "selection_frozen_at_utc": "2026-12-07T15:05:32.861791+00:00",
   "selection_split_hash": "3f2f86ee07426f474a8d5dcb780eb54beeb9a71690059d76c663af141700fe97",
-  "selection_freeze_sha256": "3a83f355e8aac9290eeefd3336815bbaf7f7c9431473234aad1c58f7f9470be2",
+  "selection_freeze_sha256": "9872de5aacc8b985290d5288fcbb57484bb274ef7d79c5b530c591f697e3cfa8",
   "selection_source": "Fixed validation only. Existing test had previously motivated the audit and is used only for post-selection re-evaluation.",
   "status": "frozen",
   "search": {

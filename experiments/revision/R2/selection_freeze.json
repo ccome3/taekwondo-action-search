@@ -3,7 +3,7 @@
   "frozen_at_utc": "2026-12-07T15:02:08.689874+00:00",
   "experiment": "R2_added_motion",
   "representative_seed": 42,
-  "representative_checkpoint": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R2/runs/seed_42/best.pt",
+  "representative_checkpoint": "experiments/revision/R2/runs/seed_42/best.pt",
   "checkpoint_sha256": {
     "42": "c464dc3372986f6efc90267cd2c87d7529485e7be0e626ad3831820cc329282e",
     "2026": "3c12df9f17d397bced1a2e58fddd4afb5be9b75aeb7a6c9fa774e1391812dbd0",

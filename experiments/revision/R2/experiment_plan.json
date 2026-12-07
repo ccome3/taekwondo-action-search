@@ -1,6 +1,6 @@
 {
   "experiment": "R2_added_motion",
-  "comparison_parent": "/workspace/scratch/ea196d57e186/analysis/kick_reaudit_20261207/experiment/R1",
+  "comparison_parent": "experiments/revision/R1",
   "only_change": "Additional approved training motion; parent annotations and validation preserved",
   "preprocessing": {
     "target_fps": 30.0,
@@ -63,7 +63,7 @@
     "min_duration_sec": 0.75,
     "merge_gap_sec": 0.0
   },
-  "input_freeze_sha256": "f2addfddb5336d418faa5c1eaeeb2b8b7ca7a906a5374ea5d67827e37a17dc74",
+  "input_freeze_sha256": "845cdd6dac8d56c7ae32f5ad89bfa15939c437d41bc39fcbb99a7c712b7fea05",
   "representative_seed_selection": "Highest validation fixed-time Macro-F1; event F1 breaks ties; fixed seed order final tie",
   "old_test_already_inspected": true,
   "new_test_required_for_untouched_holdout_claim": true
