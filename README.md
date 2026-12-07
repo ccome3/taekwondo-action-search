@@ -54,7 +54,7 @@ R1·R2·R3의 검증 시간 Macro-F1 평균은 각각 0.5701, 0.5663, **0.6156**
 
 ## 실행 환경
 
-실제 학습·추론·코드 검증은 **Linux CPU, Python 3.12.16, PyTorch 2.15.0+cpu**에서 수행했다. 버전은 `reports/environment_actual.json`에 있다. Windows 11 및 RTX 3070 Laptop 8GB용 절차를 제공하지만, **Windows CMD와 GPU 실행은 사용자 PC에서 확인해야 한다.**
+실제 학습·추론·코드 검증은 **Linux CPU, Python 3.12.16, PyTorch 2.15.0+cpu**에서 수행했다. 버전은 `reports/environment_actual.json`에 있다. Windows 11 Pro에서 `Setup_Windows.cmd → Evaluate_Model.cmd` 설치·평가 흐름이 정상 실행됨을 사용자가 확인했다(2026-12-08). 자동 검사와 학습은 Linux CPU에서 수행했으며, NVIDIA GPU 가속과 새 MP4 분석의 Windows 실행은 별도 확인 대상이다.
 
 `Setup_Windows.cmd`는 프로젝트 안에 CPU용 `.venv`를 설치한다. 수동 설치는 다음과 같다.
 

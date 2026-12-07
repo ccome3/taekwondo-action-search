@@ -67,7 +67,7 @@
 
 ## 실행 환경과 확인 범위
 
-실제 학습·소프트웨어 검사·공개 명령 재현은 **Linux CPU**에서 수행했다. Windows CMD 실행과 사용자의 NVIDIA GPU 환경은 실제 실행 검증을 하지 않았다.
+실제 학습·소프트웨어 검사·공개 명령 재현은 **Linux CPU**에서 수행했다. 자동 Windows 검사는 수행하지 않았다. 별도로 2026-12-08 사용자가 Windows 11 Pro에서 Setup_Windows.cmd → Evaluate_Model.cmd 설치·평가 흐름이 정상 실행됨을 확인했다. NVIDIA GPU 가속과 Windows의 새 MP4 분석은 확인하지 않았다.
 
 `requirements.txt`의 직접 의존성 10개는 실제 설치 버전과 일치한다. 공식 PyPI 및 PyTorch CPU 저장소에서 Windows Python 3.12용 호환 배포 파일을 확인했고, Windows 환경 조건을 적용한 설치 전 의존성 계산에서 52개 패키지의 조합이 해결되었다. 패키지를 설치한 검사는 아니며 Windows 실행 성공을 뜻하지 않는다. 기록은 `software_verification/windows_dependency_audit.json`에 있다.
 

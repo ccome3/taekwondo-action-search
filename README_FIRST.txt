@@ -37,7 +37,8 @@ GitHub: https://github.com/ccome3/taekwondo-action-search
 분류와 평가를 재실행할 수 있다. 명령은 README.md와 docs/REPRODUCIBILITY.md에 있다.
 
 Windows 실행 파일을 제공하지만 실제 검증 환경은 Linux CPU이다.
-Windows CMD 실행과 NVIDIA GPU 가속은 사용자 PC에서 확인해야 한다.
+Windows 11에서 Setup_Windows.cmd → Evaluate_Model.cmd 실행은 사용자가 확인했다.
+NVIDIA GPU 가속과 새 MP4 분석의 Windows 실행은 별도 확인 대상이다.
 최종 모델은 한 명의 주시연자가 보이는 영상 기준이며 두 사람 추적은 구현 범위에 포함하지 않는다.
 
 GitHub에는 코드·모델·키포인트·라벨·실험 기록을 올리고,

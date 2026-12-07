@@ -1,0 +1,14 @@
+{
+  "date_kst": "2026-12-08",
+  "verification_type": "user_reported",
+  "operating_system": "Windows 11 Pro",
+  "confirmed_workflow": [
+    "Setup_Windows.cmd",
+    "Evaluate_Model.cmd",
+    "result_page_opens"
+  ],
+  "user_statement": "잘 실행 돼. 확실히 전보단 나아졌네.",
+  "independent_windows_automation_performed": false,
+  "gpu_execution_confirmed": false,
+  "new_mp4_analysis_on_windows_confirmed": false
+}

@@ -51,5 +51,11 @@
     "receipt": "reports/software_verification/final_browser_r3/smoke_report.json",
     "passed": true,
     "javascript_errors": 0
+  },
+  "windows_tested_scope": "agent-run automated tests",
+  "windows_user_confirmation": {
+    "receipt": "reports/software_verification/windows_user_confirmation.json",
+    "setup_and_evaluation_reported_successful": true,
+    "date_kst": "2026-12-08"
   }
 }
