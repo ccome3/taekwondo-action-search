@@ -107,16 +107,18 @@ p1은 검출 실패 프레임을 삭제하지 않는다. MediaPipe 내부 smooth
 최종 모델과 포함된 NPZ로 영상 없이 추론할 수 있다. 세 테스트를 한 번에 확인하려면 `Evaluate_Model.cmd`를 사용하고, 아래는 한 영상의 p4 결과만 만드는 명령이다.
 
 ```bat
-python -m scripts.p4_predict --checkpoint models/final_model.pt --npz data/raw_keypoints/vZH6vd6SBrQ.npz --video data/videos/playback/vZH6vd6SBrQ.mp4 --video-id vZH6vd6SBrQ --confidence 0.5 --min-duration 0.75 --merge-gap 0 --device cpu --output results/reproduced/vZH6vd6SBrQ.json
+.venv\Scripts\python.exe -m scripts.p4_predict --checkpoint models/final_model.pt --npz data/raw_keypoints/vZH6vd6SBrQ.npz --video data/videos/playback/vZH6vd6SBrQ.mp4 --video-id vZH6vd6SBrQ --confidence 0.5 --min-duration 0.75 --merge-gap 0 --device cpu --output results/reproduced/vZH6vd6SBrQ.json
 ```
 
 ## 고정 실험과 평가 재현
 
+Setup을 마친 뒤 프로젝트 폴더의 탐색기 주소창에 `cmd`를 입력해 명령 프롬프트를 연다. 아래 명령은 설치된 가상환경의 Python을 직접 사용하므로 별도 활성화는 필요하지 않다.
+
 현재 최종 R3의 입력 확인과 전체 재학습·검증은 다음 순서이다. 새 결과는 `runs/revision_reproduction/`에 저장하고 원래 `experiments/` 기록과 최종 모델은 덮어쓰지 않는다.
 
 ```bat
-python -m scripts.reproduce_revision --experiments R3 --stage verify
-python -m scripts.reproduce_revision --experiments R3 --stage all
+.venv\Scripts\python.exe -m scripts.reproduce_revision --experiments R3 --stage verify
+.venv\Scripts\python.exe -m scripts.reproduce_revision --experiments R3 --stage all
 ```
 
 R1·R2·R3 전체 9회 학습을 다시 실행하려면 `--experiments R3`를 생략한다. 각 단계만 실행하는 `--stage build`, `train`, `validate`도 지원한다. 이 재현은 학습·검증만 읽으며 기존 테스트 재평가는 `Evaluate_Model.cmd`로 별도 실행한다.
@@ -124,16 +126,16 @@ R1·R2·R3 전체 9회 학습을 다시 실행하려면 `--experiments R3`를 �
 초기 F0·F1·F2와 예비 실험 기록을 재현하는 명령도 보존했다. 이 명령은 현재 R3를 학습하는 명령과 다르다.
 
 ```bat
-python -m scripts.reproduce_experiments --phase final --stage verify
-python -m scripts.reproduce_experiments --phase final --stage all
-python -m scripts.reproduce_experiments --phase final --stage test --allow-test
-python -m scripts.reproduce_experiments --phase pilot --stage all
+.venv\Scripts\python.exe -m scripts.reproduce_experiments --phase final --stage verify
+.venv\Scripts\python.exe -m scripts.reproduce_experiments --phase final --stage all
+.venv\Scripts\python.exe -m scripts.reproduce_experiments --phase final --stage test --allow-test
+.venv\Scripts\python.exe -m scripts.reproduce_experiments --phase pilot --stage all
 ```
 
 저장된 대표 모델 검색 결과 세 개만 평가하는 명령이다. 정답이 미표시·미확정인 구간이 있으므로 `--allow-partial-annotations`가 필요하며 평가 시간·coverage를 함께 확인한다.
 
 ```bat
-python -m scripts.evaluate --predictions "results/search/*.json" --annotations data/annotations/segments.csv --manifest data/manifest.csv --split test --allow-test --allow-partial-annotations --output reports/recomputed_test
+.venv\Scripts\python.exe -m scripts.evaluate --predictions "results/search/*.json" --annotations data/annotations/segments.csv --manifest data/manifest.csv --split test --allow-test --allow-partial-annotations --output reports/recomputed_test
 ```
 
 과거 JSON의 절대 경로는 실행 위치의 기록이며 현재 실행 경로로 사용하지 않는다. 상대 경로 대응과 절차는 [재현 안내](docs/REPRODUCIBILITY.md) 및 `PORTABLE_PATH_MAP.json`에 있다.
@@ -141,8 +143,8 @@ python -m scripts.evaluate --predictions "results/search/*.json" --annotations d
 ## 코드 검증과 제출
 
 ```bat
-python -m pip install -r requirements-dev.txt
-python -m unittest discover -s tests -v
+.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
 실제 검증 환경은 Linux CPU이다. 테스트의 인공 배열·빈 영상은 소프트웨어 검증용이며 실제 학습 자료나 과제 성능으로 사용하지 않는다. 실행·재현 검증 기록은 `reports/verification.md`와 `reports/software_verification/`에 있으며 각 기록의 모델·시점을 함께 확인한다. R1·R2·R3 전체 9회 재학습의 검증 지표도 원래 기록과 일치하는지 확인했다. 제공 코드·모델·키포인트·라벨·실험 기록을 GitHub에 올리고 **원본 MP4와 데모 영상은 올리지 않는다.** `.gitignore`에도 영상 형식을 제외했다. 보고서는 수업 템플릿을 사용한 별도 PPTX/PDF이며, 데모 MP4는 실행 화면을 직접 녹화한다.
